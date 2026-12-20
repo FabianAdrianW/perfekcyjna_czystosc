@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://perfekcyjnaczystosc-olesnica.pl/sitemap.xml

@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "brand": {
+    "name": "Perfekcyjna Czystość",
+    "short": "Perfekcyjna",
+    "descriptor": "Sprzątanie mieszkań, domów i biur · Oleśnica i okolice",
+    "promise": "Czysty dom, spokojna głowa.",
+    "essence": "Wracasz do gotowego domu i masz czas dla siebie.",
+    "legal": "PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO · NIP 6463015047 · REGON 529553637"
+  },
+  "contact": {
+    "phone": "+48 577 313 847",
+    "phone_href": "tel:+48577313847",
+    "email": "perfekcyjnaczystoscz@gmail.com",
+    "address": "ul. Paderewskiego 4C lok. 5, 56-400 Oleśnica",
+    "area": "Oleśnica i okolice",
+    "languages": ["pl", "uk", "en"],
+    "facebook": "https://www.facebook.com/profile.php?id=61564933724421"
+  },
+  "proof": {
+    "google_rating": 5.0,
+    "google_reviews": 21,
+    "clients_claim": "100+ zadowolonych klientów",
+    "reviews_quotes": [
+      "Punktualnie, szybko i bardzo dokładnie.",
+      "Pani pracuje bardzo dokładnie, sprawnie i z ogromnym zaangażowaniem."
+    ]
+  },
+  "services": [
+    {"id": "mieszkanie", "label": "Mieszkanie", "price": "od 120 zł", "image": "images/context-mieszkanie.jpg"},
+    {"id": "dom", "label": "Dom", "price": "od 250 zł", "image": "images/context-dom.jpg"},
+    {"id": "po-remoncie", "label": "Po remoncie", "price": "od 50 zł/godz.", "image": "images/context-po-remoncie.jpg"},
+    {"id": "biuro", "label": "Biuro", "price": "od 100 zł", "image": "images/context-biuro.jpg"},
+    {"id": "okna", "label": "Mycie okien", "price": "od 20 zł", "image": "images/context-okna.jpg"},
+    {"id": "ogrod", "label": "Ogród i podwórko", "price": "od 50 zł", "image": "images/context-ogrod.jpg"},
+    {"id": "prasowanie", "label": "Prasowanie", "price": "od 45 zł", "image": "images/context-prasowanie.jpg"}
+  ],
+  "tokens": {
+    "color": {
+      "accent": "#0B5A9E",
+      "accent_name": "Głębia",
+      "brand_sky": "#42A7F5",
+      "motif_sun": "#FDD942",
+      "paper": "#F7F6F2",
+      "ink": "#0F2338",
+      "muted": "#56636F",
+      "white": "#FFFFFF",
+      "mist": "#EAF3FB",
+      "line": "#E2E5E8",
+      "surface": "#FFFFFF",
+      "logo_pink": "#F396B5"
+    },
+    "font": {
+      "display": "Literata",
+      "display_license": "SIL OFL 1.1",
+      "body": "Onest",
+      "body_license": "SIL OFL 1.1",
+      "subsets": ["latin", "latin-ext", "cyrillic"]
+    },
+    "type_scale": {
+      "display": "clamp(2.75rem, 6vw + 1rem, 6rem)/1.02 Literata 500, opsz 72, tracking -0.02em",
+      "h1": "clamp(2.25rem, 4vw + 1rem, 4rem)/1.05 Literata 500",
+      "h2": "clamp(1.75rem, 2.5vw + 1rem, 3rem)/1.1 Literata 500",
+      "h3": "1.375rem/1.25 Onest 600",
+      "body": "1.0625rem/1.6 Onest 400",
+      "small": "0.875rem/1.5 Onest 400",
+      "label": "0.75rem/1 Onest 600, uppercase, tracking 0.14em"
+    },
+    "radius": {"sm": "6px", "md": "14px", "lg": "28px", "pill": "999px"},
+    "space": [4, 8, 12, 16, 24, 32, 48, 64, 96, 128, 160],
+    "grid": 12,
+    "container": "1280px",
+    "shadow": {"card": "0 1px 2px rgba(15,35,56,.06), 0 8px 24px rgba(15,35,56,.06)", "lift": "0 2px 4px rgba(15,35,56,.06), 0 20px 48px rgba(15,35,56,.10)"},
+    "motion": {
+      "ease_out": "cubic-bezier(.2,.7,.2,1)",
+      "ease_in_out": "cubic-bezier(.65,0,.35,1)",
+      "fast": "160ms",
+      "base": "260ms",
+      "slow": "480ms",
+      "reveal": "700ms",
+      "stagger": "60ms"
+    }
+  },
+  "voice": {
+    "address": "Ty (w formularzach i przyciskach); bez zdrobnień",
+    "yes": ["spokojny", "konkretny", "ciepły"],
+    "no": ["krzykliwy", "korporacyjny", "infantylny"],
+    "banned": ["perfekcyjnie lśniący", "magia czystości", "kompleksowe rozwiązania", "najwyższe standardy", "!!!", "✨", "profesjonalizm na najwyższym poziomie"],
+    "rule": "Co sprzątamy → ile kosztuje → kiedy możemy przyjść → jak zamówić"
+  },
+  "archetype": {
+    "primary": "Opiekun",
+    "supporting": "Niewinny",
+    "shadow_avoid": "protekcjonalność, nadopiekuńczość, infantylność (kreskówki, zdrobnienia, iskierki)"
+  },
+  "soul": {
+    "brand_line": "Wracasz do gotowego domu i masz czas dla siebie.",
+    "metaphor": "dom",
+    "motif": "żółty kontur domu z kominem (z logo), linia 1,5–2 px, zaokrąglone końce",
+    "prop": "żółte rękawice lub żółta ściereczka (#FDD942) w każdym kadrze",
+    "photo_world": "poranne, miękkie światło z okna z lewej, jasna dębowa podłoga, białe ściany, len; polskie mieszkanie w bloku lub dom jednorodzinny; ludzie tylko częściowo (dłonie, plecy)",
+    "section_schema": "eyebrow (znak domu + etykieta) > h2 > jedno zdanie > [Więcej] > cta"
+  },
+  "contexts": [
+    {"id": "mieszkanie", "label": "MIESZKANIE", "meaning": "regularny porządek bez zabierania weekendu"},
+    {"id": "dom", "label": "DOM", "meaning": "duża przestrzeń ogarnięta w jeden dzień"},
+    {"id": "po-remoncie", "label": "PO REMONCIE", "meaning": "pył znika, można się wprowadzać"},
+    {"id": "biuro", "label": "BIURO", "meaning": "rano wszystko na miejscu"},
+    {"id": "okna", "label": "OKNA", "meaning": "więcej światła w domu"},
+    {"id": "ogrod", "label": "OGRÓD", "meaning": "podwórko gotowe na gości"},
+    {"id": "prasowanie", "label": "PRASOWANIE", "meaning": "szafa gotowa na tydzień"}
+  ],
+  "method": ["Dzwonisz lub piszesz", "Ustalamy zakres i cenę", "Wybierasz termin", "Sprzątamy", "Odbierasz gotowy dom"],
+  "messages": {
+    "hero": "Czysty dom, spokojna głowa.",
+    "hero_sub": "Sprzątamy mieszkania, domy i biura w Oleśnicy i okolicach. Ceny od 120 zł.",
+    "short": "Sprzątanie w Oleśnicy. Dokładnie, punktualnie, za jawną cenę.",
+    "cta": "Umów sprzątanie",
+    "cta_secondary": "Zadzwoń: 577 313 847"
+  }
+}
