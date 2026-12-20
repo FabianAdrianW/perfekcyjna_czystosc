@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{meta.title}}</title>
+<meta name="claude:search" content="Landing page of a home cleaning company in Oleśnica, Poland, in Polish, English and Ukrainian: services with prices, before and after slider, ordering steps, Google reviews, price list with photos, FAQ and a contact form. Light linen page with serif headlines and bright interior photos. Also called a cleaning service website or lead page.">
+<meta name="description" content="{{meta.description}}">
+<!-- DO UZUPEŁNIENIA: docelowa domena (SITE w tools/build.py) -->
+<link rel="canonical" href="{{site}}{{path}}">
+<link rel="alternate" hreflang="pl" href="{{site}}">
+<link rel="alternate" hreflang="en" href="{{site}}en/">
+<link rel="alternate" hreflang="uk" href="{{site}}uk/">
+<link rel="alternate" hreflang="x-default" href="{{site}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="{{ogLocale}}">
+<meta property="og:title" content="{{meta.ogTitle}}">
+<meta property="og:description" content="{{meta.description}}">
+<meta property="og:url" content="{{site}}{{path}}">
+<meta property="og:image" content="{{site}}img/og.jpg">
+<meta name="theme-color" content="#F7F6F2">
+<link rel="icon" href="{{root}}favicon.ico" sizes="48x48">
+<link rel="icon" href="{{root}}img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{root}}img/apple-touch-icon.png">
+<link rel="manifest" href="{{root}}manifest.webmanifest">
+<link rel="preload" href="{{root}}fonts/literata-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="{{root}}img/{{heroImg}}-1280.webp" imagesrcset="{{root}}img/{{heroImg}}-900.webp 900w, {{root}}img/{{heroImg}}-1280.webp 1280w, {{root}}img/{{heroImg}}-1800.webp 1800w" imagesizes="(min-width: 984px) 50vw, 100vw" fetchpriority="high">
+<link rel="stylesheet" href="{{root}}css/style.css">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="house" viewBox="0 0 100 80"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></symbol>
+  <symbol id="znak" viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="#0B5A9E"/><g transform="translate(10 16)" fill="none" stroke="#FDD942" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z" fill="currentColor"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M4.5 12.5l4.5 4.5 10.5-11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 3.5s6 6.4 6 10.6a6 6 0 0 1-12 0c0-4.2 6-10.6 6-10.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M9 6.5h10M9 12h10M9 17.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="5" cy="6.5" r="1.1" fill="currentColor"/><circle cx="5" cy="12" r="1.1" fill="currentColor"/><circle cx="5" cy="17.5" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<a class="skip" href="#main">{{ui.skip}}</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="{{ui.home}}"><svg aria-hidden="true"><use href="#znak"/></svg><span>Perfekcyjna Czystość</span></a>
+    <nav class="nav" id="nav" aria-label="{{ui.navLabel}}">
+      <a href="#uslugi">{{nav.services}}</a><a href="#przed-po">{{nav.ba}}</a><a href="#cennik">{{nav.prices}}</a><a href="#opinie">{{nav.reviews}}</a><a href="#kontakt">{{nav.contact}}</a>
+      <span class="ind" aria-hidden="true"></span>
+    </nav>
+    <div class="hdr-r">
+      <nav class="langs" aria-label="{{ui.langLabel}}">{{langs}}</nav>
+      <a class="btn cta" href="#kontakt">{{cta.book}}</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="{{ui.menuOpen}}" data-open="{{ui.menuOpen}}" data-close="{{ui.menuClose}}"><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#uslugi">{{nav.services}}</a><a href="#przed-po">{{nav.ba}}</a><a href="#cennik">{{nav.prices}}</a><a href="#opinie">{{nav.reviews}}</a><a href="#faq">{{nav.faq}}</a><a href="#kontakt">{{nav.contact}}</a>
+  <a class="btn" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>{{cta.callFull}}</a>
+  <nav class="langs" aria-label="{{ui.langLabel}}">{{langs}}</nav>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h-hero">
+  <div class="hero-txt">
+    <h1 class="h1" id="h-hero">{{hero.h1}}</h1>
+    <p class="lead">{{hero.lead}}</p>
+    <div class="acts">
+      <a class="btn" href="#kontakt">{{cta.book}}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+    </div>
+    <ul class="proof">
+      <li><svg aria-hidden="true"><use href="#star"/></svg><span>{{hero.proofRating}}</span></li>
+      <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
+      <li><svg aria-hidden="true"><use href="#drop"/></svg>{{hero.proofSupplies}}</li>
+    </ul>
+  </div>
+  <figure class="hero-img">
+    <picture>
+      <source type="image/webp" srcset="{{root}}img/{{heroImg}}-900.webp 900w, {{root}}img/{{heroImg}}-1280.webp 1280w, {{root}}img/{{heroImg}}-1800.webp 1800w" sizes="(min-width: 984px) 50vw, 100vw">
+      <img src="{{root}}img/{{heroImg}}.jpg" width="1440" height="1800" alt="{{hero.alt}}" fetchpriority="high">
+    </picture>
+    <span class="wipe" aria-hidden="true"></span><span class="blade" aria-hidden="true"></span>
+    <figcaption>{{ui.illustrative}}</figcaption>
+  </figure>
+</section>
+
+<section class="sec services" id="uslugi" aria-labelledby="h-uslugi">
+  <div class="wrap">
+    <h2 class="h2 rv" id="h-uslugi">{{services.h2}}</h2>
+    <p class="lead rv">{{services.lead}}</p>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</section>
+
+<section class="ba-sec" id="przed-po" aria-labelledby="h-ba">
+  <div class="wrap ba-head">
+    <h2 class="h2 rv" id="h-ba">{{ba.h2}}</h2>
+    <p class="lead rv">{{ba.lead}}</p>
+  </div>
+  <div class="ba" id="ba">
+    <picture><source type="image/webp" srcset="{{root}}img/{{baBefore}}-900.webp 900w, {{root}}img/{{baBefore}}-1600.webp 1600w" sizes="100vw"><img class="b" src="{{root}}img/{{baBefore}}.jpg" width="1600" height="1067" alt="{{ba.altBefore}}" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="{{root}}img/{{baAfter}}-900.webp 900w, {{root}}img/{{baAfter}}-1600.webp 1600w" sizes="100vw"><img class="a" src="{{root}}img/{{baAfter}}.jpg" width="1600" height="1067" alt="{{ba.altAfter}}" loading="lazy"></picture>
+    <span class="tag t1">{{ba.before}}</span><span class="tag t2">{{ba.after}}</span>
+    <input type="range" min="0" max="100" value="50" aria-label="{{ba.slider}}">
+    <span class="handle" aria-hidden="true"><span class="knob"><svg><use href="#house"/></svg></span></span>
+  </div>
+  <p class="wrap note">{{ba.note}}</p>
+</section>
+
+<section class="sec dark how" id="jak" aria-labelledby="h-jak">
+  <div class="wrap how-grid">
+    <div class="how-head">
+      <h2 class="h2 rv" id="h-jak">{{how.h2}}</h2>
+      <p class="lead rv">{{how.lead}}</p>
+      <a class="btn rv" href="#kontakt">{{cta.book}}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <ol class="steps" id="steps">{{steps}}</ol>
+  </div>
+</section>
+
+<section class="sec reviews" id="opinie" aria-labelledby="h-opinie">
+  <div class="wrap">
+    <h2 class="sr" id="h-opinie">{{reviews.h2}}</h2>
+    <figure class="big-q rv">
+      <div class="stars" role="img" aria-label="5/5">{{stars}}</div>
+      <blockquote>{{reviews.q1}}</blockquote>
+      <figcaption>{{reviews.a1}}</figcaption>
+    </figure>
+    <div class="revs">
+      <figure class="rev rv"><div class="stars" role="img" aria-label="5/5">{{stars}}</div><blockquote>{{reviews.q2}}</blockquote><figcaption>{{reviews.a2}}</figcaption></figure>
+      <figure class="rev rv"><div class="stars" role="img" aria-label="5/5">{{stars}}</div><blockquote>{{reviews.q3}}</blockquote><figcaption>{{reviews.a3}}</figcaption></figure>
+      <div class="score rv"><b>5,0</b><span>{{reviews.score}}</span><a href="https://www.google.com/search?q=Perfekcyjna+Czysto%C5%9B%C4%87+Ole%C5%9Bnica+opinie" rel="noopener">{{reviews.all}}<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec pricing mist" id="cennik" aria-labelledby="h-cennik">
+  <div class="wrap price-grid">
+    <div class="price-aside">
+      <h2 class="h2 rv" id="h-cennik">{{prices.h2}}</h2>
+      <p class="lead rv">{{prices.lead}}</p>
+      <figure class="preview rv" id="preview" aria-hidden="true"></figure>
+    </div>
+    <div class="plist rv" id="plist"></div>
+  </div>
+</section>
+
+<section class="about" id="o-nas" aria-labelledby="h-onas">
+  <figure class="about-img rv"><picture><source type="image/webp" srcset="{{root}}img/perspektywa-zespol-700.webp 700w, {{root}}img/perspektywa-zespol-1100.webp 1100w" sizes="(min-width: 984px) 45vw, 100vw"><img src="{{root}}img/perspektywa-zespol.jpg" width="1100" height="1375" alt="{{about.alt}}" loading="lazy"></picture></figure>
+  <div class="about-txt">
+    <h2 class="h2 rv" id="h-onas">{{about.h2}}</h2>
+    <p class="lead rv">{{about.lead}}</p>
+    <ul class="facts">{{facts}}</ul>
+  </div>
+</section>
+
+<section class="sec mist faq-sec" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div class="faq-head"><h2 class="h2 rv" id="h-faq">{{faq.h2}}</h2><p class="lead rv">{{faq.lead}}</p></div>
+    <div class="faq" id="faqlist"></div>
+  </div>
+</section>
+
+<section class="sec dark" id="kontakt" aria-labelledby="h-kontakt">
+  <div class="wrap contact">
+    <div>
+      <h2 class="h2 rv" id="h-kontakt">{{contact.h2}}</h2>
+      <p class="lead rv">{{contact.lead}}</p>
+      <a class="phone rv" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+      <div class="cdata rv">
+        <a href="mailto:perfekcyjnaczystoscz@gmail.com">perfekcyjnaczystoscz@gmail.com</a>
+        <span>ul. Paderewskiego 4C lok. 5, 56-400 Oleśnica</span>
+        <a href="https://www.facebook.com/profile.php?id=61564933724421" rel="noopener">Facebook · Messenger</a>
+      </div>
+    </div>
+    <form class="form rv" id="form" novalidate>
+      <div class="row">
+        <div class="fld"><label for="f-usl">{{form.service}}</label>
+          <select id="f-usl" name="usluga" required aria-describedby="e-usl"><option value="">{{form.choose}}</option></select>
+          <span class="err" id="e-usl" aria-live="polite"></span></div>
+        <div class="fld"><label for="f-m2">{{form.area}}</label><input id="f-m2" name="metraz" type="number" inputmode="numeric" min="1" max="2000" placeholder="{{form.areaPh}}"></div>
+      </div>
+      <div class="row">
+        <div class="fld"><label for="f-term">{{form.date}}</label><input id="f-term" name="termin" type="date"></div>
+        <div class="fld"><label for="f-tel">{{form.phone}}</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="{{form.phonePh}}" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
+      </div>
+      <div class="fld"><label for="f-msg">{{form.notes}}</label><textarea id="f-msg" name="uwagi" placeholder="{{form.notesPh}}"></textarea></div>
+      <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" id="f-ok" required aria-describedby="e-ok"><span>{{form.consent}}</span></label>
+      <span class="err" id="e-ok" aria-live="polite"></span>
+      <button class="btn" type="submit">{{form.send}}<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <div class="ok" role="status">
+        <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
+        <h3>{{form.okTitle}}</h3>
+        <p id="ok-txt">{{form.okText}}</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg aria-hidden="true"><use href="#znak"/></svg><span>Perfekcyjna Czystość</span></a>
+    <div class="cols">
+      <div><h4>{{foot.contact}}</h4><p><a href="tel:+48577313847">577 313 847</a><br><a href="mailto:perfekcyjnaczystoscz@gmail.com">perfekcyjnaczystoscz@gmail.com</a></p></div>
+      <div><h4>{{foot.address}}</h4><p>ul. Paderewskiego 4C lok. 5<br>56-400 Oleśnica</p></div>
+      <div><h4>{{foot.services}}</h4><p>{{foot.servicesList}}</p></div>
+      <div><h4>{{foot.company}}</h4><p>PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO<br>NIP 6463015047 · REGON 529553637</p></div>
+    </div>
+    <p class="legal">© <span id="y">2026</span> Perfekcyjna Czystość · <a href="{{root}}polityka-prywatnosci.html">{{foot.privacy}}</a> · {{foot.illustr}}</p>
+  </div>
+</footer>
+
+<div class="callbar" id="callbar">
+  <a class="btn" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>{{cta.call}}</a>
+  <a class="btn ghost" href="#kontakt">{{cta.quote}}</a>
+</div>
+
+<script id="data" type="application/json">{{data}}</script>
+<script src="{{root}}js/main.js" defer></script>
+</body>
+</html>

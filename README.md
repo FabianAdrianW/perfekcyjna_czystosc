@@ -2,7 +2,9 @@
 
 Strona-wizytówka i lead page firmy sprzątającej z Oleśnicy. Statyczny HTML/CSS/JS, bez kroku budowania.
 
-- `index.html` · strona główna
+- `index.html`, `en/index.html`, `uk/index.html` · generowane, nie edytuj ręcznie
+- `src/template.html` + `src/i18n/{pl,en,uk}.json` · źródło stron i tłumaczeń → `python3 tools/build.py`
+- `tools/images.py <folder>` · przygotowanie zdjęć z Flow (hero-premium, przed/po-salon są wykrywane automatycznie)
 - `css/style.css` · tokeny i style (źródło: `brand/brandbook.config.json`)
 - `js/main.js` · dane usług/cennika/FAQ, animacje, formularz
 - `img/` · zdjęcia z Google Flow (WebP + JPG), ikony
@@ -17,4 +19,4 @@ Dowolny hosting statyczny (Cloudflare Pages, Netlify, GitHub Pages): katalog gł
 - endpoint formularza (`ENDPOINT` w `js/main.js`); bez niego formularz otwiera e-mail z danymi
 - treść polityki prywatności
 - potwierdzenia od właścicielki: hasło, jednostka „od 20 zł” przy oknach, obszar dojazdu
-- wersje UA/EN
+- tłumaczenia UA/EN do sprawdzenia przez właścicielkę

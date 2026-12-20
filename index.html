@@ -4,14 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sprzątanie mieszkań i domów Oleśnica | Perfekcyjna Czystość</title>
-<meta name="claude:search" content="Landing page of a home cleaning company in Oleśnica, Poland: services with prices, before and after slider, how ordering works, Google reviews, price list, FAQ and a contact form. Light linen page with serif headlines, sky-blue and yellow house logo, bright interior photos. Also called a cleaning service website or lead page.">
+<meta name="claude:search" content="Landing page of a home cleaning company in Oleśnica, Poland, in Polish, English and Ukrainian: services with prices, before and after slider, ordering steps, Google reviews, price list with photos, FAQ and a contact form. Light linen page with serif headlines and bright interior photos. Also called a cleaning service website or lead page.">
 <meta name="description" content="Sprzątanie mieszkań, domów i biur w Oleśnicy i okolicach. Mieszkanie od 120 zł, własne środki, 5,0 w Google. Zadzwoń: 577 313 847.">
-<!-- DO UZUPEŁNIENIA: docelowa domena -->
+<!-- DO UZUPEŁNIENIA: docelowa domena (SITE w tools/build.py) -->
 <link rel="canonical" href="https://perfekcyjnaczystosc-olesnica.pl/">
+<link rel="alternate" hreflang="pl" href="https://perfekcyjnaczystosc-olesnica.pl/">
+<link rel="alternate" hreflang="en" href="https://perfekcyjnaczystosc-olesnica.pl/en/">
+<link rel="alternate" hreflang="uk" href="https://perfekcyjnaczystosc-olesnica.pl/uk/">
+<link rel="alternate" hreflang="x-default" href="https://perfekcyjnaczystosc-olesnica.pl/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="Perfekcyjna Czystość · sprzątanie w Oleśnicy">
-<meta property="og:description" content="Mieszkania, domy, biura i okna. Ceny od 120 zł, własne środki, 5,0 w Google.">
+<meta property="og:description" content="Sprzątanie mieszkań, domów i biur w Oleśnicy i okolicach. Mieszkanie od 120 zł, własne środki, 5,0 w Google. Zadzwoń: 577 313 847.">
 <meta property="og:url" content="https://perfekcyjnaczystosc-olesnica.pl/">
 <meta property="og:image" content="https://perfekcyjnaczystosc-olesnica.pl/img/og.jpg">
 <meta name="theme-color" content="#F7F6F2">
@@ -20,12 +24,10 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="fonts/literata-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-salon-1280.webp" imagesrcset="img/hero-salon-1280.webp 1280w, img/hero-salon-1920.webp 1920w, img/hero-salon-2400.webp 2400w" imagesizes="(min-width: 984px) 55vw, 100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-salon-1280.webp" imagesrcset="img/hero-salon-900.webp 900w, img/hero-salon-1280.webp 1280w, img/hero-salon-1800.webp 1800w" imagesizes="(min-width: 984px) 50vw, 100vw" fetchpriority="high">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.replace('no-js','js')</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HouseCleaningService","name":"Perfekcyjna Czystość","legalName":"PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO","telephone":"+48577313847","email":"perfekcyjnaczystoscz@gmail.com","address":{"@type":"PostalAddress","streetAddress":"ul. Paderewskiego 4C lok. 5","postalCode":"56-400","addressLocality":"Oleśnica","addressCountry":"PL"},"areaServed":"Oleśnica i okolice","taxID":"6463015047","priceRange":"od 20 zł","knowsLanguage":["pl","uk","en"],"sameAs":["https://www.facebook.com/profile.php?id=61564933724421"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"21"}}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HouseCleaningService", "name": "Perfekcyjna Czystość", "legalName": "PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO", "url": "https://perfekcyjnaczystosc-olesnica.pl/", "image": "https://perfekcyjnaczystosc-olesnica.pl/img/og.jpg", "telephone": "+48577313847", "email": "perfekcyjnaczystoscz@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "ul. Paderewskiego 4C lok. 5", "postalCode": "56-400", "addressLocality": "Oleśnica", "addressCountry": "PL"}, "areaServed": "Oleśnica", "taxID": "6463015047", "knowsLanguage": ["pl", "uk", "en"], "sameAs": ["https://www.facebook.com/profile.php?id=61564933724421"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "21"}, "makesOffer": [{"@type": "Offer", "name": "Mieszkanie", "description": "od 120 zł"}, {"@type": "Offer", "name": "Dom", "description": "od 250 zł"}, {"@type": "Offer", "name": "Po remoncie", "description": "od 50 zł/godz."}, {"@type": "Offer", "name": "Biuro", "description": "od 100 zł"}, {"@type": "Offer", "name": "Mycie okien", "description": "od 20 zł"}, {"@type": "Offer", "name": "Ogród i podwórko", "description": "od 50 zł"}, {"@type": "Offer", "name": "Prasowanie", "description": "od 45 zł"}]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -38,6 +40,8 @@
   <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
   <symbol id="drop" viewBox="0 0 24 24"><path d="M12 3.5s6 6.4 6 10.6a6 6 0 0 1-12 0c0-4.2 6-10.6 6-10.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M9 6.5h10M9 12h10M9 17.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="5" cy="6.5" r="1.1" fill="currentColor"/><circle cx="5" cy="12" r="1.1" fill="currentColor"/><circle cx="5" cy="17.5" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
 
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -49,132 +53,117 @@
       <a href="#uslugi">Usługi</a><a href="#przed-po">Przed i po</a><a href="#cennik">Cennik</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a>
       <span class="ind" aria-hidden="true"></span>
     </nav>
-    <a class="btn cta" href="#kontakt">Umów sprzątanie</a>
-    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Otwórz menu"><i></i></button>
+    <div class="hdr-r">
+      <nav class="langs" aria-label="Język"><a href="" hreflang="pl" lang="pl" aria-current="page">PL</a><a href="en/" hreflang="en" lang="en">EN</a><a href="uk/" hreflang="uk" lang="uk">UA</a></nav>
+      <a class="btn cta" href="#kontakt">Umów sprzątanie</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Otwórz menu" data-open="Otwórz menu" data-close="Zamknij menu"><i></i></button>
+    </div>
   </div>
 </header>
 <div class="menu" id="menu" aria-hidden="true">
   <a href="#uslugi">Usługi</a><a href="#przed-po">Przed i po</a><a href="#cennik">Cennik</a><a href="#opinie">Opinie</a><a href="#faq">Pytania</a><a href="#kontakt">Kontakt</a>
   <a class="btn" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>Zadzwoń: 577 313 847</a>
+  <nav class="langs" aria-label="Język"><a href="" hreflang="pl" lang="pl" aria-current="page">PL</a><a href="en/" hreflang="en" lang="en">EN</a><a href="uk/" hreflang="uk" lang="uk">UA</a></nav>
 </div>
 
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h-hero">
-  <div class="wrap">
-    <div class="hero-txt">
-      
-      <h1 class="h1" id="h-hero">Czysty dom, spokojna głowa.</h1>
-      <p class="lead">Sprzątamy mieszkania, domy i biura. Przychodzimy o umówionej godzinie, z własnymi środkami. Mieszkanie od 120 zł.</p>
-      <div class="acts">
-        <a class="btn" href="#kontakt">Umów sprzątanie<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
-      </div>
-      <ul class="proof">
-        <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5,0</b> w Google · 21 opinii</span></li>
-        <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
-        <li><svg aria-hidden="true"><use href="#drop"/></svg>Własne środki czystości</li>
-      </ul>
+  <div class="hero-txt">
+    <h1 class="h1" id="h-hero">Czysty dom, spokojna głowa.</h1>
+    <p class="lead">Sprzątamy mieszkania, domy i biura w Oleśnicy i okolicach. Przychodzimy o umówionej godzinie, z własnymi środkami.</p>
+    <div class="acts">
+      <a class="btn" href="#kontakt">Umów sprzątanie<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
     </div>
-    <figure class="hero-img">
-      <picture>
-        <source type="image/webp" srcset="img/hero-salon-1280.webp 1280w, img/hero-salon-1920.webp 1920w, img/hero-salon-2400.webp 2400w" sizes="(min-width: 984px) 55vw, 100vw">
-        <img src="img/hero-salon.jpg" width="2400" height="1350" alt="Jasny salon po sprzątaniu, na parapecie żółta ściereczka" fetchpriority="high">
-      </picture>
-      <span class="wipe" aria-hidden="true"></span><span class="blade" aria-hidden="true"></span>
-      <figcaption>Scena ilustracyjna</figcaption>
-    </figure>
+    <ul class="proof">
+      <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5,0</b> w Google · 21 opinii</span></li>
+      <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
+      <li><svg aria-hidden="true"><use href="#drop"/></svg>Własne środki czystości</li>
+    </ul>
   </div>
+  <figure class="hero-img">
+    <picture>
+      <source type="image/webp" srcset="img/hero-salon-900.webp 900w, img/hero-salon-1280.webp 1280w, img/hero-salon-1800.webp 1800w" sizes="(min-width: 984px) 50vw, 100vw">
+      <img src="img/hero-salon.jpg" width="1440" height="1800" alt="Jasny, wysprzątany salon z parkietem i żółtą ściereczką na parapecie" fetchpriority="high">
+    </picture>
+    <span class="wipe" aria-hidden="true"></span><span class="blade" aria-hidden="true"></span>
+    <figcaption>Scena ilustracyjna</figcaption>
+  </figure>
 </section>
 
-<section class="sec" id="uslugi" aria-labelledby="h-uslugi">
+<section class="sec services" id="uslugi" aria-labelledby="h-uslugi">
   <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="h2 rv" id="h-uslugi">Wybierz, co mamy posprzątać.</h2></div>
-      <p class="lead rv">Ceny są orientacyjne. Dokładną kwotę podajemy po krótkiej rozmowie o metrażu i zakresie.</p>
-    </div>
+    <h2 class="h2 rv" id="h-uslugi">Wybierz, co mamy posprzątać.</h2>
+    <p class="lead rv">Siedem usług, każda z ceną wyjściową. Dokładną kwotę podajemy po krótkiej rozmowie o metrażu i zakresie.</p>
     <div class="tiles" id="tiles"></div>
   </div>
 </section>
 
-<section class="sec mist" id="przed-po" aria-labelledby="h-ba">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="h2 rv" id="h-ba">Ta sama łazienka. Przesuń i porównaj.</h2></div>
-      <p class="lead rv">Kamień na kabinie, zacieki na płytkach, rzeczy na umywalce. Tak wygląda różnica, za którą płacisz.</p>
+<section class="ba-sec" id="przed-po" aria-labelledby="h-ba">
+  <div class="wrap ba-head">
+    <h2 class="h2 rv" id="h-ba">Przesuń i zobacz różnicę.</h2>
+    <p class="lead rv">Ten sam pokój przed naszą wizytą i po niej.</p>
+  </div>
+  <div class="ba" id="ba">
+    <picture><source type="image/webp" srcset="img/przed-lazienka-900.webp 900w, img/przed-lazienka-1600.webp 1600w" sizes="100vw"><img class="b" src="img/przed-lazienka.jpg" width="1600" height="1067" alt="Pokój przed sprzątaniem" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="img/po-lazienka-900.webp 900w, img/po-lazienka-1600.webp 1600w" sizes="100vw"><img class="a" src="img/po-lazienka.jpg" width="1600" height="1067" alt="Ten sam pokój po sprzątaniu" loading="lazy"></picture>
+    <span class="tag t1">Przed</span><span class="tag t2">Po</span>
+    <input type="range" min="0" max="100" value="50" aria-label="Porównaj zdjęcie przed i po sprzątaniu">
+    <span class="handle" aria-hidden="true"><span class="knob"><svg><use href="#house"/></svg></span></span>
+  </div>
+  <p class="wrap note">Sceny ilustracyjne. Zdjęcia z prawdziwych zleceń są na naszym Facebooku.</p>
+</section>
+
+<section class="sec dark how" id="jak" aria-labelledby="h-jak">
+  <div class="wrap how-grid">
+    <div class="how-head">
+      <h2 class="h2 rv" id="h-jak">Wracasz do gotowego domu.</h2>
+      <p class="lead rv">Od telefonu do czystego mieszkania. Ty mówisz, co i kiedy, resztą zajmujemy się my.</p>
+      <a class="btn rv" href="#kontakt">Umów sprzątanie<svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-    <div class="ba rv" id="ba">
-      <picture><source type="image/webp" srcset="img/przed-lazienka-900.webp 900w, img/przed-lazienka-1600.webp 1600w" sizes="(min-width: 1280px) 1200px, 100vw"><img src="img/przed-lazienka.jpg" width="1600" height="1067" alt="Łazienka przed sprzątaniem: kamień na kabinie, rzeczy na umywalce, ręcznik na podłodze" loading="lazy"></picture>
-      <picture class="after"><source type="image/webp" srcset="img/po-lazienka-900.webp 900w, img/po-lazienka-1600.webp 1600w" sizes="(min-width: 1280px) 1200px, 100vw"><img src="img/po-lazienka.jpg" width="1600" height="1067" alt="Ta sama łazienka po sprzątaniu: czysta kabina, pusta umywalka, żółty ręcznik" loading="lazy"></picture>
-      <span class="tag t1">Przed</span><span class="tag t2">Po</span>
-      <input type="range" min="0" max="100" value="50" aria-label="Porównaj zdjęcie przed i po sprzątaniu">
-      <span class="handle" aria-hidden="true"><span class="knob"><svg><use href="#house"/></svg></span></span>
-    </div>
-    <p class="note">Sceny ilustracyjne. Zdjęcia z prawdziwych zleceń znajdziesz na naszym <a href="https://www.facebook.com/profile.php?id=61564933724421" rel="noopener">Facebooku</a>.</p>
+    <ol class="steps" id="steps"><li class="rv"><h3>Dzwonisz lub piszesz</h3><p>Telefon, Messenger, Instagram albo formularz na dole strony.</p></li><li class="rv"><h3>Ustalamy zakres i cenę</h3><p>Pytamy o metraż, pomieszczenia i okna. Cenę znasz przed przyjazdem.</p></li><li class="rv"><h3>Wybierasz termin</h3><p>Dzień i godzinę, które Ci pasują.</p></li><li class="rv"><h3>Sprzątamy</h3><p>Przyjeżdżamy na czas, z własnymi środkami i sprzętem.</p></li><li class="rv"><h3>Wracasz do czystego domu</h3><p>Sprawdzasz efekt i masz wolne popołudnie.</p></li></ol>
   </div>
 </section>
 
-<section class="sec dark" id="jak" aria-labelledby="h-jak">
+<section class="sec reviews" id="opinie" aria-labelledby="h-opinie">
   <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="h2 rv" id="h-jak">Wracasz do gotowego domu.</h2></div>
-      <p class="lead rv">Pięć kroków od telefonu do czystego mieszkania. Ty mówisz, co i kiedy. Resztą zajmujemy się my.</p>
-    </div>
-    <div class="track" id="track" aria-hidden="true"><i></i></div>
-    <ol class="steps">
-      <li class="rv"><h3>Dzwonisz lub piszesz</h3><p>Telefon, Messenger, Instagram albo formularz.</p></li>
-      <li class="rv"><h3>Ustalamy zakres</h3><p>Metraż, pomieszczenia, okna. Od razu podajemy cenę.</p></li>
-      <li class="rv"><h3>Wybierasz termin</h3><p>Dzień i godzinę, które Ci pasują.</p></li>
-      <li class="rv"><h3>Sprzątamy</h3><p>Przyjeżdżamy na czas, z własnymi środkami.</p></li>
-      <li class="rv"><h3>Odbierasz dom</h3><p>Sprawdzasz efekt i masz wolne popołudnie.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="sec" id="opinie" aria-labelledby="h-opinie">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="h2 rv" id="h-opinie">Tak piszą o nas klienci.</h2></div>
-      <p class="lead rv">Fragmenty opinii z naszej wizytówki Google.</p>
-    </div>
+    <h2 class="sr" id="h-opinie">Opinie klientów</h2>
+    <figure class="big-q rv">
+      <div class="stars" role="img" aria-label="5/5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+      <blockquote>„Świetna usługa! Punktualnie, szybko i bardzo dokładnie. Mieszkanie po sprzątaniu wygląda wspaniale.”</blockquote>
+      <figcaption>Светлана О. · opinia w Google</figcaption>
+    </figure>
     <div class="revs">
-      <figure class="rev rv"><div class="stars" aria-label="5 na 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>„Świetna usługa! Punktualnie, szybko i bardzo dokładnie. Mieszkanie po sprzątaniu wygląda wspaniale.”</blockquote><cite>Светлана О. · Google</cite></figure>
-      <figure class="rev rv"><div class="stars" aria-label="5 na 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>„Mieszkanie zostało posprzątane niezwykle dokładnie, szybko i profesjonalnie. Pani była punktualna, sympatyczna…”</blockquote><cite>Олександр · Google</cite></figure>
-      <figure class="rev rv"><div class="stars" aria-label="5 na 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>„Pani pracuje bardzo dokładnie, sprawnie i z ogromnym zaangażowaniem.”</blockquote><cite>Wiktoria P. · Google</cite></figure>
-    </div>
-    <div class="score rv"><b>5,0</b><span>średnia z 21 opinii w Google</span><a href="https://www.google.com/search?q=Perfekcyjna+Czysto%C5%9B%C4%87+Ole%C5%9Bnica+opinie" rel="noopener">Zobacz wszystkie opinie</a></div>
-  </div>
-</section>
-
-<section class="sec mist" id="cennik" aria-labelledby="h-cennik">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="h2 rv" id="h-cennik">Ceny znasz, zanim zadzwonisz.</h2></div>
-      <p class="lead rv">To ceny wyjściowe. Ostateczna kwota zależy od metrażu, stanu i zakresu prac.</p>
-    </div>
-    <div class="prices rv" id="prices"></div>
-  </div>
-</section>
-
-<section class="sec" id="o-nas" aria-labelledby="h-onas">
-  <div class="wrap about">
-    <figure class="ph rv"><picture><source type="image/webp" srcset="img/perspektywa-zespol-700.webp 700w, img/perspektywa-zespol-1100.webp 1100w" sizes="(min-width: 984px) 40vw, 100vw"><img src="img/perspektywa-zespol.jpg" width="1100" height="1375" alt="Osoba sprzątająca wchodzi do jasnego mieszkania z wiadrem i żółtymi rękawicami (scena ilustracyjna)" loading="lazy"></picture></figure>
-    <div>
-      
-      <h2 class="h2 rv" id="h-onas">Kto do Ciebie przyjdzie.</h2>
-      <p class="lead rv">Mały zespół z Oleśnicy. Każda z nas pracowała wcześniej w firmach sprzątających, więc wiemy, gdzie zbiera się brud i jak go usunąć.</p>
-      <ul class="facts">
-        <li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>Przed sprzątaniem omawiamy z Tobą wszystkie szczegóły i życzenia.</li>
-        <li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>Używamy sprawdzonych środków czystości, które przywozimy ze sobą.</li>
-        <li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>Mówimy po polsku, ukraińsku i angielsku.</li>
-        <li class="rv"><svg aria-hidden="true"><use href="#pin"/></svg>Dojeżdżamy w Oleśnicy i okolicach.</li>
-      </ul>
+      <figure class="rev rv"><div class="stars" role="img" aria-label="5/5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>„Mieszkanie zostało posprzątane niezwykle dokładnie, szybko i profesjonalnie.”</blockquote><figcaption>Олександр · Google</figcaption></figure>
+      <figure class="rev rv"><div class="stars" role="img" aria-label="5/5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>„Pani pracuje bardzo dokładnie, sprawnie i z ogromnym zaangażowaniem.”</blockquote><figcaption>Wiktoria P. · Google</figcaption></figure>
+      <div class="score rv"><b>5,0</b><span>średnia z 21 opinii w Google</span><a href="https://www.google.com/search?q=Perfekcyjna+Czysto%C5%9B%C4%87+Ole%C5%9Bnica+opinie" rel="noopener">Wszystkie opinie<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
     </div>
   </div>
 </section>
 
-<section class="sec mist" id="faq" aria-labelledby="h-faq">
-  <div class="wrap">
-    <div class="sec-head"><div><h2 class="h2 rv" id="h-faq">Zanim zadzwonisz.</h2></div></div>
+<section class="sec pricing mist" id="cennik" aria-labelledby="h-cennik">
+  <div class="wrap price-grid">
+    <div class="price-aside">
+      <h2 class="h2 rv" id="h-cennik">Ceny znasz, zanim zadzwonisz.</h2>
+      <p class="lead rv">Ceny wyjściowe. Ostateczna kwota zależy od metrażu, stanu i zakresu prac.</p>
+      <figure class="preview rv" id="preview" aria-hidden="true"></figure>
+    </div>
+    <div class="plist rv" id="plist"></div>
+  </div>
+</section>
+
+<section class="about" id="o-nas" aria-labelledby="h-onas">
+  <figure class="about-img rv"><picture><source type="image/webp" srcset="img/perspektywa-zespol-700.webp 700w, img/perspektywa-zespol-1100.webp 1100w" sizes="(min-width: 984px) 45vw, 100vw"><img src="img/perspektywa-zespol.jpg" width="1100" height="1375" alt="Osoba sprzątająca wchodzi do jasnego mieszkania z wiadrem (scena ilustracyjna)" loading="lazy"></picture></figure>
+  <div class="about-txt">
+    <h2 class="h2 rv" id="h-onas">Kto do Ciebie przyjdzie.</h2>
+    <p class="lead rv">Mały zespół z Oleśnicy. Każda z nas pracowała wcześniej w firmach sprzątających.</p>
+    <ul class="facts"><li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>Przed sprzątaniem omawiamy z Tobą szczegóły i życzenia.</li><li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>Przywozimy sprawdzone środki czystości i sprzęt.</li><li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>Mówimy po polsku, ukraińsku i angielsku.</li><li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>Dojeżdżamy w Oleśnicy i okolicach.</li></ul>
+  </div>
+</section>
+
+<section class="sec mist faq-sec" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div class="faq-head"><h2 class="h2 rv" id="h-faq">Zanim zadzwonisz.</h2><p class="lead rv">Nie ma tu Twojego pytania? Zadzwoń, odpowiemy od ręki.</p></div>
     <div class="faq" id="faqlist"></div>
   </div>
 </section>
@@ -182,14 +171,13 @@
 <section class="sec dark" id="kontakt" aria-labelledby="h-kontakt">
   <div class="wrap contact">
     <div>
-      
       <h2 class="h2 rv" id="h-kontakt">Umów sprzątanie.</h2>
       <p class="lead rv">Najszybciej przez telefon. Możesz też zostawić numer, oddzwonimy.</p>
       <a class="phone rv" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
       <div class="cdata rv">
         <a href="mailto:perfekcyjnaczystoscz@gmail.com">perfekcyjnaczystoscz@gmail.com</a>
         <span>ul. Paderewskiego 4C lok. 5, 56-400 Oleśnica</span>
-        <a href="https://www.facebook.com/profile.php?id=61564933724421" rel="noopener">Facebook i Messenger</a>
+        <a href="https://www.facebook.com/profile.php?id=61564933724421" rel="noopener">Facebook · Messenger</a>
       </div>
     </div>
     <form class="form rv" id="form" novalidate>
@@ -206,7 +194,7 @@
       <div class="fld"><label for="f-msg">Uwagi (opcjonalnie)</label><textarea id="f-msg" name="uwagi" placeholder="Np. dwie łazienki, okna balkonowe, pies w domu"></textarea></div>
       <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" id="f-ok" required aria-describedby="e-ok"><span>Zgadzam się na kontakt w sprawie wyceny. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</span></label>
-      <span class="err" id="e-ok" aria-live="polite" style="color:#B42318;font-size:.875rem"></span>
+      <span class="err" id="e-ok" aria-live="polite"></span>
       <button class="btn" type="submit">Wyślij zgłoszenie<svg aria-hidden="true"><use href="#arrow"/></svg></button>
       <div class="ok" role="status">
         <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
@@ -236,6 +224,7 @@
   <a class="btn ghost" href="#kontakt">Wycena</a>
 </div>
 
+<script id="data" type="application/json">{"js": {"scope": "Zakres", "scopeTitle": "Między innymi", "scopeNote": "Potrzebujesz czegoś innego? Powiedz przy umawianiu, dopiszemy to do zlecenia.", "close": "Zamknij", "errService": "Wybierz usługę.", "errPhone": "Podaj numer telefonu, np. 500 600 700.", "errConsent": "Zaznacz zgodę na kontakt.", "errSend": "Nie udało się wysłać. Spróbuj ponownie albo zadzwoń: 577 313 847.", "mailSubject": "Wycena sprzątania", "mailOk": "Otworzyliśmy Twoją pocztę z gotową wiadomością. Wyślij ją albo zadzwoń: 577 313 847.", "lService": "Usługa", "lArea": "Metraż", "lDate": "Termin", "lPhone": "Telefon", "lNotes": "Uwagi"}, "list": [{"id": "mieszkanie", "name": "Mieszkanie", "price": "od 120 zł", "desc": "Regularnie albo jednorazowo, bez zabierania weekendu.", "more": ["Kuchnia: blaty, fronty, zlew, płyta", "Łazienka: kabina, armatura, WC, lustra", "Kurze, odkurzanie, mycie podłóg", "Sprzątanie przed i po wynajmie"]}, {"id": "dom", "name": "Dom", "price": "od 250 zł", "desc": "Cały dom w jeden dzień.", "more": ["Wszystkie kondygnacje i schody", "Kuchnia, łazienki, pokoje", "Sprzątanie generalne i przedświąteczne"]}, {"id": "po-remoncie", "name": "Po remoncie", "price": "od 50 zł/godz.", "desc": "Pył znika, można się wprowadzać.", "more": ["Pył budowlany ze ścian, parapetów i podłóg", "Resztki farby i fug", "Okna i drzwi po remoncie"]}, {"id": "biuro", "name": "Biuro", "price": "od 100 zł", "desc": "Rano wszystko jest na swoim miejscu.", "more": ["Biurka, aneks kuchenny, łazienka", "Podłogi i przeszklenia", "Termin poza godzinami pracy"]}, {"id": "okna", "name": "Mycie okien", "price": "od 20 zł", "desc": "Szyby bez smug, więcej światła w domu.", "more": ["Szyby z obu stron", "Ramy i parapety", "Samo mycie okien, bez sprzątania"]}, {"id": "ogrod", "name": "Ogród i podwórko", "price": "od 50 zł", "desc": "Podwórko gotowe na gości.", "more": ["Zamiatanie kostki i tarasu", "Grabienie i zbieranie liści", "Porządek przy wejściu"]}, {"id": "prasowanie", "name": "Prasowanie", "price": "od 45 zł", "desc": "Szafa gotowa na cały tydzień.", "more": ["Pościel", "Odzież", "Zasłony i inne tekstylia"]}], "faq": [["Ile kosztuje sprzątanie mieszkania?", "Od 120 zł. Dokładną cenę podajemy po rozmowie o metrażu, liczbie łazienek i zakresie prac."], ["Czy macie własne środki czystości?", "Tak, przywozimy sprawdzone środki i sprzęt. Jeśli wolisz, żebyśmy użyli Twoich, powiedz o tym przy umawianiu."], ["Czy posprzątacie coś, czego nie ma w zakresie?", "Zwykle tak. Zakres przy usługach to przykłady. Powiedz, czego potrzebujesz, a dopiszemy to do zlecenia."], ["Gdzie dojeżdżacie?", "Sprzątamy w Oleśnicy i okolicach. Zadzwoń, jeśli nie wiesz, czy dojedziemy do Twojej miejscowości."], ["W jakim języku mogę się umówić?", "Po polsku, ukraińsku albo angielsku."], ["Czy mogę zamówić samo mycie okien albo prasowanie?", "Tak. Mycie okien zaczyna się od 20 zł, prasowanie od 45 zł."]], "root": ""}</script>
 <script src="js/main.js" defer></script>
 </body>
 </html>

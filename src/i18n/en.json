@@ -1,0 +1,95 @@
+{
+  "lang": "en", "ogLocale": "en_GB", "path": "en/",
+  "meta": {
+    "title": "House and Apartment Cleaning in Oleśnica | Perfekcyjna Czystość",
+    "description": "Apartment, house and office cleaning in Oleśnica, Poland. Apartments from 120 PLN, our own supplies, rated 5.0 on Google. Call +48 577 313 847.",
+    "ogTitle": "Perfekcyjna Czystość · cleaning in Oleśnica"
+  },
+  "ui": {
+    "skip": "Skip to content", "home": "Perfekcyjna Czystość, home", "navLabel": "Main", "langLabel": "Language",
+    "menuOpen": "Open menu", "menuClose": "Close menu", "illustrative": "Illustrative scene"
+  },
+  "nav": { "services": "Services", "ba": "Before & after", "prices": "Prices", "reviews": "Reviews", "faq": "FAQ", "contact": "Contact" },
+  "cta": { "book": "Book a cleaning", "call": "Call", "callFull": "Call: 577 313 847", "quote": "Get a quote" },
+  "hero": {
+    "h1": "A clean home, a clear mind.",
+    "lead": "We clean apartments, houses and offices in Oleśnica and nearby. We arrive on time and bring our own supplies.",
+    "proofRating": "<b>5.0</b> on Google · 21 reviews",
+    "proofSupplies": "Our own cleaning supplies",
+    "alt": "Bright, spotless living room with parquet floor and a yellow cloth on the windowsill"
+  },
+  "services": { "h2": "Choose what we should clean.", "lead": "Seven services, each with a starting price. We confirm the exact price after a short chat about size and scope." },
+  "ba": {
+    "h2": "Drag to see the difference.", "lead": "The same room before and after our visit.",
+    "before": "Before", "after": "After", "slider": "Compare the photo before and after cleaning",
+    "altBefore": "Room before cleaning", "altAfter": "The same room after cleaning",
+    "note": "Illustrative scenes. Photos from real jobs are on our Facebook page."
+  },
+  "how": { "h2": "Come home to a ready home.", "lead": "From the first call to a clean apartment. You tell us what and when, we take care of the rest." },
+  "steps": [
+    ["Call or message us", "Phone, Messenger, Instagram or the form at the bottom of the page."],
+    ["We agree the scope and price", "We ask about the size, rooms and windows. You know the price before we arrive."],
+    ["Pick a date", "The day and time that suit you."],
+    ["We clean", "We arrive on time with our own supplies and equipment."],
+    ["Come back to a clean home", "Check the result and enjoy a free afternoon."]
+  ],
+  "reviews": {
+    "h2": "Customer reviews",
+    "q1": "“Great service! Punctual, quick and very thorough. The apartment looks wonderful after the cleaning.”", "a1": "Svetlana O. · Google review, translated from Polish",
+    "q2": "“The apartment was cleaned extremely thoroughly, quickly and professionally.”", "a2": "Oleksandr · Google, translated",
+    "q3": "“She works very carefully, efficiently and with great dedication.”", "a3": "Wiktoria P. · Google, translated",
+    "score": "average of 21 Google reviews", "all": "All reviews"
+  },
+  "prices": { "h2": "Know the price before you call.", "lead": "Starting prices. The final amount depends on size, condition and scope of work." },
+  "about": {
+    "h2": "Who will come to you.",
+    "lead": "A small team from Oleśnica. Each of us has worked for cleaning companies before.",
+    "alt": "Cleaner entering a bright apartment with a bucket (illustrative scene)"
+  },
+  "facts": [
+    "Before we start, we go through the details and your wishes.",
+    "We bring tried and tested cleaning supplies and equipment.",
+    "We speak Polish, Ukrainian and English.",
+    "We work in Oleśnica and the surrounding area."
+  ],
+  "faq": { "h2": "Before you call.", "lead": "Can't find your question? Call us and we'll answer right away." },
+  "contact": { "h2": "Book a cleaning.", "lead": "Calling is fastest. You can also leave your number and we'll call you back." },
+  "form": {
+    "service": "Service", "choose": "Choose", "area": "Size (m²)", "areaPh": "e.g. 55", "date": "Preferred date",
+    "phone": "Phone", "phonePh": "e.g. 500 600 700", "notes": "Notes (optional)", "notesPh": "E.g. two bathrooms, balcony windows, a dog at home",
+    "consent": "I agree to be contacted about a quote. Details in the <a href=\"{{root}}polityka-prywatnosci.html\">privacy policy</a> (in Polish).",
+    "send": "Send request", "okTitle": "Thank you.", "okText": "We'll call you back to agree the price and date."
+  },
+  "foot": { "contact": "Contact", "address": "Address", "services": "Services", "servicesList": "Apartments · Houses · Offices<br>After renovation · Windows · Ironing", "company": "Company", "privacy": "Privacy policy", "illustr": "Photos on this site are illustrative scenes." },
+  "js": {
+    "scope": "Scope", "scopeTitle": "Including", "scopeNote": "Need something else? Tell us when booking and we'll add it.", "close": "Close",
+    "errService": "Choose a service.", "errPhone": "Enter a phone number, e.g. 500 600 700.", "errConsent": "Please tick the consent box.",
+    "errSend": "Sending failed. Try again or call 577 313 847.",
+    "mailSubject": "Cleaning quote", "mailOk": "We opened your email app with a ready message. Send it or call 577 313 847.",
+    "lService": "Service", "lArea": "Size", "lDate": "Date", "lPhone": "Phone", "lNotes": "Notes"
+  },
+  "list": [
+    {"id": "mieszkanie", "name": "Apartment", "price": "from 120 PLN", "desc": "Regular or one-off, without losing your weekend.",
+     "more": ["Kitchen: worktops, cabinet fronts, sink, hob", "Bathroom: shower, fittings, toilet, mirrors", "Dusting, vacuuming, mopping", "Cleaning before and after tenants"]},
+    {"id": "dom", "name": "House", "price": "from 250 PLN", "desc": "The whole house in one day.",
+     "more": ["All floors and stairs", "Kitchen, bathrooms, rooms", "Deep cleaning and pre-holiday cleaning"]},
+    {"id": "po-remoncie", "name": "After renovation", "price": "from 50 PLN/hour", "desc": "The dust is gone, you can move in.",
+     "more": ["Construction dust from walls, sills and floors", "Paint and grout residue", "Windows and doors after works"]},
+    {"id": "biuro", "name": "Office", "price": "from 100 PLN", "desc": "Everything in place in the morning.",
+     "more": ["Desks, kitchenette, bathroom", "Floors and glass partitions", "Outside working hours"]},
+    {"id": "okna", "name": "Window cleaning", "price": "from 20 PLN", "desc": "Streak-free glass, more light at home.",
+     "more": ["Glass on both sides", "Frames and sills", "Windows only, no other cleaning needed"]},
+    {"id": "ogrod", "name": "Garden and yard", "price": "from 50 PLN", "desc": "A yard ready for guests.",
+     "more": ["Sweeping paving and terrace", "Raking and collecting leaves", "Tidying the entrance"]},
+    {"id": "prasowanie", "name": "Ironing", "price": "from 45 PLN", "desc": "A wardrobe ready for the whole week.",
+     "more": ["Bed linen", "Clothes", "Curtains and other textiles"]}
+  ],
+  "faqList": [
+    ["How much does apartment cleaning cost?", "From 120 PLN. We give the exact price after a chat about size, number of bathrooms and scope."],
+    ["Do you bring your own supplies?", "Yes, we bring tried and tested supplies and equipment. If you prefer we use yours, just tell us when booking."],
+    ["Will you clean something not listed in the scope?", "Usually yes. The scope lists are examples. Tell us what you need and we'll add it to the job."],
+    ["Where do you work?", "In Oleśnica and the surrounding area. Call us if you're not sure we reach your town."],
+    ["Which languages do you speak?", "Polish, Ukrainian and English."],
+    ["Can I book only window cleaning or ironing?", "Yes. Window cleaning starts at 20 PLN, ironing at 45 PLN."]
+  ]
+}

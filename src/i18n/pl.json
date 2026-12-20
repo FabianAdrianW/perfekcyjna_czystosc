@@ -1,0 +1,95 @@
+{
+  "lang": "pl", "ogLocale": "pl_PL", "path": "",
+  "meta": {
+    "title": "Sprzątanie mieszkań i domów Oleśnica | Perfekcyjna Czystość",
+    "description": "Sprzątanie mieszkań, domów i biur w Oleśnicy i okolicach. Mieszkanie od 120 zł, własne środki, 5,0 w Google. Zadzwoń: 577 313 847.",
+    "ogTitle": "Perfekcyjna Czystość · sprzątanie w Oleśnicy"
+  },
+  "ui": {
+    "skip": "Przejdź do treści", "home": "Perfekcyjna Czystość, strona główna", "navLabel": "Główna", "langLabel": "Język",
+    "menuOpen": "Otwórz menu", "menuClose": "Zamknij menu", "illustrative": "Scena ilustracyjna"
+  },
+  "nav": { "services": "Usługi", "ba": "Przed i po", "prices": "Cennik", "reviews": "Opinie", "faq": "Pytania", "contact": "Kontakt" },
+  "cta": { "book": "Umów sprzątanie", "call": "Zadzwoń", "callFull": "Zadzwoń: 577 313 847", "quote": "Wycena" },
+  "hero": {
+    "h1": "Czysty dom, spokojna głowa.",
+    "lead": "Sprzątamy mieszkania, domy i biura w Oleśnicy i okolicach. Przychodzimy o umówionej godzinie, z własnymi środkami.",
+    "proofRating": "<b>5,0</b> w Google · 21 opinii",
+    "proofSupplies": "Własne środki czystości",
+    "alt": "Jasny, wysprzątany salon z parkietem i żółtą ściereczką na parapecie"
+  },
+  "services": { "h2": "Wybierz, co mamy posprzątać.", "lead": "Siedem usług, każda z ceną wyjściową. Dokładną kwotę podajemy po krótkiej rozmowie o metrażu i zakresie." },
+  "ba": {
+    "h2": "Przesuń i zobacz różnicę.", "lead": "Ten sam pokój przed naszą wizytą i po niej.",
+    "before": "Przed", "after": "Po", "slider": "Porównaj zdjęcie przed i po sprzątaniu",
+    "altBefore": "Pokój przed sprzątaniem", "altAfter": "Ten sam pokój po sprzątaniu",
+    "note": "Sceny ilustracyjne. Zdjęcia z prawdziwych zleceń są na naszym Facebooku."
+  },
+  "how": { "h2": "Wracasz do gotowego domu.", "lead": "Od telefonu do czystego mieszkania. Ty mówisz, co i kiedy, resztą zajmujemy się my." },
+  "steps": [
+    ["Dzwonisz lub piszesz", "Telefon, Messenger, Instagram albo formularz na dole strony."],
+    ["Ustalamy zakres i cenę", "Pytamy o metraż, pomieszczenia i okna. Cenę znasz przed przyjazdem."],
+    ["Wybierasz termin", "Dzień i godzinę, które Ci pasują."],
+    ["Sprzątamy", "Przyjeżdżamy na czas, z własnymi środkami i sprzętem."],
+    ["Wracasz do czystego domu", "Sprawdzasz efekt i masz wolne popołudnie."]
+  ],
+  "reviews": {
+    "h2": "Opinie klientów",
+    "q1": "„Świetna usługa! Punktualnie, szybko i bardzo dokładnie. Mieszkanie po sprzątaniu wygląda wspaniale.”", "a1": "Светлана О. · opinia w Google",
+    "q2": "„Mieszkanie zostało posprzątane niezwykle dokładnie, szybko i profesjonalnie.”", "a2": "Олександр · Google",
+    "q3": "„Pani pracuje bardzo dokładnie, sprawnie i z ogromnym zaangażowaniem.”", "a3": "Wiktoria P. · Google",
+    "score": "średnia z 21 opinii w Google", "all": "Wszystkie opinie"
+  },
+  "prices": { "h2": "Ceny znasz, zanim zadzwonisz.", "lead": "Ceny wyjściowe. Ostateczna kwota zależy od metrażu, stanu i zakresu prac." },
+  "about": {
+    "h2": "Kto do Ciebie przyjdzie.",
+    "lead": "Mały zespół z Oleśnicy. Każda z nas pracowała wcześniej w firmach sprzątających.",
+    "alt": "Osoba sprzątająca wchodzi do jasnego mieszkania z wiadrem (scena ilustracyjna)"
+  },
+  "facts": [
+    "Przed sprzątaniem omawiamy z Tobą szczegóły i życzenia.",
+    "Przywozimy sprawdzone środki czystości i sprzęt.",
+    "Mówimy po polsku, ukraińsku i angielsku.",
+    "Dojeżdżamy w Oleśnicy i okolicach."
+  ],
+  "faq": { "h2": "Zanim zadzwonisz.", "lead": "Nie ma tu Twojego pytania? Zadzwoń, odpowiemy od ręki." },
+  "contact": { "h2": "Umów sprzątanie.", "lead": "Najszybciej przez telefon. Możesz też zostawić numer, oddzwonimy." },
+  "form": {
+    "service": "Usługa", "choose": "Wybierz", "area": "Metraż (m²)", "areaPh": "np. 55", "date": "Preferowany termin",
+    "phone": "Telefon", "phonePh": "np. 500 600 700", "notes": "Uwagi (opcjonalnie)", "notesPh": "Np. dwie łazienki, okna balkonowe, pies w domu",
+    "consent": "Zgadzam się na kontakt w sprawie wyceny. Szczegóły w <a href=\"{{root}}polityka-prywatnosci.html\">polityce prywatności</a>.",
+    "send": "Wyślij zgłoszenie", "okTitle": "Dziękujemy.", "okText": "Oddzwonimy, żeby ustalić cenę i termin."
+  },
+  "foot": { "contact": "Kontakt", "address": "Adres", "services": "Usługi", "servicesList": "Mieszkania · Domy · Biura<br>Po remoncie · Okna · Prasowanie", "company": "Firma", "privacy": "Polityka prywatności", "illustr": "Zdjęcia na stronie to sceny ilustracyjne." },
+  "js": {
+    "scope": "Zakres", "scopeTitle": "Między innymi", "scopeNote": "Potrzebujesz czegoś innego? Powiedz przy umawianiu, dopiszemy to do zlecenia.", "close": "Zamknij",
+    "errService": "Wybierz usługę.", "errPhone": "Podaj numer telefonu, np. 500 600 700.", "errConsent": "Zaznacz zgodę na kontakt.",
+    "errSend": "Nie udało się wysłać. Spróbuj ponownie albo zadzwoń: 577 313 847.",
+    "mailSubject": "Wycena sprzątania", "mailOk": "Otworzyliśmy Twoją pocztę z gotową wiadomością. Wyślij ją albo zadzwoń: 577 313 847.",
+    "lService": "Usługa", "lArea": "Metraż", "lDate": "Termin", "lPhone": "Telefon", "lNotes": "Uwagi"
+  },
+  "list": [
+    {"id": "mieszkanie", "name": "Mieszkanie", "price": "od 120 zł", "desc": "Regularnie albo jednorazowo, bez zabierania weekendu.",
+     "more": ["Kuchnia: blaty, fronty, zlew, płyta", "Łazienka: kabina, armatura, WC, lustra", "Kurze, odkurzanie, mycie podłóg", "Sprzątanie przed i po wynajmie"]},
+    {"id": "dom", "name": "Dom", "price": "od 250 zł", "desc": "Cały dom w jeden dzień.",
+     "more": ["Wszystkie kondygnacje i schody", "Kuchnia, łazienki, pokoje", "Sprzątanie generalne i przedświąteczne"]},
+    {"id": "po-remoncie", "name": "Po remoncie", "price": "od 50 zł/godz.", "desc": "Pył znika, można się wprowadzać.",
+     "more": ["Pył budowlany ze ścian, parapetów i podłóg", "Resztki farby i fug", "Okna i drzwi po remoncie"]},
+    {"id": "biuro", "name": "Biuro", "price": "od 100 zł", "desc": "Rano wszystko jest na swoim miejscu.",
+     "more": ["Biurka, aneks kuchenny, łazienka", "Podłogi i przeszklenia", "Termin poza godzinami pracy"]},
+    {"id": "okna", "name": "Mycie okien", "price": "od 20 zł", "desc": "Szyby bez smug, więcej światła w domu.",
+     "more": ["Szyby z obu stron", "Ramy i parapety", "Samo mycie okien, bez sprzątania"]},
+    {"id": "ogrod", "name": "Ogród i podwórko", "price": "od 50 zł", "desc": "Podwórko gotowe na gości.",
+     "more": ["Zamiatanie kostki i tarasu", "Grabienie i zbieranie liści", "Porządek przy wejściu"]},
+    {"id": "prasowanie", "name": "Prasowanie", "price": "od 45 zł", "desc": "Szafa gotowa na cały tydzień.",
+     "more": ["Pościel", "Odzież", "Zasłony i inne tekstylia"]}
+  ],
+  "faqList": [
+    ["Ile kosztuje sprzątanie mieszkania?", "Od 120 zł. Dokładną cenę podajemy po rozmowie o metrażu, liczbie łazienek i zakresie prac."],
+    ["Czy macie własne środki czystości?", "Tak, przywozimy sprawdzone środki i sprzęt. Jeśli wolisz, żebyśmy użyli Twoich, powiedz o tym przy umawianiu."],
+    ["Czy posprzątacie coś, czego nie ma w zakresie?", "Zwykle tak. Zakres przy usługach to przykłady. Powiedz, czego potrzebujesz, a dopiszemy to do zlecenia."],
+    ["Gdzie dojeżdżacie?", "Sprzątamy w Oleśnicy i okolicach. Zadzwoń, jeśli nie wiesz, czy dojedziemy do Twojej miejscowości."],
+    ["W jakim języku mogę się umówić?", "Po polsku, ukraińsku albo angielsku."],
+    ["Czy mogę zamówić samo mycie okien albo prasowanie?", "Tak. Mycie okien zaczyna się od 20 zł, prasowanie od 45 zł."]
+  ]
+}
