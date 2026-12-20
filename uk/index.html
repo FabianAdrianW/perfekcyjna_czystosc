@@ -24,7 +24,8 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="preload" href="../fonts/literata-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="../img/hero-salon-1280.webp" imagesrcset="../img/hero-salon-900.webp 900w, ../img/hero-salon-1280.webp 1280w, ../img/hero-salon-1800.webp 1800w" imagesizes="(min-width: 984px) 50vw, 100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 984px)" href="../img/hero-wide-1920.webp" imagesrcset="../img/hero-wide-1280.webp 1280w, ../img/hero-wide-1920.webp 1920w, ../img/hero-wide-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 983px)" href="../img/hero-tall-900.webp" imagesrcset="../img/hero-tall-900.webp 900w, ../img/hero-tall-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="../css/style.css">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HouseCleaningService", "name": "Perfekcyjna Czystość", "legalName": "PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO", "url": "https://perfekcyjnaczystosc-olesnica.pl/uk/", "image": "https://perfekcyjnaczystosc-olesnica.pl/img/og.jpg", "telephone": "+48577313847", "email": "perfekcyjnaczystoscz@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "ul. Paderewskiego 4C lok. 5", "postalCode": "56-400", "addressLocality": "Oleśnica", "addressCountry": "PL"}, "areaServed": "Oleśnica", "taxID": "6463015047", "knowsLanguage": ["pl", "uk", "en"], "sameAs": ["https://www.facebook.com/profile.php?id=61564933724421"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "21"}, "makesOffer": [{"@type": "Offer", "name": "Квартира", "description": "від 120 zł"}, {"@type": "Offer", "name": "Будинок", "description": "від 250 zł"}, {"@type": "Offer", "name": "Після ремонту", "description": "від 50 zł/год"}, {"@type": "Offer", "name": "Офіс", "description": "від 100 zł"}, {"@type": "Offer", "name": "Миття вікон", "description": "від 20 zł"}, {"@type": "Offer", "name": "Сад і подвір’я", "description": "від 50 zł"}, {"@type": "Offer", "name": "Прасування", "description": "від 45 zł"}]}</script>
@@ -68,27 +69,27 @@
 
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h-hero">
-  <div class="hero-txt">
-    <h1 class="h1" id="h-hero">Чистий дім, спокійна голова.</h1>
-    <p class="lead">Прибираємо квартири, будинки та офіси в Олесниці та околицях. Приходимо вчасно, з власними засобами.</p>
-    <div class="acts">
-      <a class="btn" href="#kontakt">Замовити прибирання<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+  <picture class="hero-bg">
+    <source media="(min-width: 984px)" type="image/webp" srcset="../img/hero-wide-1280.webp 1280w, ../img/hero-wide-1920.webp 1920w, ../img/hero-wide-2560.webp 2560w" sizes="100vw">
+    <source type="image/webp" srcset="../img/hero-tall-900.webp 900w, ../img/hero-tall-1280.webp 1280w" sizes="100vw">
+    <img src="../img/hero-wide.jpg" width="2560" height="1440" alt="Світла елегантна вітальня після прибирання: паркет ялинкою, диван і тюльпани на столику" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1 class="h1" id="h-hero">Чистий дім, спокійна голова.</h1>
+      <p class="lead">Прибираємо квартири, будинки та офіси в Олесниці та околицях. Приходимо вчасно, з власними засобами.</p>
+      <div class="acts">
+        <a class="btn" href="#kontakt">Замовити прибирання<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+      </div>
+      <ul class="proof">
+        <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5,0</b> у Google · 21 відгук</span></li>
+        <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
+        <li><svg aria-hidden="true"><use href="#drop"/></svg>Власні засоби для прибирання</li>
+      </ul>
     </div>
-    <ul class="proof">
-      <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5,0</b> у Google · 21 відгук</span></li>
-      <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
-      <li><svg aria-hidden="true"><use href="#drop"/></svg>Власні засоби для прибирання</li>
-    </ul>
   </div>
-  <figure class="hero-img">
-    <picture>
-      <source type="image/webp" srcset="../img/hero-salon-900.webp 900w, ../img/hero-salon-1280.webp 1280w, ../img/hero-salon-1800.webp 1800w" sizes="(min-width: 984px) 50vw, 100vw">
-      <img src="../img/hero-salon.jpg" width="1440" height="1800" alt="Світла, прибрана вітальня з паркетом і жовтою серветкою на підвіконні" fetchpriority="high">
-    </picture>
-    <span class="wipe" aria-hidden="true"></span><span class="blade" aria-hidden="true"></span>
-    <figcaption>Ілюстративна сцена</figcaption>
-  </figure>
+  <span class="hero-cap">Ілюстративна сцена</span>
 </section>
 
 <section class="sec services" id="uslugi" aria-labelledby="h-uslugi">
@@ -102,11 +103,11 @@
 <section class="ba-sec" id="przed-po" aria-labelledby="h-ba">
   <div class="wrap ba-head">
     <h2 class="h2 rv" id="h-ba">Посуньте й побачите різницю.</h2>
-    <p class="lead rv">Та сама кімната до нашого візиту і після.</p>
+    <p class="lead rv">Та сама вітальня після звичайного тижня і після нашого візиту.</p>
   </div>
   <div class="ba" id="ba">
-    <picture><source type="image/webp" srcset="../img/przed-lazienka-900.webp 900w, ../img/przed-lazienka-1600.webp 1600w" sizes="100vw"><img class="b" src="../img/przed-lazienka.jpg" width="1600" height="1067" alt="Кімната до прибирання" loading="lazy"></picture>
-    <picture><source type="image/webp" srcset="../img/po-lazienka-900.webp 900w, ../img/po-lazienka-1600.webp 1600w" sizes="100vw"><img class="a" src="../img/po-lazienka.jpg" width="1600" height="1067" alt="Та сама кімната після прибирання" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/przed-salon-900.webp 900w, ../img/przed-salon-1600.webp 1600w" sizes="100vw"><img class="b" src="../img/przed-salon.jpg" width="1600" height="1067" alt="Вітальня до прибирання: плед на дивані, чашки й іграшки" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/po-salon-900.webp 900w, ../img/po-salon-1600.webp 1600w" sizes="100vw"><img class="a" src="../img/po-salon.jpg" width="1600" height="1067" alt="Та сама вітальня після прибирання" loading="lazy"></picture>
     <span class="tag t1">До</span><span class="tag t2">Після</span>
     <input type="range" min="0" max="100" value="50" aria-label="Порівняти фото до і після прибирання">
     <span class="handle" aria-hidden="true"><span class="knob"><svg><use href="#house"/></svg></span></span>
@@ -116,12 +117,12 @@
 
 <section class="sec dark how" id="jak" aria-labelledby="h-jak">
   <div class="wrap how-grid">
-    <div class="how-head">
+    <figure class="how-img rv"><picture><source type="image/webp" srcset="../img/detal-klucze-600.webp 600w, ../img/detal-klucze-900.webp 900w, ../img/detal-klucze-1280.webp 1280w" sizes="(min-width: 984px) 40vw, 100vw"><img src="../img/detal-klucze.jpg" width="1280" height="1600" alt="Контейнер із засобами для прибирання, жовті рукавички та ключі від квартири на дубовому столі" loading="lazy"></picture></figure>
+    <div class="how-txt">
       <h2 class="h2 rv" id="h-jak">Повертаєтеся в чистий дім.</h2>
-      <p class="lead rv">Від дзвінка до чистої квартири. Ви кажете, що і коли, решту робимо ми.</p>
+      <ol class="flow" id="steps"><li><span class="st">Ви телефонуєте.</span><span class="sd">Телефон, Messenger, Instagram або форма.</span></li><li><span class="st">Узгоджуємо ціну.</span><span class="sd">Питаємо про площу та обсяг. Ціну знаєте до приїзду.</span></li><li><span class="st">Обираєте дату.</span><span class="sd">День і годину, які вам зручні.</span></li><li><span class="st">Прибираємо.</span><span class="sd">Вчасно, з власними засобами та обладнанням.</span></li><li><span class="st">Повертаєтеся в чистий дім.</span><span class="sd">І маєте вільний вечір.</span></li></ol>
       <a class="btn rv" href="#kontakt">Замовити прибирання<svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-    <ol class="steps" id="steps"><li class="rv"><h3>Телефонуєте або пишете</h3><p>Телефон, Messenger, Instagram або форма внизу сторінки.</p></li><li class="rv"><h3>Узгоджуємо обсяг і ціну</h3><p>Питаємо про площу, кімнати й вікна. Ціну знаєте до нашого приїзду.</p></li><li class="rv"><h3>Обираєте дату</h3><p>День і годину, які вам зручні.</p></li><li class="rv"><h3>Прибираємо</h3><p>Приїжджаємо вчасно, з власними засобами та обладнанням.</p></li><li class="rv"><h3>Повертаєтеся в чистий дім</h3><p>Перевіряєте результат і маєте вільний вечір.</p></li></ol>
   </div>
 </section>
 
@@ -224,7 +225,7 @@
   <a class="btn ghost" href="#kontakt">Ціна</a>
 </div>
 
-<script id="data" type="application/json">{"js": {"scope": "Обсяг", "scopeTitle": "Серед іншого", "scopeNote": "Потрібно щось інше? Скажіть під час замовлення, ми додамо.", "close": "Закрити", "errService": "Оберіть послугу.", "errPhone": "Вкажіть номер телефону, напр. 500 600 700.", "errConsent": "Поставте позначку згоди на контакт.", "errSend": "Не вдалося надіслати. Спробуйте ще раз або зателефонуйте: 577 313 847.", "mailSubject": "Оцінка прибирання", "mailOk": "Ми відкрили вашу пошту з готовим листом. Надішліть його або зателефонуйте: 577 313 847.", "lService": "Послуга", "lArea": "Площа", "lDate": "Дата", "lPhone": "Телефон", "lNotes": "Коментар"}, "list": [{"id": "mieszkanie", "name": "Квартира", "price": "від 120 zł", "desc": "Регулярно або разово, без втрати вихідних.", "more": ["Кухня: стільниці, фасади, мийка, плита", "Ванна: душова, змішувачі, туалет, дзеркала", "Пил, пилосос, миття підлоги", "Прибирання до і після оренди"]}, {"id": "dom", "name": "Будинок", "price": "від 250 zł", "desc": "Увесь будинок за один день.", "more": ["Усі поверхи та сходи", "Кухня, ванні кімнати, кімнати", "Генеральне та передсвяткове прибирання"]}, {"id": "po-remoncie", "name": "Після ремонту", "price": "від 50 zł/год", "desc": "Пил зникає, можна заїжджати.", "more": ["Будівельний пил зі стін, підвіконь і підлоги", "Залишки фарби та затирки", "Вікна та двері після ремонту"]}, {"id": "biuro", "name": "Офіс", "price": "від 100 zł", "desc": "Зранку все на своїх місцях.", "more": ["Столи, кухонний куточок, санвузол", "Підлога та скляні перегородки", "У неробочий час"]}, {"id": "okna", "name": "Миття вікон", "price": "від 20 zł", "desc": "Скло без розводів, більше світла вдома.", "more": ["Скло з обох боків", "Рами та підвіконня", "Лише вікна, без іншого прибирання"]}, {"id": "ogrod", "name": "Сад і подвір’я", "price": "від 50 zł", "desc": "Подвір’я готове до гостей.", "more": ["Підмітання бруківки й тераси", "Згрібання та збирання листя", "Порядок біля входу"]}, {"id": "prasowanie", "name": "Прасування", "price": "від 45 zł", "desc": "Шафа готова на весь тиждень.", "more": ["Постільна білизна", "Одяг", "Штори та інший текстиль"]}], "faq": [["Скільки коштує прибирання квартири?", "Від 120 zł. Точну ціну називаємо після розмови про площу, кількість ванних кімнат і обсяг робіт."], ["У вас є власні засоби для прибирання?", "Так, привозимо перевірені засоби й обладнання. Якщо хочете, щоб ми використали ваші, скажіть під час замовлення."], ["Чи приберете щось, чого немає в переліку?", "Зазвичай так. Перелік робіт подано як приклад. Скажіть, що потрібно, і ми додамо це до замовлення."], ["Куди ви приїжджаєте?", "Працюємо в Олесниці та околицях. Зателефонуйте, якщо не впевнені, чи доїдемо до вашого населеного пункту."], ["Якою мовою можна домовитися?", "Польською, українською або англійською."], ["Чи можна замовити лише миття вікон або прасування?", "Так. Миття вікон від 20 zł, прасування від 45 zł."]], "root": "../"}</script>
+<script id="data" type="application/json">{"js": {"scope": "Обсяг", "scopeTitle": "Серед іншого", "scopeNote": "Потрібно щось інше? Скажіть під час замовлення, ми додамо.", "close": "Закрити", "errService": "Оберіть послугу.", "errPhone": "Вкажіть номер телефону, напр. 500 600 700.", "errConsent": "Поставте позначку згоди на контакт.", "errSend": "Не вдалося надіслати. Спробуйте ще раз або зателефонуйте: 577 313 847.", "mailSubject": "Оцінка прибирання", "mailOk": "Ми відкрили вашу пошту з готовим листом. Надішліть його або зателефонуйте: 577 313 847.", "lService": "Послуга", "lArea": "Площа", "lDate": "Дата", "lPhone": "Телефон", "lNotes": "Коментар", "scopeHint": "Що входить"}, "list": [{"id": "mieszkanie", "name": "Квартира", "price": "від 120 zł", "desc": "Регулярно або разово, без втрати вихідних.", "more": ["Кухня: стільниці, фасади, мийка, плита", "Ванна: душова, змішувачі, туалет, дзеркала", "Пил, пилосос, миття підлоги", "Прибирання до і після оренди"]}, {"id": "dom", "name": "Будинок", "price": "від 250 zł", "desc": "Увесь будинок за один день.", "more": ["Усі поверхи та сходи", "Кухня, ванні кімнати, кімнати", "Генеральне та передсвяткове прибирання"]}, {"id": "po-remoncie", "name": "Після ремонту", "price": "від 50 zł/год", "desc": "Пил зникає, можна заїжджати.", "more": ["Будівельний пил зі стін, підвіконь і підлоги", "Залишки фарби та затирки", "Вікна та двері після ремонту"]}, {"id": "biuro", "name": "Офіс", "price": "від 100 zł", "desc": "Зранку все на своїх місцях.", "more": ["Столи, кухонний куточок, санвузол", "Підлога та скляні перегородки", "У неробочий час"]}, {"id": "okna", "name": "Миття вікон", "price": "від 20 zł", "desc": "Скло без розводів, більше світла вдома.", "more": ["Скло з обох боків", "Рами та підвіконня", "Лише вікна, без іншого прибирання"]}, {"id": "ogrod", "name": "Сад і подвір’я", "price": "від 50 zł", "desc": "Подвір’я готове до гостей.", "more": ["Підмітання бруківки й тераси", "Згрібання та збирання листя", "Порядок біля входу"]}, {"id": "prasowanie", "name": "Прасування", "price": "від 45 zł", "desc": "Шафа готова на весь тиждень.", "more": ["Постільна білизна", "Одяг", "Штори та інший текстиль"]}], "faq": [["Скільки коштує прибирання квартири?", "Від 120 zł. Точну ціну називаємо після розмови про площу, кількість ванних кімнат і обсяг робіт."], ["У вас є власні засоби для прибирання?", "Так, привозимо перевірені засоби й обладнання. Якщо хочете, щоб ми використали ваші, скажіть під час замовлення."], ["Чи приберете щось, чого немає в переліку?", "Зазвичай так. Перелік робіт подано як приклад. Скажіть, що потрібно, і ми додамо це до замовлення."], ["Куди ви приїжджаєте?", "Працюємо в Олесниці та околицях. Зателефонуйте, якщо не впевнені, чи доїдемо до вашого населеного пункту."], ["Якою мовою можна домовитися?", "Польською, українською або англійською."], ["Чи можна замовити лише миття вікон або прасування?", "Так. Миття вікон від 20 zł, прасування від 45 zł."]], "root": "../"}</script>
 <script src="../js/main.js" defer></script>
 </body>
 </html>

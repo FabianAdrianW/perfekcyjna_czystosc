@@ -24,7 +24,8 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="preload" href="../fonts/literata-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="../img/hero-salon-1280.webp" imagesrcset="../img/hero-salon-900.webp 900w, ../img/hero-salon-1280.webp 1280w, ../img/hero-salon-1800.webp 1800w" imagesizes="(min-width: 984px) 50vw, 100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 984px)" href="../img/hero-wide-1920.webp" imagesrcset="../img/hero-wide-1280.webp 1280w, ../img/hero-wide-1920.webp 1920w, ../img/hero-wide-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 983px)" href="../img/hero-tall-900.webp" imagesrcset="../img/hero-tall-900.webp 900w, ../img/hero-tall-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="../css/style.css">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HouseCleaningService", "name": "Perfekcyjna Czystość", "legalName": "PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO", "url": "https://perfekcyjnaczystosc-olesnica.pl/en/", "image": "https://perfekcyjnaczystosc-olesnica.pl/img/og.jpg", "telephone": "+48577313847", "email": "perfekcyjnaczystoscz@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "ul. Paderewskiego 4C lok. 5", "postalCode": "56-400", "addressLocality": "Oleśnica", "addressCountry": "PL"}, "areaServed": "Oleśnica", "taxID": "6463015047", "knowsLanguage": ["pl", "uk", "en"], "sameAs": ["https://www.facebook.com/profile.php?id=61564933724421"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "21"}, "makesOffer": [{"@type": "Offer", "name": "Apartment", "description": "from 120 PLN"}, {"@type": "Offer", "name": "House", "description": "from 250 PLN"}, {"@type": "Offer", "name": "After renovation", "description": "from 50 PLN/hour"}, {"@type": "Offer", "name": "Office", "description": "from 100 PLN"}, {"@type": "Offer", "name": "Window cleaning", "description": "from 20 PLN"}, {"@type": "Offer", "name": "Garden and yard", "description": "from 50 PLN"}, {"@type": "Offer", "name": "Ironing", "description": "from 45 PLN"}]}</script>
@@ -68,27 +69,27 @@
 
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h-hero">
-  <div class="hero-txt">
-    <h1 class="h1" id="h-hero">A clean home, a clear mind.</h1>
-    <p class="lead">We clean apartments, houses and offices in Oleśnica and nearby. We arrive on time and bring our own supplies.</p>
-    <div class="acts">
-      <a class="btn" href="#kontakt">Book a cleaning<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+  <picture class="hero-bg">
+    <source media="(min-width: 984px)" type="image/webp" srcset="../img/hero-wide-1280.webp 1280w, ../img/hero-wide-1920.webp 1920w, ../img/hero-wide-2560.webp 2560w" sizes="100vw">
+    <source type="image/webp" srcset="../img/hero-tall-900.webp 900w, ../img/hero-tall-1280.webp 1280w" sizes="100vw">
+    <img src="../img/hero-wide.jpg" width="2560" height="1440" alt="Bright, elegant living room after cleaning: herringbone parquet, sofa and tulips on the table" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1 class="h1" id="h-hero">A clean home, a clear mind.</h1>
+      <p class="lead">We clean apartments, houses and offices in Oleśnica and nearby. We arrive on time and bring our own supplies.</p>
+      <div class="acts">
+        <a class="btn" href="#kontakt">Book a cleaning<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+      </div>
+      <ul class="proof">
+        <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5.0</b> on Google · 21 reviews</span></li>
+        <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
+        <li><svg aria-hidden="true"><use href="#drop"/></svg>Our own cleaning supplies</li>
+      </ul>
     </div>
-    <ul class="proof">
-      <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5.0</b> on Google · 21 reviews</span></li>
-      <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
-      <li><svg aria-hidden="true"><use href="#drop"/></svg>Our own cleaning supplies</li>
-    </ul>
   </div>
-  <figure class="hero-img">
-    <picture>
-      <source type="image/webp" srcset="../img/hero-salon-900.webp 900w, ../img/hero-salon-1280.webp 1280w, ../img/hero-salon-1800.webp 1800w" sizes="(min-width: 984px) 50vw, 100vw">
-      <img src="../img/hero-salon.jpg" width="1440" height="1800" alt="Bright, spotless living room with parquet floor and a yellow cloth on the windowsill" fetchpriority="high">
-    </picture>
-    <span class="wipe" aria-hidden="true"></span><span class="blade" aria-hidden="true"></span>
-    <figcaption>Illustrative scene</figcaption>
-  </figure>
+  <span class="hero-cap">Illustrative scene</span>
 </section>
 
 <section class="sec services" id="uslugi" aria-labelledby="h-uslugi">
@@ -102,11 +103,11 @@
 <section class="ba-sec" id="przed-po" aria-labelledby="h-ba">
   <div class="wrap ba-head">
     <h2 class="h2 rv" id="h-ba">Drag to see the difference.</h2>
-    <p class="lead rv">The same room before and after our visit.</p>
+    <p class="lead rv">The same living room after a busy week and after our visit.</p>
   </div>
   <div class="ba" id="ba">
-    <picture><source type="image/webp" srcset="../img/przed-lazienka-900.webp 900w, ../img/przed-lazienka-1600.webp 1600w" sizes="100vw"><img class="b" src="../img/przed-lazienka.jpg" width="1600" height="1067" alt="Room before cleaning" loading="lazy"></picture>
-    <picture><source type="image/webp" srcset="../img/po-lazienka-900.webp 900w, ../img/po-lazienka-1600.webp 1600w" sizes="100vw"><img class="a" src="../img/po-lazienka.jpg" width="1600" height="1067" alt="The same room after cleaning" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/przed-salon-900.webp 900w, ../img/przed-salon-1600.webp 1600w" sizes="100vw"><img class="b" src="../img/przed-salon.jpg" width="1600" height="1067" alt="Living room before cleaning: blanket on the sofa, mugs and toys" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/po-salon-900.webp 900w, ../img/po-salon-1600.webp 1600w" sizes="100vw"><img class="a" src="../img/po-salon.jpg" width="1600" height="1067" alt="The same living room after cleaning" loading="lazy"></picture>
     <span class="tag t1">Before</span><span class="tag t2">After</span>
     <input type="range" min="0" max="100" value="50" aria-label="Compare the photo before and after cleaning">
     <span class="handle" aria-hidden="true"><span class="knob"><svg><use href="#house"/></svg></span></span>
@@ -116,12 +117,12 @@
 
 <section class="sec dark how" id="jak" aria-labelledby="h-jak">
   <div class="wrap how-grid">
-    <div class="how-head">
+    <figure class="how-img rv"><picture><source type="image/webp" srcset="../img/detal-klucze-600.webp 600w, ../img/detal-klucze-900.webp 900w, ../img/detal-klucze-1280.webp 1280w" sizes="(min-width: 984px) 40vw, 100vw"><img src="../img/detal-klucze.jpg" width="1280" height="1600" alt="Cleaning caddy, yellow gloves and apartment keys on an oak table" loading="lazy"></picture></figure>
+    <div class="how-txt">
       <h2 class="h2 rv" id="h-jak">Come home to a ready home.</h2>
-      <p class="lead rv">From the first call to a clean apartment. You tell us what and when, we take care of the rest.</p>
+      <ol class="flow" id="steps"><li><span class="st">You call.</span><span class="sd">Phone, Messenger, Instagram or the form.</span></li><li><span class="st">We agree the price.</span><span class="sd">We ask about size and scope. You know the price before we arrive.</span></li><li><span class="st">You pick a date.</span><span class="sd">The day and time that suit you.</span></li><li><span class="st">We clean.</span><span class="sd">On time, with our own supplies and equipment.</span></li><li><span class="st">You come home to a clean home.</span><span class="sd">And a free afternoon.</span></li></ol>
       <a class="btn rv" href="#kontakt">Book a cleaning<svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-    <ol class="steps" id="steps"><li class="rv"><h3>Call or message us</h3><p>Phone, Messenger, Instagram or the form at the bottom of the page.</p></li><li class="rv"><h3>We agree the scope and price</h3><p>We ask about the size, rooms and windows. You know the price before we arrive.</p></li><li class="rv"><h3>Pick a date</h3><p>The day and time that suit you.</p></li><li class="rv"><h3>We clean</h3><p>We arrive on time with our own supplies and equipment.</p></li><li class="rv"><h3>Come back to a clean home</h3><p>Check the result and enjoy a free afternoon.</p></li></ol>
   </div>
 </section>
 
@@ -224,7 +225,7 @@
   <a class="btn ghost" href="#kontakt">Get a quote</a>
 </div>
 
-<script id="data" type="application/json">{"js": {"scope": "Scope", "scopeTitle": "Including", "scopeNote": "Need something else? Tell us when booking and we'll add it.", "close": "Close", "errService": "Choose a service.", "errPhone": "Enter a phone number, e.g. 500 600 700.", "errConsent": "Please tick the consent box.", "errSend": "Sending failed. Try again or call 577 313 847.", "mailSubject": "Cleaning quote", "mailOk": "We opened your email app with a ready message. Send it or call 577 313 847.", "lService": "Service", "lArea": "Size", "lDate": "Date", "lPhone": "Phone", "lNotes": "Notes"}, "list": [{"id": "mieszkanie", "name": "Apartment", "price": "from 120 PLN", "desc": "Regular or one-off, without losing your weekend.", "more": ["Kitchen: worktops, cabinet fronts, sink, hob", "Bathroom: shower, fittings, toilet, mirrors", "Dusting, vacuuming, mopping", "Cleaning before and after tenants"]}, {"id": "dom", "name": "House", "price": "from 250 PLN", "desc": "The whole house in one day.", "more": ["All floors and stairs", "Kitchen, bathrooms, rooms", "Deep cleaning and pre-holiday cleaning"]}, {"id": "po-remoncie", "name": "After renovation", "price": "from 50 PLN/hour", "desc": "The dust is gone, you can move in.", "more": ["Construction dust from walls, sills and floors", "Paint and grout residue", "Windows and doors after works"]}, {"id": "biuro", "name": "Office", "price": "from 100 PLN", "desc": "Everything in place in the morning.", "more": ["Desks, kitchenette, bathroom", "Floors and glass partitions", "Outside working hours"]}, {"id": "okna", "name": "Window cleaning", "price": "from 20 PLN", "desc": "Streak-free glass, more light at home.", "more": ["Glass on both sides", "Frames and sills", "Windows only, no other cleaning needed"]}, {"id": "ogrod", "name": "Garden and yard", "price": "from 50 PLN", "desc": "A yard ready for guests.", "more": ["Sweeping paving and terrace", "Raking and collecting leaves", "Tidying the entrance"]}, {"id": "prasowanie", "name": "Ironing", "price": "from 45 PLN", "desc": "A wardrobe ready for the whole week.", "more": ["Bed linen", "Clothes", "Curtains and other textiles"]}], "faq": [["How much does apartment cleaning cost?", "From 120 PLN. We give the exact price after a chat about size, number of bathrooms and scope."], ["Do you bring your own supplies?", "Yes, we bring tried and tested supplies and equipment. If you prefer we use yours, just tell us when booking."], ["Will you clean something not listed in the scope?", "Usually yes. The scope lists are examples. Tell us what you need and we'll add it to the job."], ["Where do you work?", "In Oleśnica and the surrounding area. Call us if you're not sure we reach your town."], ["Which languages do you speak?", "Polish, Ukrainian and English."], ["Can I book only window cleaning or ironing?", "Yes. Window cleaning starts at 20 PLN, ironing at 45 PLN."]], "root": "../"}</script>
+<script id="data" type="application/json">{"js": {"scope": "Scope", "scopeTitle": "Including", "scopeNote": "Need something else? Tell us when booking and we'll add it.", "close": "Close", "errService": "Choose a service.", "errPhone": "Enter a phone number, e.g. 500 600 700.", "errConsent": "Please tick the consent box.", "errSend": "Sending failed. Try again or call 577 313 847.", "mailSubject": "Cleaning quote", "mailOk": "We opened your email app with a ready message. Send it or call 577 313 847.", "lService": "Service", "lArea": "Size", "lDate": "Date", "lPhone": "Phone", "lNotes": "Notes", "scopeHint": "See what’s included"}, "list": [{"id": "mieszkanie", "name": "Apartment", "price": "from 120 PLN", "desc": "Regular or one-off, without losing your weekend.", "more": ["Kitchen: worktops, cabinet fronts, sink, hob", "Bathroom: shower, fittings, toilet, mirrors", "Dusting, vacuuming, mopping", "Cleaning before and after tenants"]}, {"id": "dom", "name": "House", "price": "from 250 PLN", "desc": "The whole house in one day.", "more": ["All floors and stairs", "Kitchen, bathrooms, rooms", "Deep cleaning and pre-holiday cleaning"]}, {"id": "po-remoncie", "name": "After renovation", "price": "from 50 PLN/hour", "desc": "The dust is gone, you can move in.", "more": ["Construction dust from walls, sills and floors", "Paint and grout residue", "Windows and doors after works"]}, {"id": "biuro", "name": "Office", "price": "from 100 PLN", "desc": "Everything in place in the morning.", "more": ["Desks, kitchenette, bathroom", "Floors and glass partitions", "Outside working hours"]}, {"id": "okna", "name": "Window cleaning", "price": "from 20 PLN", "desc": "Streak-free glass, more light at home.", "more": ["Glass on both sides", "Frames and sills", "Windows only, no other cleaning needed"]}, {"id": "ogrod", "name": "Garden and yard", "price": "from 50 PLN", "desc": "A yard ready for guests.", "more": ["Sweeping paving and terrace", "Raking and collecting leaves", "Tidying the entrance"]}, {"id": "prasowanie", "name": "Ironing", "price": "from 45 PLN", "desc": "A wardrobe ready for the whole week.", "more": ["Bed linen", "Clothes", "Curtains and other textiles"]}], "faq": [["How much does apartment cleaning cost?", "From 120 PLN. We give the exact price after a chat about size, number of bathrooms and scope."], ["Do you bring your own supplies?", "Yes, we bring tried and tested supplies and equipment. If you prefer we use yours, just tell us when booking."], ["Will you clean something not listed in the scope?", "Usually yes. The scope lists are examples. Tell us what you need and we'll add it to the job."], ["Where do you work?", "In Oleśnica and the surrounding area. Call us if you're not sure we reach your town."], ["Which languages do you speak?", "Polish, Ukrainian and English."], ["Can I book only window cleaning or ironing?", "Yes. Window cleaning starts at 20 PLN, ironing at 45 PLN."]], "root": "../"}</script>
 <script src="../js/main.js" defer></script>
 </body>
 </html>

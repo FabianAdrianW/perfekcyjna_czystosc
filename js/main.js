@@ -9,38 +9,32 @@
   const house = '<svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>';
   const ico = id => `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
 
-  /* ---------- usługi: zakres wysuwa się na zdjęciu, karta nie zmienia wysokości ---------- */
+  /* ---------- usługi: cały kafel klikalny, zakres po najechaniu / dotknięciu ---------- */
   $('#tiles').innerHTML = services.map((s, i) => `
     <article class="tile rv${i === 0 ? ' feat' : ''}">
       <div class="ph">
         ${pic(s.id, i === 0 ? '(min-width: 984px) 50vw, 100vw' : '(min-width: 984px) 25vw, (min-width: 600px) 50vw, 100vw', 900, 1125, s.name)}
-        <span class="roof">${house}</span>
-        <div class="panel" id="p${i}" role="region" aria-label="${esc(s.name)}: ${esc(T.scopeTitle)}" inert>
+        <span class="plus" aria-hidden="true"></span>
+        <div class="panel" id="p${i}">
           <h4>${esc(T.scopeTitle)}</h4>
           <ul>${s.more.map(m => `<li>${ico('check')}${esc(m)}</li>`).join('')}</ul>
           <p>${esc(T.scopeNote)}</p>
-          <button type="button" class="close" aria-label="${esc(T.close)}">${ico('x')}</button>
         </div>
       </div>
       <div class="body">
-        <h3>${esc(s.name)}</h3><span class="price">${esc(s.price)}</span>
-        <button type="button" class="scope-btn" aria-expanded="false" aria-controls="p${i}">${ico('list')}${esc(T.scope)}</button>
+        <div class="row1"><h3>${esc(s.name)}</h3><span class="price">${esc(s.price)}</span></div>
         <p class="desc">${esc(s.desc)}</p>
       </div>
+      <button type="button" class="tile-hit" aria-expanded="false" aria-controls="p${i}"><span class="sr">${esc(T.scopeHint)}: ${esc(s.name)}</span></button>
     </article>`).join('');
-  const setTile = (t, open) => {
-    t.toggleAttribute('data-open', open);
-    $('.scope-btn', t).setAttribute('aria-expanded', open);
-    $('.panel', t).inert = !open;
-  };
+  const setTile = (t, open) => { t.toggleAttribute('data-open', open); $('.tile-hit', t).setAttribute('aria-expanded', open); };
   $('#tiles').addEventListener('click', e => {
-    const b = e.target.closest('.scope-btn, .close'); if (!b) return;
-    const t = b.closest('.tile'), open = b.classList.contains('scope-btn') && !t.hasAttribute('data-open');
+    const b = e.target.closest('.tile-hit'); if (!b) return;
+    const t = b.closest('.tile'), open = !t.hasAttribute('data-open');
     $$('.tile[data-open]').forEach(o => o !== t && setTile(o, false));
     setTile(t, open);
-    (open ? $('.close', t) : $('.scope-btn', t)).focus({ preventScroll: true });
   });
-  addEventListener('keydown', e => { if (e.key === 'Escape') { const t = $('.tile[data-open]'); if (t) { setTile(t, false); $('.scope-btn', t).focus(); } } });
+  addEventListener('keydown', e => { if (e.key === 'Escape') $$('.tile[data-open]').forEach(t => setTile(t, false)); });
 
   /* ---------- cennik: lista ze zdjęciami + podgląd ---------- */
   $('#plist').innerHTML = services.map((s, i) => `
@@ -69,7 +63,11 @@
   $('#y').textContent = new Date().getFullYear();
 
   /* ---------- nagłówek ---------- */
-  const hdr = $('#hdr'), callbar = $('#callbar'), steps = $('#steps');
+  const hdr = $('#hdr'), callbar = $('#callbar'), steps = $('#steps'), stepItems = $$('li', steps);
+  let hoverStep = false;
+  const setStep = n => stepItems.forEach((li, k) => { li.classList.toggle('on', reduce || k <= n); li.classList.toggle('now', k === Math.max(n, 0)); });
+  stepItems.forEach((li, k) => li.addEventListener('mouseenter', () => { hoverStep = true; setStep(k); }));
+  steps.addEventListener('mouseleave', () => { hoverStep = false; onScroll(); });
   let lastY = scrollY, ticking = false;
   const onScroll = () => {
     const y = scrollY;
@@ -77,10 +75,8 @@
     if (y > 400 && y > lastY + 4 && !document.body.classList.contains('menu-open')) hdr.classList.add('hide');
     if (y < lastY - 4) hdr.classList.remove('hide');
     callbar.classList.toggle('show', y > innerHeight * .6);
-    // oś „Jak to działa” wypełnia się przy przewijaniu
-    const r = steps.getBoundingClientRect(), p = Math.min(1, Math.max(0, (innerHeight * .6 - r.top) / r.height));
-    steps.style.setProperty('--prog', reduce ? 1 : p);
-    $$('li', steps).forEach(li => li.classList.toggle('on', li.getBoundingClientRect().top < innerHeight * .6));
+    // „Jak to działa”: kolejne zdania zapalają się przy przewijaniu
+    if (!hoverStep) setStep(stepItems.filter(li => li.getBoundingClientRect().top < innerHeight * .62).length - 1);
     lastY = y; ticking = false;
   };
   addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
@@ -135,7 +131,6 @@
     el.style.transitionDelay = (Math.min(sib.indexOf(el), 6) * 60) + 'ms';
     rv.observe(el);
   });
-  const hi = $('.hero-img'); hi.style.setProperty('--w', hi.offsetWidth + 'px');
 
   /* ---------- przed / po ---------- */
   const ba = $('#ba'), range = $('input', ba);

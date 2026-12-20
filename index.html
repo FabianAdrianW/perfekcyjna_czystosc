@@ -24,7 +24,8 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="fonts/literata-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-salon-1280.webp" imagesrcset="img/hero-salon-900.webp 900w, img/hero-salon-1280.webp 1280w, img/hero-salon-1800.webp 1800w" imagesizes="(min-width: 984px) 50vw, 100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 984px)" href="img/hero-wide-1920.webp" imagesrcset="img/hero-wide-1280.webp 1280w, img/hero-wide-1920.webp 1920w, img/hero-wide-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 983px)" href="img/hero-tall-900.webp" imagesrcset="img/hero-tall-900.webp 900w, img/hero-tall-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HouseCleaningService", "name": "Perfekcyjna Czystość", "legalName": "PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO", "url": "https://perfekcyjnaczystosc-olesnica.pl/", "image": "https://perfekcyjnaczystosc-olesnica.pl/img/og.jpg", "telephone": "+48577313847", "email": "perfekcyjnaczystoscz@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "ul. Paderewskiego 4C lok. 5", "postalCode": "56-400", "addressLocality": "Oleśnica", "addressCountry": "PL"}, "areaServed": "Oleśnica", "taxID": "6463015047", "knowsLanguage": ["pl", "uk", "en"], "sameAs": ["https://www.facebook.com/profile.php?id=61564933724421"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "21"}, "makesOffer": [{"@type": "Offer", "name": "Mieszkanie", "description": "od 120 zł"}, {"@type": "Offer", "name": "Dom", "description": "od 250 zł"}, {"@type": "Offer", "name": "Po remoncie", "description": "od 50 zł/godz."}, {"@type": "Offer", "name": "Biuro", "description": "od 100 zł"}, {"@type": "Offer", "name": "Mycie okien", "description": "od 20 zł"}, {"@type": "Offer", "name": "Ogród i podwórko", "description": "od 50 zł"}, {"@type": "Offer", "name": "Prasowanie", "description": "od 45 zł"}]}</script>
@@ -68,27 +69,27 @@
 
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h-hero">
-  <div class="hero-txt">
-    <h1 class="h1" id="h-hero">Czysty dom, spokojna głowa.</h1>
-    <p class="lead">Sprzątamy mieszkania, domy i biura w Oleśnicy i okolicach. Przychodzimy o umówionej godzinie, z własnymi środkami.</p>
-    <div class="acts">
-      <a class="btn" href="#kontakt">Umów sprzątanie<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+  <picture class="hero-bg">
+    <source media="(min-width: 984px)" type="image/webp" srcset="img/hero-wide-1280.webp 1280w, img/hero-wide-1920.webp 1920w, img/hero-wide-2560.webp 2560w" sizes="100vw">
+    <source type="image/webp" srcset="img/hero-tall-900.webp 900w, img/hero-tall-1280.webp 1280w" sizes="100vw">
+    <img src="img/hero-wide.jpg" width="2560" height="1440" alt="Jasny, elegancki salon w kamienicy po sprzątaniu: parkiet w jodełkę, sofa i tulipany na stoliku" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1 class="h1" id="h-hero">Czysty dom, spokojna głowa.</h1>
+      <p class="lead">Sprzątamy mieszkania, domy i biura w Oleśnicy i okolicach. Przychodzimy o umówionej godzinie, z własnymi środkami.</p>
+      <div class="acts">
+        <a class="btn" href="#kontakt">Umów sprzątanie<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+      </div>
+      <ul class="proof">
+        <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5,0</b> w Google · 21 opinii</span></li>
+        <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
+        <li><svg aria-hidden="true"><use href="#drop"/></svg>Własne środki czystości</li>
+      </ul>
     </div>
-    <ul class="proof">
-      <li><svg aria-hidden="true"><use href="#star"/></svg><span><b>5,0</b> w Google · 21 opinii</span></li>
-      <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
-      <li><svg aria-hidden="true"><use href="#drop"/></svg>Własne środki czystości</li>
-    </ul>
   </div>
-  <figure class="hero-img">
-    <picture>
-      <source type="image/webp" srcset="img/hero-salon-900.webp 900w, img/hero-salon-1280.webp 1280w, img/hero-salon-1800.webp 1800w" sizes="(min-width: 984px) 50vw, 100vw">
-      <img src="img/hero-salon.jpg" width="1440" height="1800" alt="Jasny, wysprzątany salon z parkietem i żółtą ściereczką na parapecie" fetchpriority="high">
-    </picture>
-    <span class="wipe" aria-hidden="true"></span><span class="blade" aria-hidden="true"></span>
-    <figcaption>Scena ilustracyjna</figcaption>
-  </figure>
+  <span class="hero-cap">Scena ilustracyjna</span>
 </section>
 
 <section class="sec services" id="uslugi" aria-labelledby="h-uslugi">
@@ -102,11 +103,11 @@
 <section class="ba-sec" id="przed-po" aria-labelledby="h-ba">
   <div class="wrap ba-head">
     <h2 class="h2 rv" id="h-ba">Przesuń i zobacz różnicę.</h2>
-    <p class="lead rv">Ten sam pokój przed naszą wizytą i po niej.</p>
+    <p class="lead rv">Ten sam salon po zwykłym tygodniu i po naszej wizycie.</p>
   </div>
   <div class="ba" id="ba">
-    <picture><source type="image/webp" srcset="img/przed-lazienka-900.webp 900w, img/przed-lazienka-1600.webp 1600w" sizes="100vw"><img class="b" src="img/przed-lazienka.jpg" width="1600" height="1067" alt="Pokój przed sprzątaniem" loading="lazy"></picture>
-    <picture><source type="image/webp" srcset="img/po-lazienka-900.webp 900w, img/po-lazienka-1600.webp 1600w" sizes="100vw"><img class="a" src="img/po-lazienka.jpg" width="1600" height="1067" alt="Ten sam pokój po sprzątaniu" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="img/przed-salon-900.webp 900w, img/przed-salon-1600.webp 1600w" sizes="100vw"><img class="b" src="img/przed-salon.jpg" width="1600" height="1067" alt="Salon przed sprzątaniem: koc na kanapie, kubki i zabawki" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="img/po-salon-900.webp 900w, img/po-salon-1600.webp 1600w" sizes="100vw"><img class="a" src="img/po-salon.jpg" width="1600" height="1067" alt="Ten sam salon po sprzątaniu" loading="lazy"></picture>
     <span class="tag t1">Przed</span><span class="tag t2">Po</span>
     <input type="range" min="0" max="100" value="50" aria-label="Porównaj zdjęcie przed i po sprzątaniu">
     <span class="handle" aria-hidden="true"><span class="knob"><svg><use href="#house"/></svg></span></span>
@@ -116,12 +117,12 @@
 
 <section class="sec dark how" id="jak" aria-labelledby="h-jak">
   <div class="wrap how-grid">
-    <div class="how-head">
+    <figure class="how-img rv"><picture><source type="image/webp" srcset="img/detal-klucze-600.webp 600w, img/detal-klucze-900.webp 900w, img/detal-klucze-1280.webp 1280w" sizes="(min-width: 984px) 40vw, 100vw"><img src="img/detal-klucze.jpg" width="1280" height="1600" alt="Pojemnik ze środkami czystości, żółte rękawice i klucze do mieszkania na dębowym stole" loading="lazy"></picture></figure>
+    <div class="how-txt">
       <h2 class="h2 rv" id="h-jak">Wracasz do gotowego domu.</h2>
-      <p class="lead rv">Od telefonu do czystego mieszkania. Ty mówisz, co i kiedy, resztą zajmujemy się my.</p>
+      <ol class="flow" id="steps"><li><span class="st">Dzwonisz.</span><span class="sd">Telefon, Messenger, Instagram albo formularz.</span></li><li><span class="st">Ustalamy cenę.</span><span class="sd">Pytamy o metraż i zakres. Cenę znasz przed przyjazdem.</span></li><li><span class="st">Wybierasz termin.</span><span class="sd">Dzień i godzinę, które Ci pasują.</span></li><li><span class="st">Sprzątamy.</span><span class="sd">Na czas, z własnymi środkami i sprzętem.</span></li><li><span class="st">Wracasz do czystego domu.</span><span class="sd">I masz wolne popołudnie.</span></li></ol>
       <a class="btn rv" href="#kontakt">Umów sprzątanie<svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-    <ol class="steps" id="steps"><li class="rv"><h3>Dzwonisz lub piszesz</h3><p>Telefon, Messenger, Instagram albo formularz na dole strony.</p></li><li class="rv"><h3>Ustalamy zakres i cenę</h3><p>Pytamy o metraż, pomieszczenia i okna. Cenę znasz przed przyjazdem.</p></li><li class="rv"><h3>Wybierasz termin</h3><p>Dzień i godzinę, które Ci pasują.</p></li><li class="rv"><h3>Sprzątamy</h3><p>Przyjeżdżamy na czas, z własnymi środkami i sprzętem.</p></li><li class="rv"><h3>Wracasz do czystego domu</h3><p>Sprawdzasz efekt i masz wolne popołudnie.</p></li></ol>
   </div>
 </section>
 
@@ -224,7 +225,7 @@
   <a class="btn ghost" href="#kontakt">Wycena</a>
 </div>
 
-<script id="data" type="application/json">{"js": {"scope": "Zakres", "scopeTitle": "Między innymi", "scopeNote": "Potrzebujesz czegoś innego? Powiedz przy umawianiu, dopiszemy to do zlecenia.", "close": "Zamknij", "errService": "Wybierz usługę.", "errPhone": "Podaj numer telefonu, np. 500 600 700.", "errConsent": "Zaznacz zgodę na kontakt.", "errSend": "Nie udało się wysłać. Spróbuj ponownie albo zadzwoń: 577 313 847.", "mailSubject": "Wycena sprzątania", "mailOk": "Otworzyliśmy Twoją pocztę z gotową wiadomością. Wyślij ją albo zadzwoń: 577 313 847.", "lService": "Usługa", "lArea": "Metraż", "lDate": "Termin", "lPhone": "Telefon", "lNotes": "Uwagi"}, "list": [{"id": "mieszkanie", "name": "Mieszkanie", "price": "od 120 zł", "desc": "Regularnie albo jednorazowo, bez zabierania weekendu.", "more": ["Kuchnia: blaty, fronty, zlew, płyta", "Łazienka: kabina, armatura, WC, lustra", "Kurze, odkurzanie, mycie podłóg", "Sprzątanie przed i po wynajmie"]}, {"id": "dom", "name": "Dom", "price": "od 250 zł", "desc": "Cały dom w jeden dzień.", "more": ["Wszystkie kondygnacje i schody", "Kuchnia, łazienki, pokoje", "Sprzątanie generalne i przedświąteczne"]}, {"id": "po-remoncie", "name": "Po remoncie", "price": "od 50 zł/godz.", "desc": "Pył znika, można się wprowadzać.", "more": ["Pył budowlany ze ścian, parapetów i podłóg", "Resztki farby i fug", "Okna i drzwi po remoncie"]}, {"id": "biuro", "name": "Biuro", "price": "od 100 zł", "desc": "Rano wszystko jest na swoim miejscu.", "more": ["Biurka, aneks kuchenny, łazienka", "Podłogi i przeszklenia", "Termin poza godzinami pracy"]}, {"id": "okna", "name": "Mycie okien", "price": "od 20 zł", "desc": "Szyby bez smug, więcej światła w domu.", "more": ["Szyby z obu stron", "Ramy i parapety", "Samo mycie okien, bez sprzątania"]}, {"id": "ogrod", "name": "Ogród i podwórko", "price": "od 50 zł", "desc": "Podwórko gotowe na gości.", "more": ["Zamiatanie kostki i tarasu", "Grabienie i zbieranie liści", "Porządek przy wejściu"]}, {"id": "prasowanie", "name": "Prasowanie", "price": "od 45 zł", "desc": "Szafa gotowa na cały tydzień.", "more": ["Pościel", "Odzież", "Zasłony i inne tekstylia"]}], "faq": [["Ile kosztuje sprzątanie mieszkania?", "Od 120 zł. Dokładną cenę podajemy po rozmowie o metrażu, liczbie łazienek i zakresie prac."], ["Czy macie własne środki czystości?", "Tak, przywozimy sprawdzone środki i sprzęt. Jeśli wolisz, żebyśmy użyli Twoich, powiedz o tym przy umawianiu."], ["Czy posprzątacie coś, czego nie ma w zakresie?", "Zwykle tak. Zakres przy usługach to przykłady. Powiedz, czego potrzebujesz, a dopiszemy to do zlecenia."], ["Gdzie dojeżdżacie?", "Sprzątamy w Oleśnicy i okolicach. Zadzwoń, jeśli nie wiesz, czy dojedziemy do Twojej miejscowości."], ["W jakim języku mogę się umówić?", "Po polsku, ukraińsku albo angielsku."], ["Czy mogę zamówić samo mycie okien albo prasowanie?", "Tak. Mycie okien zaczyna się od 20 zł, prasowanie od 45 zł."]], "root": ""}</script>
+<script id="data" type="application/json">{"js": {"scope": "Zakres", "scopeTitle": "Między innymi", "scopeNote": "Potrzebujesz czegoś innego? Powiedz przy umawianiu, dopiszemy to do zlecenia.", "close": "Zamknij", "errService": "Wybierz usługę.", "errPhone": "Podaj numer telefonu, np. 500 600 700.", "errConsent": "Zaznacz zgodę na kontakt.", "errSend": "Nie udało się wysłać. Spróbuj ponownie albo zadzwoń: 577 313 847.", "mailSubject": "Wycena sprzątania", "mailOk": "Otworzyliśmy Twoją pocztę z gotową wiadomością. Wyślij ją albo zadzwoń: 577 313 847.", "lService": "Usługa", "lArea": "Metraż", "lDate": "Termin", "lPhone": "Telefon", "lNotes": "Uwagi", "scopeHint": "Zobacz zakres"}, "list": [{"id": "mieszkanie", "name": "Mieszkanie", "price": "od 120 zł", "desc": "Regularnie albo jednorazowo, bez zabierania weekendu.", "more": ["Kuchnia: blaty, fronty, zlew, płyta", "Łazienka: kabina, armatura, WC, lustra", "Kurze, odkurzanie, mycie podłóg", "Sprzątanie przed i po wynajmie"]}, {"id": "dom", "name": "Dom", "price": "od 250 zł", "desc": "Cały dom w jeden dzień.", "more": ["Wszystkie kondygnacje i schody", "Kuchnia, łazienki, pokoje", "Sprzątanie generalne i przedświąteczne"]}, {"id": "po-remoncie", "name": "Po remoncie", "price": "od 50 zł/godz.", "desc": "Pył znika, można się wprowadzać.", "more": ["Pył budowlany ze ścian, parapetów i podłóg", "Resztki farby i fug", "Okna i drzwi po remoncie"]}, {"id": "biuro", "name": "Biuro", "price": "od 100 zł", "desc": "Rano wszystko jest na swoim miejscu.", "more": ["Biurka, aneks kuchenny, łazienka", "Podłogi i przeszklenia", "Termin poza godzinami pracy"]}, {"id": "okna", "name": "Mycie okien", "price": "od 20 zł", "desc": "Szyby bez smug, więcej światła w domu.", "more": ["Szyby z obu stron", "Ramy i parapety", "Samo mycie okien, bez sprzątania"]}, {"id": "ogrod", "name": "Ogród i podwórko", "price": "od 50 zł", "desc": "Podwórko gotowe na gości.", "more": ["Zamiatanie kostki i tarasu", "Grabienie i zbieranie liści", "Porządek przy wejściu"]}, {"id": "prasowanie", "name": "Prasowanie", "price": "od 45 zł", "desc": "Szafa gotowa na cały tydzień.", "more": ["Pościel", "Odzież", "Zasłony i inne tekstylia"]}], "faq": [["Ile kosztuje sprzątanie mieszkania?", "Od 120 zł. Dokładną cenę podajemy po rozmowie o metrażu, liczbie łazienek i zakresie prac."], ["Czy macie własne środki czystości?", "Tak, przywozimy sprawdzone środki i sprzęt. Jeśli wolisz, żebyśmy użyli Twoich, powiedz o tym przy umawianiu."], ["Czy posprzątacie coś, czego nie ma w zakresie?", "Zwykle tak. Zakres przy usługach to przykłady. Powiedz, czego potrzebujesz, a dopiszemy to do zlecenia."], ["Gdzie dojeżdżacie?", "Sprzątamy w Oleśnicy i okolicach. Zadzwoń, jeśli nie wiesz, czy dojedziemy do Twojej miejscowości."], ["W jakim języku mogę się umówić?", "Po polsku, ukraińsku albo angielsku."], ["Czy mogę zamówić samo mycie okien albo prasowanie?", "Tak. Mycie okien zaczyna się od 20 zł, prasowanie od 45 zł."]], "root": ""}</script>
 <script src="js/main.js" defer></script>
 </body>
 </html>

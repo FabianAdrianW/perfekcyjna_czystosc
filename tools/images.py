@@ -10,10 +10,12 @@ from PIL import Image, ImageOps
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MAP = {
     # hero: portret 4:5 na komputer (kadr z zapasem na lewo/prawo)
-    "hero-premium": ("hero-premium", 4 / 5, [900, 1280, 1800], (0.5, 0.5)),
+    "hero-wide": ("1ace9793", 16 / 9, [1280, 1920, 2560], (0.5, 0.5)),
+    "hero-tall": ("08999242", 4 / 5, [900, 1280], (0.5, 0.5)),
+    "detal-klucze": ("df5fe88f", 4 / 5, [600, 900, 1280], (0.5, 0.5)),
     "hero-salon": ("2e1772e3", 4 / 5, [900, 1280, 1800], (0.42, 0.5)),
-    "przed-salon": ("przed-salon", 3 / 2, [900, 1600], (0.5, 0.5)),
-    "po-salon": ("po-salon", 3 / 2, [900, 1600], (0.5, 0.5)),
+    "przed-salon": ("67180198", 3 / 2, [900, 1600], (0.5, 0.5)),
+    "po-salon": ("7d5c404c", 3 / 2, [900, 1600], (0.5, 0.5)),
     "przed-lazienka": ("4b0ddd21", 3 / 2, [900, 1600], (0.5, 0.5)),
     "po-lazienka": ("e71eee16", 3 / 2, [900, 1600], (0.5, 0.5)),
     "detal-cennik": ("detal-cennik", 4 / 5, [600, 900], (0.5, 0.5)),

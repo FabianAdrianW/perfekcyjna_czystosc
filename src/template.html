@@ -24,7 +24,8 @@
 <link rel="apple-touch-icon" href="{{root}}img/apple-touch-icon.png">
 <link rel="manifest" href="{{root}}manifest.webmanifest">
 <link rel="preload" href="{{root}}fonts/literata-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="{{root}}img/{{heroImg}}-1280.webp" imagesrcset="{{root}}img/{{heroImg}}-900.webp 900w, {{root}}img/{{heroImg}}-1280.webp 1280w, {{root}}img/{{heroImg}}-1800.webp 1800w" imagesizes="(min-width: 984px) 50vw, 100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 984px)" href="{{root}}img/hero-wide-1920.webp" imagesrcset="{{root}}img/hero-wide-1280.webp 1280w, {{root}}img/hero-wide-1920.webp 1920w, {{root}}img/hero-wide-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 983px)" href="{{root}}img/hero-tall-900.webp" imagesrcset="{{root}}img/hero-tall-900.webp 900w, {{root}}img/hero-tall-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="{{root}}css/style.css">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <script type="application/ld+json">{{jsonld}}</script>
@@ -68,27 +69,27 @@
 
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h-hero">
-  <div class="hero-txt">
-    <h1 class="h1" id="h-hero">{{hero.h1}}</h1>
-    <p class="lead">{{hero.lead}}</p>
-    <div class="acts">
-      <a class="btn" href="#kontakt">{{cta.book}}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+  <picture class="hero-bg">
+    <source media="(min-width: 984px)" type="image/webp" srcset="{{root}}img/hero-wide-1280.webp 1280w, {{root}}img/hero-wide-1920.webp 1920w, {{root}}img/hero-wide-2560.webp 2560w" sizes="100vw">
+    <source type="image/webp" srcset="{{root}}img/hero-tall-900.webp 900w, {{root}}img/hero-tall-1280.webp 1280w" sizes="100vw">
+    <img src="{{root}}img/hero-wide.jpg" width="2560" height="1440" alt="{{hero.alt}}" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1 class="h1" id="h-hero">{{hero.h1}}</h1>
+      <p class="lead">{{hero.lead}}</p>
+      <div class="acts">
+        <a class="btn" href="#kontakt">{{cta.book}}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
+      </div>
+      <ul class="proof">
+        <li><svg aria-hidden="true"><use href="#star"/></svg><span>{{hero.proofRating}}</span></li>
+        <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
+        <li><svg aria-hidden="true"><use href="#drop"/></svg>{{hero.proofSupplies}}</li>
+      </ul>
     </div>
-    <ul class="proof">
-      <li><svg aria-hidden="true"><use href="#star"/></svg><span>{{hero.proofRating}}</span></li>
-      <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
-      <li><svg aria-hidden="true"><use href="#drop"/></svg>{{hero.proofSupplies}}</li>
-    </ul>
   </div>
-  <figure class="hero-img">
-    <picture>
-      <source type="image/webp" srcset="{{root}}img/{{heroImg}}-900.webp 900w, {{root}}img/{{heroImg}}-1280.webp 1280w, {{root}}img/{{heroImg}}-1800.webp 1800w" sizes="(min-width: 984px) 50vw, 100vw">
-      <img src="{{root}}img/{{heroImg}}.jpg" width="1440" height="1800" alt="{{hero.alt}}" fetchpriority="high">
-    </picture>
-    <span class="wipe" aria-hidden="true"></span><span class="blade" aria-hidden="true"></span>
-    <figcaption>{{ui.illustrative}}</figcaption>
-  </figure>
+  <span class="hero-cap">{{ui.illustrative}}</span>
 </section>
 
 <section class="sec services" id="uslugi" aria-labelledby="h-uslugi">
@@ -116,12 +117,12 @@
 
 <section class="sec dark how" id="jak" aria-labelledby="h-jak">
   <div class="wrap how-grid">
-    <div class="how-head">
+    <figure class="how-img rv"><picture><source type="image/webp" srcset="{{root}}img/detal-klucze-600.webp 600w, {{root}}img/detal-klucze-900.webp 900w, {{root}}img/detal-klucze-1280.webp 1280w" sizes="(min-width: 984px) 40vw, 100vw"><img src="{{root}}img/detal-klucze.jpg" width="1280" height="1600" alt="{{how.alt}}" loading="lazy"></picture></figure>
+    <div class="how-txt">
       <h2 class="h2 rv" id="h-jak">{{how.h2}}</h2>
-      <p class="lead rv">{{how.lead}}</p>
+      <ol class="flow" id="steps">{{steps}}</ol>
       <a class="btn rv" href="#kontakt">{{cta.book}}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-    <ol class="steps" id="steps">{{steps}}</ol>
   </div>
 </section>
 

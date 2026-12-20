@@ -14,7 +14,6 @@ def pick(*names):
             return n
     raise SystemExit(f"brak zdjęć: {names}")
 
-HERO = pick("hero-premium", "hero-salon")
 if (ROOT / "img/przed-salon-900.webp").exists() and (ROOT / "img/po-salon-900.webp").exists():
     BA = ("przed-salon", "po-salon")
 else:
@@ -32,7 +31,7 @@ def build(code, label, path):
     langs = "".join(
         f'<a href="{root}{p}" hreflang="{c}" lang="{c}"{" aria-current=\"page\"" if c == code else ""}>{l}</a>'
         for c, l, p in LANGS)
-    steps = "".join(f'<li class="rv"><h3>{html.escape(a)}</h3><p>{html.escape(b)}</p></li>' for a, b in t["steps"])
+    steps = "".join(f'<li><span class="st">{html.escape(a)}</span><span class="sd">{html.escape(b)}</span></li>' for a, b in t["steps"])
     facts = "".join(f'<li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>{html.escape(f)}</li>' for f in t["facts"])
     data = {"js": t["js"], "list": t["list"], "faq": t["faqList"], "root": root}
     jsonld = {
@@ -48,7 +47,7 @@ def build(code, label, path):
     }
     extra = {"root": root, "site": SITE, "path": path, "lang": t["lang"], "ogLocale": t["ogLocale"],
              "langs": langs, "steps": steps, "facts": facts, "stars": star * 5,
-             "heroImg": HERO, "baBefore": BA[0], "baAfter": BA[1],
+             "baBefore": BA[0], "baAfter": BA[1],
              "data": json.dumps(data, ensure_ascii=False).replace("</", "<\\/"),
              "jsonld": json.dumps(jsonld, ensure_ascii=False)}
     src = (ROOT / "src/template.html").read_text()
@@ -62,7 +61,7 @@ def build(code, label, path):
     dest = ROOT / path / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(out)
-    print("ok", dest.relative_to(ROOT), "hero:", HERO, "ba:", BA[0])
+    print("ok", dest.relative_to(ROOT), "ba:", BA[0])
 
 for c, l, p in LANGS:
     build(c, l, p)
