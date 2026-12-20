@@ -64,8 +64,17 @@
 
   /* ---------- nagłówek ---------- */
   const hdr = $('#hdr'), callbar = $('#callbar'), steps = $('#steps'), stepItems = $$('li', steps);
-  let hoverStep = false;
-  const setStep = n => stepItems.forEach((li, k) => { li.classList.toggle('on', reduce || k <= n); li.classList.toggle('now', k === Math.max(n, 0)); });
+  let hoverStep = false, noteIdx = -1, noteTimer;
+  const note = document.createElement('p'); note.className = 'flow-note'; note.setAttribute('aria-hidden', 'true');
+  steps.after(note);
+  const setNote = k => {
+    if (k === noteIdx) return; noteIdx = k;
+    const txt = $('.sd', stepItems[k]).textContent;
+    if (!note.textContent || reduce) { note.textContent = txt; return; }
+    clearTimeout(noteTimer); note.classList.add('sw');
+    noteTimer = setTimeout(() => { note.textContent = txt; note.classList.remove('sw'); }, 180);
+  };
+  const setStep = n => { stepItems.forEach((li, k) => { li.classList.toggle('on', reduce || k <= n); li.classList.toggle('now', k === Math.max(n, 0)); }); setNote(Math.max(n, 0)); };
   stepItems.forEach((li, k) => li.addEventListener('mouseenter', () => { hoverStep = true; setStep(k); }));
   steps.addEventListener('mouseleave', () => { hoverStep = false; onScroll(); });
   let lastY = scrollY, ticking = false;
