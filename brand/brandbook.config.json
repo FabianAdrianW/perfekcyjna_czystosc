@@ -99,7 +99,7 @@
     "motif": "żółty kontur domu z kominem (z logo), linia 1,5–2 px, zaokrąglone końce",
     "prop": "żółte rękawice lub żółta ściereczka (#FDD942) w każdym kadrze",
     "photo_world": "poranne, miękkie światło z okna z lewej, jasna dębowa podłoga, białe ściany, len; polskie mieszkanie w bloku lub dom jednorodzinny; ludzie tylko częściowo (dłonie, plecy)",
-    "section_schema": "eyebrow (znak domu + etykieta) > h2 > jedno zdanie > [Więcej] > cta"
+    "section_schema": "h2 > jedno zdanie > [Więcej] > cta (bez etykiet nad nagłówkami)"
   },
   "contexts": [
     {"id": "mieszkanie", "label": "MIESZKANIE", "meaning": "regularny porządek bez zabierania weekendu"},

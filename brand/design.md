@@ -10,14 +10,14 @@ Ludzie patrzą na zdjęcia i czytają nagłówki. Dlatego:
 - Maks. 12 słów w zdaniu pod nagłówkiem.
 
 ## 2. Schemat sekcji
-`[znak domu 14 px] ETYKIETA` → H2 → jedno zdanie → [Więcej ↓] → przycisk.
+H2 → jedno zdanie → [Więcej ↓] → przycisk. Bez etykiet nad nagłówkami (małe wersaliki z ikoną).
 Jedna forma zwracania się: „Ty” w przyciskach („Umów sprzątanie”), opisy bezosobowo lub „my”.
 
 ## 3. Motyw: kontur domu z logo
 Linia 1,5–2 px, zaokrąglone końce, kolor Słońce (#FDD942) na Głębi/Atramencie, Głębia (#0B5A9E) na jasnym tle.
 Gdzie wraca (min. 4 miejsca):
 1. Znak w nagłówku strony i favicon (kafelek Głębia + dom Słońce).
-2. Etykiety sekcji (mały dom przed ETYKIETĄ).
+2. Uchwyt suwaka przed/po (dom w kółku).
 3. Hover kafla usługi: nad kaflem rysuje się dach domu (stroke-dashoffset 480 ms).
 4. Przejście między sekcjami: cienka linia dachu jako separator.
 5. Loader formularza i stan „Wysłano”: dom rysuje się, komin na końcu.

@@ -35,9 +35,6 @@ button,input,select,textarea{font:inherit;color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* type */
-.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font:600 .8125rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:1.25rem}
-.eyebrow svg{width:1.1rem;height:.9rem;flex:none}
-.dark .eyebrow{color:var(--sun)}
 .h1{font:500 clamp(3rem,3.4vw + 1.5rem,5.5rem)/1.02 var(--display);letter-spacing:-.025em;font-variation-settings:"opsz" 72;text-wrap:balance}
 .h2{font:500 clamp(2.25rem,2.6vw + 1.25rem,4rem)/1.06 var(--display);letter-spacing:-.02em;font-variation-settings:"opsz" 60;text-wrap:balance;max-width:18ch}
 .lead{font-size:clamp(1.125rem,.4vw + 1rem,1.3125rem);color:var(--muted);max-width:44ch;margin-top:1.25rem;text-wrap:pretty}
