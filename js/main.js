@@ -104,7 +104,7 @@
   const seen = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('seen'); seen.unobserve(e.target); }
   }), { threshold: .35 });
-  $$('.quotes figure, .about-img, #form').forEach(el => seen.observe(el));
+  $$('.oneword, .about-img, #form').forEach(el => seen.observe(el));
 
   /* ---------- przetrzyj salon: ściereczka ściera zdjęcie „przed” z płótna ---------- */
   const box = $('#wipe'), cv = $('canvas', box), cx = cv.getContext('2d'), cloth = $('.cloth', box);

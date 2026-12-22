@@ -76,15 +76,17 @@
   ]
  ],
  "reviews": {
-  "h2": "Three reviews share one word: thoroughly",
-  "q1": "“Great service! Punctual, quick and done very <mark>thoroughly</mark>. The apartment looks wonderful after the cleaning.”",
-  "q2": "“The apartment was cleaned extremely <mark>thoroughly</mark>, quickly and professionally.”",
-  "q3": "“She works very <mark>thoroughly</mark>, efficiently and with great dedication.”",
-  "a1": "Svetlana O., Google review, translated from Polish",
-  "a2": "Oleksandr, Google review, translated from Polish",
-  "a3": "Wiktoria P., Google review, translated from Polish",
+  "h2": "Three Google reviews share one word",
+  "q1": "“Punctual, quick and done very thoroughly.”",
+  "q2": "“…extremely thoroughly, quickly and professionally.”",
+  "q3": "“She works very thoroughly, efficiently…”",
+  "a1": "Svetlana O.",
+  "a2": "Oleksandr",
+  "a3": "Wiktoria P.",
   "score": "average of 21 Google reviews",
-  "all": "Read them all"
+  "all": "Read them all",
+  "word": "thoroughly",
+  "note": "Quotes translated from Polish."
  },
  "about": {
   "h2": "Who will come to you",

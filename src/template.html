@@ -138,13 +138,13 @@
 
 <section class="reviews" id="opinie" aria-labelledby="h-opinie">
   <div class="wrap">
-    <h2 class="h2" id="h-opinie">{{reviews.h2}}</h2>
+    <h2 class="oneword" id="h-opinie"><span>{{reviews.h2}}</span> <strong><b>{{reviews.word}}</b></strong></h2>
     <div class="quotes">
-      <figure class="q1"><blockquote>{{reviews.q1}}</blockquote><figcaption>{{reviews.a1}}</figcaption></figure>
-      <figure class="q2"><blockquote>{{reviews.q2}}</blockquote><figcaption>{{reviews.a2}}</figcaption></figure>
-      <figure class="q3"><blockquote>{{reviews.q3}}</blockquote><figcaption>{{reviews.a3}}</figcaption></figure>
+      <figure><blockquote>{{reviews.q1}}</blockquote><figcaption>{{reviews.a1}}</figcaption></figure>
+      <figure><blockquote>{{reviews.q2}}</blockquote><figcaption>{{reviews.a2}}</figcaption></figure>
+      <figure><blockquote>{{reviews.q3}}</blockquote><figcaption>{{reviews.a3}}</figcaption></figure>
     </div>
-    <p class="score"><svg aria-hidden="true"><use href="#star"/></svg><b>5,0</b> {{reviews.score}}. <a href="https://www.google.com/search?q=Perfekcyjna+Czysto%C5%9B%C4%87+Ole%C5%9Bnica+opinie" rel="noopener">{{reviews.all}}</a></p>
+    <p class="score"><svg aria-hidden="true"><use href="#star"/></svg><b>5,0</b> {{reviews.score}}. <a href="https://www.google.com/search?q=Perfekcyjna+Czysto%C5%9B%C4%87+Ole%C5%9Bnica+opinie" rel="noopener">{{reviews.all}}</a> <span>{{reviews.note}}</span></p>
   </div>
 </section>
 

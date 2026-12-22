@@ -16,7 +16,7 @@ Bez: kart z cieniem, wersalików, strzałek w przyciskach, kropek środkowych, p
 
 ## 3. Motywy
 1. Kontur domu z logo: znak, favicon, „Jak to działa” (dom rysuje się z krokami, na końcu zapalają się okna), stan „wysłano”.
-2. Żółta ściereczka: sygnatura strony w „Przetrzyj ten salon”; podkreślenie słowa „dokładnie” w opiniach.
+2. Żółta ściereczka: sygnatura strony w „Przetrzyj ten salon”; zakreślone wielkie słowo „dokładnie” w opiniach.
 Nie dokładamy innych dekoracji (bąbli, iskier, fal).
 
 ## 4. Ruch
@@ -27,7 +27,7 @@ Nie dokładamy innych dekoracji (bąbli, iskier, fal).
 | Usługi | siedem kadrów, jeden otwarty (hover, fokus, klik); wysokość stała, strona nie skacze. Telefon: lista rozwijana |
 | Przetrzyj ten salon | kursor lub palec ściera zdjęcie „przed”; po 74% reszta sama się czyści. Przycisk robi to samo z klawiatury |
 | Jak to działa | sekcja przypięta (270svh), `--p` 0–5 steruje rysunkiem domu |
-| Opinie | żółte podkreślenie przeciąga się raz |
+| Opinie | wielkie słowo przeciera się z szarego na granat, żółte podkreślenie razem z nim, raz |
 | O nas | zdjęcie otwiera się od środka jak drzwi, raz |
 | Pytania | natywne `details` z płynną wysokością |
 `prefers-reduced-motion`: bez przypięcia i pokazu, dom narysowany od razu.
@@ -44,7 +44,7 @@ Nie dokładamy innych dekoracji (bąbli, iskier, fal).
 2. Usługi i ceny (jedna sekcja, dawny osobny cennik usunięty jako powtórzenie). „Umów” ustawia usługę w formularzu.
 3. Przetrzyj ten salon (dawny suwak przed/po).
 4. Jak to działa.
-5. Opinie: trzy cytaty, wspólne słowo „dokładnie”.
+5. Opinie: jeden punkt ciężkości, wielkie „dokładnie” na szerokość sekcji; pod nim trzy krótkie, dosłowne fragmenty opinii (do ok. 6 słów) i średnia. Bez pełnych cytatów.
 6. Kim jesteśmy.
 7. Pytania.
 8. Kontakt: formularz jak zdanie do uzupełnienia. Puste pole szare, wypełnione żółte. Lista usług i kalendarz są własne (kartka w kolorze Len rozwija się spod linii, żółty zakreślacz na wskazanej pozycji, kadr usługi obok); bez systemowych list. Domek przy przycisku dorysowuje się z usługą, telefonem i zgodą.

@@ -76,15 +76,17 @@
   ]
  ],
  "reviews": {
-  "h2": "W trzech opiniach pada to samo słowo: dokładnie",
-  "q1": "„Świetna usługa! Punktualnie, szybko i bardzo <mark>dokładnie</mark>. Mieszkanie po sprzątaniu wygląda wspaniale.”",
-  "q2": "„Mieszkanie zostało posprzątane niezwykle <mark>dokładnie</mark>, szybko i profesjonalnie.”",
-  "q3": "„Pani pracuje bardzo <mark>dokładnie</mark>, sprawnie i z ogromnym zaangażowaniem.”",
-  "a1": "Светлана О., opinia w Google",
-  "a2": "Олександр, opinia w Google",
-  "a3": "Wiktoria P., opinia w Google",
+  "h2": "W trzech opiniach z Google pada to samo słowo",
+  "q1": "„Punktualnie, szybko i bardzo dokładnie.”",
+  "q2": "„…niezwykle dokładnie, szybko i profesjonalnie.”",
+  "q3": "„Pani pracuje bardzo dokładnie, sprawnie…”",
+  "a1": "Светлана О.",
+  "a2": "Олександр",
+  "a3": "Wiktoria P.",
   "score": "średnia z 21 opinii w Google",
-  "all": "Przeczytaj wszystkie"
+  "all": "Przeczytaj wszystkie",
+  "word": "dokładnie",
+  "note": ""
  },
  "about": {
   "h2": "Kto do Ciebie przyjdzie",
