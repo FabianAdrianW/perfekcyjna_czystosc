@@ -249,18 +249,19 @@
     </div>
     <form class="form" id="form" novalidate>
       <div class="say">
-        <div class="fld wide"><label for="f-usl">Хочу замовити:</label>
+        <div class="fld wide"><label for="f-usl" id="l-usl">Хочу замовити:</label>
           <select id="f-usl" name="usluga" required aria-describedby="e-usl"><option value="">оберіть послугу</option><option value="mieszkanie">Квартира</option><option value="dom">Будинок</option><option value="po-remoncie">Після ремонту</option><option value="biuro">Офіс</option><option value="okna">Миття вікон</option><option value="ogrod">Сад і подвір’я</option><option value="prasowanie">Прасування</option></select>
           <span class="err" id="e-usl" aria-live="polite"></span></div>
         <div class="fld"><label for="f-m2">Площа:</label><span class="unit"><input id="f-m2" name="metraz" type="number" inputmode="numeric" min="1" max="2000" placeholder="55"> m²</span></div>
-        <div class="fld"><label for="f-term">Найкраща дата:</label><input id="f-term" name="termin" type="date"></div>
+        <div class="fld when"><label for="f-term" id="l-term">Найкраща дата:</label><input id="f-term" name="termin" type="date"></div>
         <div class="fld wide"><label for="f-tel">Передзвоніть на номер</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="500 600 700" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
       </div>
       <div class="fld note-f"><label for="f-msg">Коментар (необов’язково)</label><textarea id="f-msg" name="uwagi" rows="1" placeholder="Напр. дві ванні кімнати, балконні вікна, собака вдома"></textarea></div>
       <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" id="f-ok" required aria-describedby="e-ok"><span>Погоджуюся на контакт щодо оцінки вартості. Деталі в <a href="../polityka-prywatnosci.html">політиці конфіденційності</a> (польською).</span></label>
       <span class="err" id="e-ok" aria-live="polite"></span>
-      <button class="btn sunny" type="submit">Надіслати заявку</button>
+      <div class="send"><button class="btn sunny" type="submit">Надіслати заявку</button>
+        <svg class="mini" id="mini" viewBox="0 0 100 78" aria-hidden="true"><g class="g"><path d="M24 40V72H76V40"/><path d="M15 36 50 6 85 36"/><path d="M68.5 17.5V11.5H77V26"/></g><rect x="42" y="42" width="16" height="16" rx="1"/><g class="d"><path pathLength="1" d="M24 40V72H76V40"/><path pathLength="1" d="M15 36 50 6 85 36"/><path pathLength="1" d="M68.5 17.5V11.5H77V26"/></g></svg></div>
       <div class="ok" role="status">
         <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
         <h3 id="ok-h">Дякуємо</h3>
@@ -288,7 +289,7 @@
   <a class="btn ghost" href="#kontakt">Ціна</a>
 </div>
 
-<script id="data" type="application/json">{"js": {"errService": "Оберіть послугу.", "errPhone": "Вкажіть номер телефону, напр. 500 600 700.", "errConsent": "Поставте позначку згоди на контакт.", "errSend": "Не вдалося надіслати. Спробуйте ще раз або зателефонуйте: 577 313 847.", "mailSubject": "Оцінка прибирання", "mailOk": "Ми відкрили вашу пошту з готовим листом. Надішліть його або зателефонуйте: 577 313 847.", "lService": "Послуга", "lArea": "Площа", "lDate": "Дата", "lPhone": "Телефон", "lNotes": "Коментар", "mailTitle": "Ще один крок"}, "names": {"mieszkanie": "Квартира", "dom": "Будинок", "po-remoncie": "Після ремонту", "biuro": "Офіс", "okna": "Миття вікон", "ogrod": "Сад і подвір’я", "prasowanie": "Прасування"}}</script>
+<script id="data" type="application/json">{"js": {"errService": "Оберіть послугу.", "errPhone": "Вкажіть номер телефону, напр. 500 600 700.", "errConsent": "Поставте позначку згоди на контакт.", "errSend": "Не вдалося надіслати. Спробуйте ще раз або зателефонуйте: 577 313 847.", "mailSubject": "Оцінка прибирання", "mailOk": "Ми відкрили вашу пошту з готовим листом. Надішліть його або зателефонуйте: 577 313 847.", "lService": "Послуга", "lArea": "Площа", "lDate": "Дата", "lPhone": "Телефон", "lNotes": "Коментар", "mailTitle": "Ще один крок", "anyDate": "за домовленістю", "pickDate": "оберіть день", "prev": "Попередній місяць", "next": "Наступний місяць", "clear": "Домовимося телефоном"}, "names": {"mieszkanie": "Квартира", "dom": "Будинок", "po-remoncie": "Після ремонту", "biuro": "Офіс", "okna": "Миття вікон", "ogrod": "Сад і подвір’я", "prasowanie": "Прасування"}, "prices": {"mieszkanie": "від 120 zł", "dom": "від 250 zł", "po-remoncie": "від 50 zł/год", "biuro": "від 100 zł", "okna": "від 20 zł", "ogrod": "від 50 zł", "prasowanie": "від 45 zł"}, "root": "../"}</script>
 <script src="../js/main.js" defer></script>
 </body>
 </html>

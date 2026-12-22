@@ -24,7 +24,7 @@
   const fitStrips = () => wide.matches ? openOnly($('.strip[data-open]') || strips[0]) : strips.forEach(s => setStrip(s, false));
   wide.addEventListener('change', fitStrips); fitStrips();
   $('#strips').addEventListener('click', e => {
-    const a = e.target.closest('[data-service]'); if (a) $('#f-usl').value = a.dataset.service;
+    const a = e.target.closest('[data-service]'); if (a) { const u = $('#form').usluga; u.value = a.dataset.service; u.dispatchEvent(new Event('change')); }
   });
 
   /* ---------- nagłówek ---------- */
@@ -104,7 +104,7 @@
   const seen = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('seen'); seen.unobserve(e.target); }
   }), { threshold: .35 });
-  $$('.quotes figure, .about-img').forEach(el => seen.observe(el));
+  $$('.quotes figure, .about-img, #form').forEach(el => seen.observe(el));
 
   /* ---------- przetrzyj salon: ściereczka ściera zdjęcie „przed” z płótna ---------- */
   const box = $('#wipe'), cv = $('canvas', box), cx = cv.getContext('2d'), cloth = $('.cloth', box);
@@ -197,13 +197,160 @@
   // DO UZUPEŁNIENIA: endpoint (np. Cloudflare Worker / Formspree). Bez niego otwiera się e-mail z danymi.
   const ENDPOINT = '';
   const form = $('#form');
-  const err = (id, msg) => { const f = $('#' + id), e = $('#e-' + id.slice(2)); if (f) f.setAttribute('aria-invalid', !!msg); if (e) e.textContent = msg || ''; return !msg; };
+  const lang = document.documentElement.lang;
+  const el = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html) n.innerHTML = html; return n; };
+  const CHEV = '<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+  // pole otwierane: przycisk w zdaniu + panel; prawdziwe pole zostaje w formularzu i trzyma wartość
+  const makePick = (field, label, pop) => {
+    const id = field.id, ctl = el('span', 'ctl'), btn = el('button', 'pick empty', '<span></span>' + CHEV), txt = btn.firstChild;
+    btn.type = 'button'; btn.setAttribute('aria-expanded', false); btn.setAttribute('aria-controls', pop.id);
+    txt.id = 'v-' + id.slice(2); btn.setAttribute('aria-labelledby', `${label} ${txt.id}`);
+    const d = field.getAttribute('aria-describedby'); if (d) btn.setAttribute('aria-describedby', d);
+    field.before(ctl); field.id = id + '-n'; field.hidden = true; btn.id = id; ctl.append(btn, pop, field);
+    const show = open => {
+      if (open === pop.classList.contains('open')) return;
+      if (open) {
+        // panel nie wychodzi poza prawą krawędź formularza
+        const c = ctl.getBoundingClientRect(), f = form.getBoundingClientRect();
+        pop.style.setProperty('--dx', Math.max(f.left - c.left, Math.min(0, f.right - c.left - pop.offsetWidth)) + 'px');
+      }
+      pop.classList.toggle('open', open); btn.setAttribute('aria-expanded', open);
+      if (open) requestAnimationFrame(() => {
+        const over = pop.getBoundingClientRect().bottom + 16 - innerHeight;
+        if (over > 0) scrollBy({ top: Math.min(over, btn.getBoundingClientRect().top - 90), behavior: reduce ? 'auto' : 'smooth' });
+      });
+    };
+    const text = (t, empty) => {
+      const set = () => { txt.textContent = t; btn.classList.toggle('empty', empty); btn.classList.remove('sw'); };
+      if (reduce || !txt.textContent || txt.textContent === t) set(); else { btn.classList.add('sw'); setTimeout(set, 150); }
+    };
+    document.addEventListener('pointerdown', e => { if (!ctl.contains(e.target)) show(false); });
+    ctl.addEventListener('focusout', e => { if (e.relatedTarget && !ctl.contains(e.relatedTarget)) show(false); });
+    ctl.addEventListener('keydown', e => { if (e.key === 'Escape' && pop.classList.contains('open')) { e.preventDefault(); show(false); btn.focus(); } });
+    return { btn, show, text, isOpen: () => pop.classList.contains('open') };
+  };
+
+  /* lista usług */
+  const usl = form.usluga, ids = Object.keys(D.names), choose = usl.options[0].textContent;
+  const opts = el('div', 'pop opts'), ul = el('ul'), pics = el('div', 'pics');
+  opts.id = 'p-usl'; ul.id = 'lb-usl'; ul.setAttribute('role', 'listbox'); ul.setAttribute('aria-labelledby', 'l-usl'); pics.setAttribute('aria-hidden', 'true');
+  const items = ids.map((k, i) => {
+    const li = el('li', '', '<span></span><b></b>');
+    li.id = 'o-' + k; li.setAttribute('role', 'option'); li.setAttribute('aria-selected', false); li.style.setProperty('--i', i);
+    li.firstChild.textContent = D.names[k]; li.lastChild.textContent = D.prices[k];
+    ul.append(li); return li;
+  });
+  opts.append(ul, pics);
+  const S = makePick(usl, 'l-usl', opts); let at = 0, shots;
+  S.btn.setAttribute('role', 'combobox'); S.btn.setAttribute('aria-haspopup', 'listbox'); S.btn.setAttribute('aria-controls', 'lb-usl');
+  const setAt = n => {
+    at = (n + ids.length) % ids.length;
+    items.forEach((li, i) => li.classList.toggle('at', i === at));
+    if (S.isOpen()) S.btn.setAttribute('aria-activedescendant', items[at].id);
+    if (shots) shots.forEach((im, i) => im.classList.toggle('on', i === at));
+  };
+  const openList = () => {
+    if (!shots) { shots = ids.map(k => { const im = new Image(); im.alt = ''; im.src = `${D.root}img/context-${k}-600.webp`; return im; }); pics.append(...shots); pics.offsetWidth; }
+    S.show(true); setAt(Math.max(0, ids.indexOf(usl.value)));
+  };
+  const closeList = () => { S.show(false); S.btn.removeAttribute('aria-activedescendant'); };
+  const pickAt = n => { usl.value = ids[n]; usl.dispatchEvent(new Event('change')); closeList(); };
+  S.btn.addEventListener('click', () => S.isOpen() ? closeList() : openList());
+  items.forEach((li, i) => {
+    li.addEventListener('pointermove', e => { if (e.pointerType === 'mouse' && at !== i) setAt(i); });
+    li.addEventListener('pointerdown', e => e.preventDefault());
+    li.addEventListener('click', () => { pickAt(i); S.btn.focus({ preventScroll: true }); });
+  });
+  let typed = '', typedT;
+  S.btn.addEventListener('keydown', e => {
+    const open = S.isOpen(), k = e.key;
+    if (k === 'ArrowDown' || k === 'ArrowUp') { e.preventDefault(); open ? setAt(at + (k === 'ArrowDown' ? 1 : -1)) : openList(); }
+    else if (open && (k === 'Home' || k === 'End')) { e.preventDefault(); setAt(k === 'Home' ? 0 : ids.length - 1); }
+    else if (open && (k === 'Enter' || k === ' ')) { e.preventDefault(); pickAt(at); }
+    else if (open && k === 'Tab') pickAt(at);
+    else if (k.length === 1 && k !== ' ' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      clearTimeout(typedT); typed += k.toLocaleLowerCase(lang); typedT = setTimeout(() => typed = '', 700);
+      const n = ids.findIndex(d => D.names[d].toLocaleLowerCase(lang).startsWith(typed));
+      if (n >= 0) { if (!open) openList(); setAt(n); }
+    }
+  });
+  const syncUsl = () => {
+    S.text(usl.value ? D.names[usl.value].toLocaleLowerCase(lang) : choose, !usl.value);
+    items.forEach((li, i) => li.setAttribute('aria-selected', ids[i] === usl.value));
+    if (usl.value) err('f-usl', '');
+    house();
+  };
+  usl.addEventListener('change', syncUsl);
+
+  /* kalendarz */
+  const term = form.termin; term.type = 'text';
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const day = (y, m, d) => new Date(y, m, d, 12);
+  const fmt = o => new Intl.DateTimeFormat(lang, o), fMonth = fmt({ month: 'long', year: 'numeric' }), fDay = fmt({ weekday: 'long', day: 'numeric', month: 'long' }), fShort = fmt({ weekday: 'short', day: 'numeric', month: 'long' }), fWk = fmt({ weekday: 'short' });
+  const now = new Date(), today = day(now.getFullYear(), now.getMonth(), now.getDate());
+  let view = day(today.getFullYear(), today.getMonth(), 1);
+  const cal = el('div', 'pop cal', `<header><button type="button">${CHEV}</button><strong aria-live="polite"></strong><button type="button">${CHEV}</button></header><div class="wk" aria-hidden="true"></div><div class="days"></div><button type="button" class="clear"></button>`);
+  cal.id = 'p-term'; cal.setAttribute('role', 'dialog'); cal.setAttribute('aria-labelledby', 'l-term');
+  const [prev, next] = $$('header button', cal), days = $('.days', cal), clear = $('.clear', cal);
+  prev.setAttribute('aria-label', T.prev); next.setAttribute('aria-label', T.next); clear.textContent = T.clear;
+  $('.wk', cal).append(...[...Array(7)].map((_, i) => { const s = el('span'); s.textContent = fWk.format(day(2024, 0, 1 + i)).replace('.', ''); return s; }));
+  const C = makePick(term, 'l-term', cal); C.btn.setAttribute('aria-haspopup', 'dialog');
+  const draw = (dir, focus) => {
+    const y = view.getFullYear(), m = view.getMonth(), n = new Date(y, m + 1, 0).getDate();
+    $('strong', cal).textContent = fMonth.format(view).replace(/ (г|р|r)\.$/, '');
+    prev.disabled = view <= today;
+    days.replaceChildren(...[...Array(n)].map((_, i) => {
+      const d = day(y, m, i + 1), b = el('button', +d === +today ? 'today' : '');
+      b.type = 'button'; b.textContent = i + 1; b.dataset.d = iso(d); b.disabled = d < today; b.tabIndex = -1;
+      b.setAttribute('aria-label', fDay.format(d)); b.setAttribute('aria-pressed', iso(d) === term.value);
+      return b;
+    }));
+    days.firstChild.style.gridColumnStart = (view.getDay() + 6) % 7 + 1;
+    const stop = $(`[data-d="${focus || term.value}"]`, days) || $('button:not(:disabled)', days);
+    if (stop) { stop.tabIndex = 0; if (focus) stop.focus({ preventScroll: true }); }
+    days.classList.remove('l', 'r'); if (dir) { days.offsetWidth; days.classList.add(dir < 0 ? 'l' : 'r'); }
+  };
+  const go = (dir, focus) => { view = day(view.getFullYear(), view.getMonth() + dir, 1); draw(dir, focus); };
+  prev.addEventListener('click', () => { go(-1); if (prev.disabled) next.focus(); }); next.addEventListener('click', () => go(1));
+  C.btn.addEventListener('click', () => {
+    if (C.isOpen()) return C.show(false);
+    const d = term.value ? new Date(term.value + 'T12:00') : today; view = day(d.getFullYear(), d.getMonth(), 1);
+    draw(); C.show(true); $('[tabindex="0"]', days)?.focus({ preventScroll: true });
+  });
+  const setDate = v => { term.value = v; C.text(v ? fShort.format(new Date(v + 'T12:00')) : T.anyDate, !v); C.show(false); C.btn.focus({ preventScroll: true }); };
+  days.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setDate(b.dataset.d); });
+  clear.addEventListener('click', () => setDate(''));
+  days.addEventListener('keydown', e => {
+    const move = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[e.key]; if (!move || !e.target.dataset.d) return;
+    e.preventDefault();
+    const d = new Date(e.target.dataset.d + 'T12:00'); d.setDate(d.getDate() + move); if (d < today) return;
+    const dm = (d.getFullYear() - view.getFullYear()) * 12 + d.getMonth() - view.getMonth();
+    if (dm) go(dm, iso(d)); else { e.target.tabIndex = -1; const b = $(`[data-d="${iso(d)}"]`, days); b.tabIndex = 0; b.focus({ preventScroll: true }); }
+  });
+  C.text(T.pickDate, true);
+
+  /* telefon w grupach po trzy cyfry, domek przy przycisku */
+  const telOk = () => /^\+?\d{9,12}$/.test(form.telefon.value.replace(/[\s-]/g, ''));
+  const mini = $('#mini'), parts = $$('.d path', mini);
+  function house() {
+    const ok = [!!usl.value, telOk(), $('#f-ok').checked];
+    parts.forEach((p, i) => p.classList.toggle('on', ok[i])); mini.classList.toggle('lit', ok.every(Boolean));
+  }
+  form.telefon.addEventListener('input', e => {
+    const f = e.target;
+    if (f.selectionStart === f.value.length && !/^delete/.test(e.inputType || '') && /^[\d ]+$/.test(f.value)) f.value = f.value.replace(/ /g, '').replace(/(\d{3})(?=\d)/g, '$1 ');
+    if (telOk()) err('f-tel', ''); house();
+  });
+  $('#f-ok').addEventListener('change', e => { if (e.target.checked) err('f-ok', ''); house(); });
+  $('.say', form).addEventListener('transitionend', () => form.classList.add('set'), { once: true });
+  syncUsl();
+
+  function err(id, msg) { const f = $('#' + id), e = $('#e-' + id.slice(2)); if (f) f.setAttribute('aria-invalid', !!msg); if (e) e.textContent = msg || ''; return !msg; }
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (form.firma.value) return;
-    const tel = form.telefon.value.replace(/[\s-]/g, '');
     let ok = err('f-usl', form.usluga.value ? '' : T.errService);
-    ok = err('f-tel', /^\+?\d{9,12}$/.test(tel) ? '' : T.errPhone) && ok;
+    ok = err('f-tel', telOk() ? '' : T.errPhone) && ok;
     ok = err('f-ok', $('#f-ok').checked ? '' : T.errConsent) && ok;
     if (!ok) { form.querySelector('[aria-invalid=true]')?.focus(); return; }
     const data = Object.fromEntries(new FormData(form));
@@ -213,7 +360,7 @@
         const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, lang: document.documentElement.lang }) });
         if (!r.ok) throw new Error();
       } else {
-        const body = `${T.lService}: ${D.names[data.usluga]}\n${T.lArea}: ${data.metraz || '-'} m²\n${T.lDate}: ${data.termin || '-'}\n${T.lPhone}: ${data.telefon}\n${T.lNotes}: ${data.uwagi || '-'}`;
+        const body = `${T.lService}: ${D.names[data.usluga]}\n${T.lArea}: ${data.metraz || '-'} m²\n${T.lDate}: ${data.termin ? fDay.format(new Date(data.termin + 'T12:00')) : T.anyDate}\n${T.lPhone}: ${data.telefon}\n${T.lNotes}: ${data.uwagi || '-'}`;
         location.href = 'mailto:perfekcyjnaczystoscz@gmail.com?subject=' + encodeURIComponent(T.mailSubject) + '&body=' + encodeURIComponent(body);
         $('#ok-h').textContent = T.mailTitle; $('#ok-txt').textContent = T.mailOk;
       }

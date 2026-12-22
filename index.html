@@ -249,18 +249,19 @@
     </div>
     <form class="form" id="form" novalidate>
       <div class="say">
-        <div class="fld wide"><label for="f-usl">Chcę zamówić:</label>
+        <div class="fld wide"><label for="f-usl" id="l-usl">Chcę zamówić:</label>
           <select id="f-usl" name="usluga" required aria-describedby="e-usl"><option value="">wybierz usługę</option><option value="mieszkanie">Mieszkanie</option><option value="dom">Dom</option><option value="po-remoncie">Po remoncie</option><option value="biuro">Biuro</option><option value="okna">Mycie okien</option><option value="ogrod">Ogród i podwórko</option><option value="prasowanie">Prasowanie</option></select>
           <span class="err" id="e-usl" aria-live="polite"></span></div>
         <div class="fld"><label for="f-m2">Metraż:</label><span class="unit"><input id="f-m2" name="metraz" type="number" inputmode="numeric" min="1" max="2000" placeholder="55"> m²</span></div>
-        <div class="fld"><label for="f-term">Najlepszy termin:</label><input id="f-term" name="termin" type="date"></div>
+        <div class="fld when"><label for="f-term" id="l-term">Najlepszy termin:</label><input id="f-term" name="termin" type="date"></div>
         <div class="fld wide"><label for="f-tel">Proszę oddzwonić na numer</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="500 600 700" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
       </div>
       <div class="fld note-f"><label for="f-msg">Uwagi (opcjonalnie)</label><textarea id="f-msg" name="uwagi" rows="1" placeholder="Np. dwie łazienki, okna balkonowe, pies w domu"></textarea></div>
       <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" id="f-ok" required aria-describedby="e-ok"><span>Zgadzam się na kontakt w sprawie wyceny. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</span></label>
       <span class="err" id="e-ok" aria-live="polite"></span>
-      <button class="btn sunny" type="submit">Wyślij zgłoszenie</button>
+      <div class="send"><button class="btn sunny" type="submit">Wyślij zgłoszenie</button>
+        <svg class="mini" id="mini" viewBox="0 0 100 78" aria-hidden="true"><g class="g"><path d="M24 40V72H76V40"/><path d="M15 36 50 6 85 36"/><path d="M68.5 17.5V11.5H77V26"/></g><rect x="42" y="42" width="16" height="16" rx="1"/><g class="d"><path pathLength="1" d="M24 40V72H76V40"/><path pathLength="1" d="M15 36 50 6 85 36"/><path pathLength="1" d="M68.5 17.5V11.5H77V26"/></g></svg></div>
       <div class="ok" role="status">
         <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
         <h3 id="ok-h">Dziękujemy</h3>
@@ -288,7 +289,7 @@
   <a class="btn ghost" href="#kontakt">Wycena</a>
 </div>
 
-<script id="data" type="application/json">{"js": {"errService": "Wybierz usługę.", "errPhone": "Podaj numer telefonu, np. 500 600 700.", "errConsent": "Zaznacz zgodę na kontakt.", "errSend": "Nie udało się wysłać. Spróbuj ponownie albo zadzwoń: 577 313 847.", "mailSubject": "Wycena sprzątania", "mailOk": "Otworzyliśmy Twoją pocztę z gotową wiadomością. Wyślij ją albo zadzwoń: 577 313 847.", "lService": "Usługa", "lArea": "Metraż", "lDate": "Termin", "lPhone": "Telefon", "lNotes": "Uwagi", "mailTitle": "Jeszcze jeden krok"}, "names": {"mieszkanie": "Mieszkanie", "dom": "Dom", "po-remoncie": "Po remoncie", "biuro": "Biuro", "okna": "Mycie okien", "ogrod": "Ogród i podwórko", "prasowanie": "Prasowanie"}}</script>
+<script id="data" type="application/json">{"js": {"errService": "Wybierz usługę.", "errPhone": "Podaj numer telefonu, np. 500 600 700.", "errConsent": "Zaznacz zgodę na kontakt.", "errSend": "Nie udało się wysłać. Spróbuj ponownie albo zadzwoń: 577 313 847.", "mailSubject": "Wycena sprzątania", "mailOk": "Otworzyliśmy Twoją pocztę z gotową wiadomością. Wyślij ją albo zadzwoń: 577 313 847.", "lService": "Usługa", "lArea": "Metraż", "lDate": "Termin", "lPhone": "Telefon", "lNotes": "Uwagi", "mailTitle": "Jeszcze jeden krok", "anyDate": "do ustalenia", "pickDate": "wybierz dzień", "prev": "Poprzedni miesiąc", "next": "Następny miesiąc", "clear": "Ustalimy przez telefon"}, "names": {"mieszkanie": "Mieszkanie", "dom": "Dom", "po-remoncie": "Po remoncie", "biuro": "Biuro", "okna": "Mycie okien", "ogrod": "Ogród i podwórko", "prasowanie": "Prasowanie"}, "prices": {"mieszkanie": "od 120 zł", "dom": "od 250 zł", "po-remoncie": "od 50 zł/godz.", "biuro": "od 100 zł", "okna": "od 20 zł", "ogrod": "od 50 zł", "prasowanie": "od 45 zł"}, "root": ""}</script>
 <script src="js/main.js" defer></script>
 </body>
 </html>

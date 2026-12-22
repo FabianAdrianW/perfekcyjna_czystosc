@@ -135,7 +135,12 @@
   "lDate": "Date",
   "lPhone": "Phone",
   "lNotes": "Notes",
-  "mailTitle": "One more step"
+  "mailTitle": "One more step",
+  "anyDate": "to be agreed",
+  "pickDate": "choose a day",
+  "prev": "Previous month",
+  "next": "Next month",
+  "clear": "We'll agree it by phone"
  },
  "list": [
   {

@@ -45,7 +45,8 @@ def build(code, label, path):
       </article>''' for i, s in enumerate(t["list"]))
     options = "".join(f'<option value="{s["id"]}">{e(s["name"])}</option>' for s in t["list"])
     faq = "".join(f'<details><summary>{e(q)}<i aria-hidden="true"></i></summary><p>{e(a)}</p></details>' for q, a in t["faqList"])
-    data = {"js": t["js"], "names": {s["id"]: s["name"] for s in t["list"]}}
+    data = {"js": t["js"], "names": {s["id"]: s["name"] for s in t["list"]},
+            "prices": {s["id"]: s["price"] for s in t["list"]}, "root": root}
     jsonld = {
         "@context": "https://schema.org", "@type": "HouseCleaningService", "name": "Perfekcyjna Czystość",
         "legalName": "PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO", "url": SITE + path, "image": SITE + "img/og.jpg",

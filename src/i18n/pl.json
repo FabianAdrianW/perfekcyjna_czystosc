@@ -135,7 +135,12 @@
   "lDate": "Termin",
   "lPhone": "Telefon",
   "lNotes": "Uwagi",
-  "mailTitle": "Jeszcze jeden krok"
+  "mailTitle": "Jeszcze jeden krok",
+  "anyDate": "do ustalenia",
+  "pickDate": "wybierz dzień",
+  "prev": "Poprzedni miesiąc",
+  "next": "Następny miesiąc",
+  "clear": "Ustalimy przez telefon"
  },
  "list": [
   {

@@ -47,7 +47,7 @@ Nie dokładamy innych dekoracji (bąbli, iskier, fal).
 5. Opinie: trzy cytaty, wspólne słowo „dokładnie”.
 6. Kim jesteśmy.
 7. Pytania.
-8. Kontakt: formularz jak zdanie do uzupełnienia.
+8. Kontakt: formularz jak zdanie do uzupełnienia. Puste pole szare, wypełnione żółte. Lista usług i kalendarz są własne (kartka w kolorze Len rozwija się spod linii, żółty zakreślacz na wskazanej pozycji, kadr usługi obok); bez systemowych list. Domek przy przycisku dorysowuje się z usługą, telefonem i zgodą.
 9. Stopka. Na telefonie pasek „Zadzwoń / Wycena”, chowa się przy formularzu.
 
 ## 7. Dostępność i wydajność

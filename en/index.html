@@ -249,18 +249,19 @@
     </div>
     <form class="form" id="form" novalidate>
       <div class="say">
-        <div class="fld wide"><label for="f-usl">I'd like to book:</label>
+        <div class="fld wide"><label for="f-usl" id="l-usl">I'd like to book:</label>
           <select id="f-usl" name="usluga" required aria-describedby="e-usl"><option value="">choose a service</option><option value="mieszkanie">Apartment</option><option value="dom">House</option><option value="po-remoncie">After renovation</option><option value="biuro">Office</option><option value="okna">Window cleaning</option><option value="ogrod">Garden and yard</option><option value="prasowanie">Ironing</option></select>
           <span class="err" id="e-usl" aria-live="polite"></span></div>
         <div class="fld"><label for="f-m2">Size:</label><span class="unit"><input id="f-m2" name="metraz" type="number" inputmode="numeric" min="1" max="2000" placeholder="55"> m²</span></div>
-        <div class="fld"><label for="f-term">Best date:</label><input id="f-term" name="termin" type="date"></div>
+        <div class="fld when"><label for="f-term" id="l-term">Best date:</label><input id="f-term" name="termin" type="date"></div>
         <div class="fld wide"><label for="f-tel">Please call me back on</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="500 600 700" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
       </div>
       <div class="fld note-f"><label for="f-msg">Notes (optional)</label><textarea id="f-msg" name="uwagi" rows="1" placeholder="E.g. two bathrooms, balcony windows, a dog at home"></textarea></div>
       <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" id="f-ok" required aria-describedby="e-ok"><span>I agree to be contacted about a quote. Details in the <a href="../polityka-prywatnosci.html">privacy policy</a> (in Polish).</span></label>
       <span class="err" id="e-ok" aria-live="polite"></span>
-      <button class="btn sunny" type="submit">Send request</button>
+      <div class="send"><button class="btn sunny" type="submit">Send request</button>
+        <svg class="mini" id="mini" viewBox="0 0 100 78" aria-hidden="true"><g class="g"><path d="M24 40V72H76V40"/><path d="M15 36 50 6 85 36"/><path d="M68.5 17.5V11.5H77V26"/></g><rect x="42" y="42" width="16" height="16" rx="1"/><g class="d"><path pathLength="1" d="M24 40V72H76V40"/><path pathLength="1" d="M15 36 50 6 85 36"/><path pathLength="1" d="M68.5 17.5V11.5H77V26"/></g></svg></div>
       <div class="ok" role="status">
         <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
         <h3 id="ok-h">Thank you</h3>
@@ -288,7 +289,7 @@
   <a class="btn ghost" href="#kontakt">Get a quote</a>
 </div>
 
-<script id="data" type="application/json">{"js": {"errService": "Choose a service.", "errPhone": "Enter a phone number, e.g. 500 600 700.", "errConsent": "Please tick the consent box.", "errSend": "Sending failed. Try again or call 577 313 847.", "mailSubject": "Cleaning quote", "mailOk": "We opened your email app with a ready message. Send it or call 577 313 847.", "lService": "Service", "lArea": "Size", "lDate": "Date", "lPhone": "Phone", "lNotes": "Notes", "mailTitle": "One more step"}, "names": {"mieszkanie": "Apartment", "dom": "House", "po-remoncie": "After renovation", "biuro": "Office", "okna": "Window cleaning", "ogrod": "Garden and yard", "prasowanie": "Ironing"}}</script>
+<script id="data" type="application/json">{"js": {"errService": "Choose a service.", "errPhone": "Enter a phone number, e.g. 500 600 700.", "errConsent": "Please tick the consent box.", "errSend": "Sending failed. Try again or call 577 313 847.", "mailSubject": "Cleaning quote", "mailOk": "We opened your email app with a ready message. Send it or call 577 313 847.", "lService": "Service", "lArea": "Size", "lDate": "Date", "lPhone": "Phone", "lNotes": "Notes", "mailTitle": "One more step", "anyDate": "to be agreed", "pickDate": "choose a day", "prev": "Previous month", "next": "Next month", "clear": "We'll agree it by phone"}, "names": {"mieszkanie": "Apartment", "dom": "House", "po-remoncie": "After renovation", "biuro": "Office", "okna": "Window cleaning", "ogrod": "Garden and yard", "prasowanie": "Ironing"}, "prices": {"mieszkanie": "from 120 PLN", "dom": "from 250 PLN", "po-remoncie": "from 50 PLN/hour", "biuro": "from 100 PLN", "okna": "from 20 PLN", "ogrod": "from 50 PLN", "prasowanie": "from 45 PLN"}, "root": "../"}</script>
 <script src="../js/main.js" defer></script>
 </body>
 </html>

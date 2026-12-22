@@ -179,18 +179,19 @@
     </div>
     <form class="form" id="form" novalidate>
       <div class="say">
-        <div class="fld wide"><label for="f-usl">{{form.service}}</label>
+        <div class="fld wide"><label for="f-usl" id="l-usl">{{form.service}}</label>
           <select id="f-usl" name="usluga" required aria-describedby="e-usl"><option value="">{{form.choose}}</option>{{options}}</select>
           <span class="err" id="e-usl" aria-live="polite"></span></div>
         <div class="fld"><label for="f-m2">{{form.area}}</label><span class="unit"><input id="f-m2" name="metraz" type="number" inputmode="numeric" min="1" max="2000" placeholder="{{form.areaPh}}"> m²</span></div>
-        <div class="fld"><label for="f-term">{{form.date}}</label><input id="f-term" name="termin" type="date"></div>
+        <div class="fld when"><label for="f-term" id="l-term">{{form.date}}</label><input id="f-term" name="termin" type="date"></div>
         <div class="fld wide"><label for="f-tel">{{form.phone}}</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="{{form.phonePh}}" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
       </div>
       <div class="fld note-f"><label for="f-msg">{{form.notes}}</label><textarea id="f-msg" name="uwagi" rows="1" placeholder="{{form.notesPh}}"></textarea></div>
       <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" id="f-ok" required aria-describedby="e-ok"><span>{{form.consent}}</span></label>
       <span class="err" id="e-ok" aria-live="polite"></span>
-      <button class="btn sunny" type="submit">{{form.send}}</button>
+      <div class="send"><button class="btn sunny" type="submit">{{form.send}}</button>
+        <svg class="mini" id="mini" viewBox="0 0 100 78" aria-hidden="true"><g class="g"><path d="M24 40V72H76V40"/><path d="M15 36 50 6 85 36"/><path d="M68.5 17.5V11.5H77V26"/></g><rect x="42" y="42" width="16" height="16" rx="1"/><g class="d"><path pathLength="1" d="M24 40V72H76V40"/><path pathLength="1" d="M15 36 50 6 85 36"/><path pathLength="1" d="M68.5 17.5V11.5H77V26"/></g></svg></div>
       <div class="ok" role="status">
         <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
         <h3 id="ok-h">{{form.okTitle}}</h3>
