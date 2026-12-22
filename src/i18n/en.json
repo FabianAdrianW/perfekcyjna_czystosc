@@ -13,13 +13,12 @@
   "navLabel": "Main",
   "langLabel": "Language",
   "menuOpen": "Open menu",
-  "menuClose": "Close menu",
-  "illustrative": "Illustrative scene"
+  "menuClose": "Close menu"
  },
  "nav": {
-  "services": "Services",
+  "services": "Services & prices",
   "ba": "Before & after",
-  "prices": "Prices",
+  "how": "How it works",
   "reviews": "Reviews",
   "faq": "FAQ",
   "contact": "Contact"
@@ -31,30 +30,28 @@
   "quote": "Get a quote"
  },
  "hero": {
-  "h1": "A clean home, a clear mind.",
+  "h1": "A clean home,<br>a clear mind.",
   "lead": "We clean apartments, houses and offices in Oleśnica and nearby. We arrive on time and bring our own supplies.",
-  "proofRating": "<b>5.0</b> on Google · 21 reviews",
-  "proofSupplies": "Our own cleaning supplies",
-  "alt": "Bright, elegant living room after cleaning: herringbone parquet, sofa and tulips on the table"
+  "proofRating": "<b>5.0</b> on Google, 21 reviews",
+  "alt": "Bright, elegant living room after cleaning: herringbone parquet, sofa and tulips on the table",
+  "proofLangs": "In English, po polsku, українською"
  },
  "services": {
-  "h2": "Choose what we should clean.",
-  "lead": "Seven services, each with a starting price. We confirm the exact price after a short chat about size and scope."
+  "h2": "What we clean and what it costs",
+  "lead": "These are starting prices. We confirm the exact amount after a short chat about size and scope."
  },
  "ba": {
-  "h2": "Drag to see the difference.",
-  "lead": "The same living room after a busy week and after our visit.",
-  "before": "Before",
-  "after": "After",
-  "slider": "Compare the photo before and after cleaning",
+  "h2": "Wipe this room clean",
+  "lead": "Move the cloth over the photo with your cursor or finger.",
   "altBefore": "Living room before cleaning: blanket on the sofa, mugs and toys",
   "altAfter": "The same living room after cleaning",
-  "note": "Illustrative scenes. Photos from real jobs are on our Facebook page."
+  "note": "Illustrative scenes. Photos from real jobs are on our Facebook page.",
+  "auto": "Clean it for me",
+  "reset": "Mess it up again",
+  "done": "All clean"
  },
  "how": {
-  "h2": "Come home to a ready home.",
-  "lead": "From the first call to a clean apartment. You tell us what and when, we take care of the rest.",
-  "alt": "Cleaning caddy, yellow gloves and apartment keys on an oak table"
+  "h2": "From a phone call to a clean home"
  },
  "steps": [
   [
@@ -79,68 +76,54 @@
   ]
  ],
  "reviews": {
-  "h2": "Customer reviews",
-  "q1": "“Great service! Punctual, quick and very thorough. The apartment looks wonderful after the cleaning.”",
-  "a1": "Svetlana O. · Google review, translated from Polish",
-  "q2": "“The apartment was cleaned extremely thoroughly, quickly and professionally.”",
-  "a2": "Oleksandr · Google, translated",
-  "q3": "“She works very carefully, efficiently and with great dedication.”",
-  "a3": "Wiktoria P. · Google, translated",
+  "h2": "Three reviews share one word: thoroughly",
+  "q1": "“Great service! Punctual, quick and done very <mark>thoroughly</mark>. The apartment looks wonderful after the cleaning.”",
+  "q2": "“The apartment was cleaned extremely <mark>thoroughly</mark>, quickly and professionally.”",
+  "q3": "“She works very <mark>thoroughly</mark>, efficiently and with great dedication.”",
+  "a1": "Svetlana O., Google review, translated from Polish",
+  "a2": "Oleksandr, Google review, translated from Polish",
+  "a3": "Wiktoria P., Google review, translated from Polish",
   "score": "average of 21 Google reviews",
-  "all": "All reviews"
- },
- "prices": {
-  "h2": "Know the price before you call.",
-  "lead": "Starting prices. The final amount depends on size, condition and scope of work."
+  "all": "Read them all"
  },
  "about": {
-  "h2": "Who will come to you.",
+  "h2": "Who will come to you",
   "lead": "A small team from Oleśnica. Each of us has worked for cleaning companies before.",
-  "alt": "Cleaner entering a bright apartment with a bucket (illustrative scene)"
+  "alt": "Cleaner entering a bright apartment with a bucket (illustrative scene)",
+  "more": "Before we start, we go through the details and your wishes. We bring supplies and equipment, and work in Oleśnica and the surrounding area.",
+  "langs": "You can book in any of three languages:"
  },
- "facts": [
-  "Before we start, we go through the details and your wishes.",
-  "We bring tried and tested cleaning supplies and equipment.",
-  "We speak Polish, Ukrainian and English.",
-  "We work in Oleśnica and the surrounding area."
- ],
  "faq": {
-  "h2": "Before you call.",
+  "h2": "Common questions",
   "lead": "Can't find your question? Call us and we'll answer right away."
  },
  "contact": {
-  "h2": "Book a cleaning.",
+  "h2": "Book a cleaning",
   "lead": "Calling is fastest. You can also leave your number and we'll call you back."
  },
  "form": {
-  "service": "Service",
-  "choose": "Choose",
-  "area": "Size (m²)",
-  "areaPh": "e.g. 55",
-  "date": "Preferred date",
-  "phone": "Phone",
-  "phonePh": "e.g. 500 600 700",
+  "service": "I'd like to book:",
+  "choose": "choose a service",
+  "area": "Size:",
+  "areaPh": "55",
+  "date": "Best date:",
+  "phone": "Please call me back on",
+  "phonePh": "500 600 700",
   "notes": "Notes (optional)",
   "notesPh": "E.g. two bathrooms, balcony windows, a dog at home",
   "consent": "I agree to be contacted about a quote. Details in the <a href=\"{{root}}polityka-prywatnosci.html\">privacy policy</a> (in Polish).",
   "send": "Send request",
-  "okTitle": "Thank you.",
+  "okTitle": "Thank you",
   "okText": "We'll call you back to agree the price and date."
  },
  "foot": {
   "contact": "Contact",
   "address": "Address",
-  "services": "Services",
-  "servicesList": "Apartments · Houses · Offices<br>After renovation · Windows · Ironing",
   "company": "Company",
   "privacy": "Privacy policy",
   "illustr": "Photos on this site are illustrative scenes."
  },
  "js": {
-  "scope": "Scope",
-  "scopeTitle": "Including",
-  "scopeNote": "Need something else? Tell us when booking and we'll add it.",
-  "close": "Close",
   "errService": "Choose a service.",
   "errPhone": "Enter a phone number, e.g. 500 600 700.",
   "errConsent": "Please tick the consent box.",
@@ -152,7 +135,7 @@
   "lDate": "Date",
   "lPhone": "Phone",
   "lNotes": "Notes",
-  "scopeHint": "See what’s included"
+  "mailTitle": "One more step"
  },
  "list": [
   {
@@ -259,5 +242,6 @@
    "Can I book only window cleaning or ironing?",
    "Yes. Window cleaning starts at 20 PLN, ironing at 45 PLN."
   ]
- ]
+ ],
+ "scopeTitle": "Including"
 }

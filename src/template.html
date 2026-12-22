@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{meta.title}}</title>
-<meta name="claude:search" content="Landing page of a home cleaning company in Oleśnica, Poland, in Polish, English and Ukrainian: services with prices, before and after slider, ordering steps, Google reviews, price list with photos, FAQ and a contact form. Light linen page with serif headlines and bright interior photos. Also called a cleaning service website or lead page.">
+<meta name="claude:search" content="Landing page of a home cleaning company in Oleśnica, Poland, in Polish, English and Ukrainian: services with prices, a messy room you wipe clean, ordering steps, Google reviews, FAQ and a contact form. Light linen page with serif headlines and bright interior photos. Also called a cleaning service website or lead page.">
 <meta name="description" content="{{meta.description}}">
 <!-- DO UZUPEŁNIENIA: docelowa domena (SITE w tools/build.py) -->
 <link rel="canonical" href="{{site}}{{path}}">
@@ -32,17 +32,9 @@
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="house" viewBox="0 0 100 80"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></symbol>
   <symbol id="znak" viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="#0B5A9E"/><g transform="translate(10 16)" fill="none" stroke="#FDD942" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></symbol>
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
   <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z" fill="currentColor"/></symbol>
-  <symbol id="check" viewBox="0 0 24 24"><path d="M4.5 12.5l4.5 4.5 10.5-11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
-  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 3.5s6 6.4 6 10.6a6 6 0 0 1-12 0c0-4.2 6-10.6 6-10.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
-  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
-  <symbol id="list" viewBox="0 0 24 24"><path d="M9 6.5h10M9 12h10M9 17.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="5" cy="6.5" r="1.1" fill="currentColor"/><circle cx="5" cy="12" r="1.1" fill="currentColor"/><circle cx="5" cy="17.5" r="1.1" fill="currentColor"/></symbol>
-  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
 
 <a class="skip" href="#main">{{ui.skip}}</a>
@@ -51,7 +43,7 @@
   <div class="wrap">
     <a class="logo" href="#top" aria-label="{{ui.home}}"><svg aria-hidden="true"><use href="#znak"/></svg><span>Perfekcyjna Czystość</span></a>
     <nav class="nav" id="nav" aria-label="{{ui.navLabel}}">
-      <a href="#uslugi">{{nav.services}}</a><a href="#przed-po">{{nav.ba}}</a><a href="#cennik">{{nav.prices}}</a><a href="#opinie">{{nav.reviews}}</a><a href="#kontakt">{{nav.contact}}</a>
+      <a href="#uslugi">{{nav.services}}</a><a href="#przed-po">{{nav.ba}}</a><a href="#jak">{{nav.how}}</a><a href="#opinie">{{nav.reviews}}</a><a href="#kontakt">{{nav.contact}}</a>
       <span class="ind" aria-hidden="true"></span>
     </nav>
     <div class="hdr-r">
@@ -62,7 +54,7 @@
   </div>
 </header>
 <div class="menu" id="menu" aria-hidden="true">
-  <a href="#uslugi">{{nav.services}}</a><a href="#przed-po">{{nav.ba}}</a><a href="#cennik">{{nav.prices}}</a><a href="#opinie">{{nav.reviews}}</a><a href="#faq">{{nav.faq}}</a><a href="#kontakt">{{nav.contact}}</a>
+  <a href="#uslugi">{{nav.services}}</a><a href="#przed-po">{{nav.ba}}</a><a href="#jak">{{nav.how}}</a><a href="#opinie">{{nav.reviews}}</a><a href="#faq">{{nav.faq}}</a><a href="#kontakt">{{nav.contact}}</a>
   <a class="btn" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>{{cta.callFull}}</a>
   <nav class="langs" aria-label="{{ui.langLabel}}">{{langs}}</nav>
 </div>
@@ -74,132 +66,134 @@
     <source type="image/webp" srcset="{{root}}img/hero-tall-900.webp 900w, {{root}}img/hero-tall-1280.webp 1280w" sizes="100vw">
     <img src="{{root}}img/hero-wide.jpg" width="2560" height="1440" alt="{{hero.alt}}" fetchpriority="high">
   </picture>
+  <span class="sun" aria-hidden="true"></span>
   <div class="wrap hero-in">
     <div class="hero-txt">
       <h1 class="h1" id="h-hero">{{hero.h1}}</h1>
       <p class="lead">{{hero.lead}}</p>
       <div class="acts">
-        <a class="btn" href="#kontakt">{{cta.book}}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn" href="#kontakt">{{cta.book}}</a>
         <a class="btn ghost" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
       </div>
-      <ul class="proof">
-        <li><svg aria-hidden="true"><use href="#star"/></svg><span>{{hero.proofRating}}</span></li>
-        <li><svg aria-hidden="true"><use href="#chat"/></svg>Polski · українська · English</li>
-        <li><svg aria-hidden="true"><use href="#drop"/></svg>{{hero.proofSupplies}}</li>
-      </ul>
+      <p class="proof"><a href="#opinie"><svg aria-hidden="true"><use href="#star"/></svg><span>{{hero.proofRating}}</span></a><span>{{hero.proofLangs}}</span></p>
     </div>
   </div>
-  <span class="hero-cap">{{ui.illustrative}}</span>
 </section>
 
-<section class="sec services" id="uslugi" aria-labelledby="h-uslugi">
-  <div class="wrap">
-    <h2 class="h2 rv" id="h-uslugi">{{services.h2}}</h2>
-    <p class="lead rv">{{services.lead}}</p>
-    <div class="tiles" id="tiles"></div>
+<section class="services" id="uslugi" aria-labelledby="h-uslugi">
+  <div class="wrap duo">
+    <h2 class="h2" id="h-uslugi">{{services.h2}}</h2>
+    <p class="lead">{{services.lead}}</p>
+  </div>
+  <div class="strips" id="strips">{{strips}}
   </div>
 </section>
 
-<section class="ba-sec" id="przed-po" aria-labelledby="h-ba">
-  <div class="wrap ba-head">
-    <h2 class="h2 rv" id="h-ba">{{ba.h2}}</h2>
-    <p class="lead rv">{{ba.lead}}</p>
+<section class="wipe-sec" id="przed-po" aria-labelledby="h-ba">
+  <div class="wrap duo">
+    <h2 class="h2" id="h-ba">{{ba.h2}}</h2>
+    <div class="wipe-ctl">
+      <p class="lead">{{ba.lead}}</p>
+      <button class="btn ghost" type="button" id="wipe-btn" data-auto="{{ba.auto}}" data-reset="{{ba.reset}}">{{ba.auto}}</button>
+    </div>
   </div>
-  <div class="ba" id="ba">
-    <picture><source type="image/webp" srcset="{{root}}img/{{baBefore}}-900.webp 900w, {{root}}img/{{baBefore}}-1600.webp 1600w" sizes="100vw"><img class="b" src="{{root}}img/{{baBefore}}.jpg" width="1600" height="1067" alt="{{ba.altBefore}}" loading="lazy"></picture>
-    <picture><source type="image/webp" srcset="{{root}}img/{{baAfter}}-900.webp 900w, {{root}}img/{{baAfter}}-1600.webp 1600w" sizes="100vw"><img class="a" src="{{root}}img/{{baAfter}}.jpg" width="1600" height="1067" alt="{{ba.altAfter}}" loading="lazy"></picture>
-    <span class="tag t1">{{ba.before}}</span><span class="tag t2">{{ba.after}}</span>
-    <input type="range" min="0" max="100" value="50" aria-label="{{ba.slider}}">
-    <span class="handle" aria-hidden="true"><span class="knob"><svg><use href="#house"/></svg></span></span>
+  <div class="wipe" id="wipe" data-done="{{ba.done}}">
+    <picture><source type="image/webp" srcset="{{root}}img/{{baAfter}}-900.webp 900w, {{root}}img/{{baAfter}}-1600.webp 1600w" sizes="100vw"><img src="{{root}}img/{{baAfter}}.jpg" width="1600" height="1067" alt="{{ba.altAfter}}" loading="lazy"></picture>
+    <picture class="mess"><source type="image/webp" srcset="{{root}}img/{{baBefore}}-900.webp 900w, {{root}}img/{{baBefore}}-1600.webp 1600w" sizes="100vw"><img src="{{root}}img/{{baBefore}}.jpg" width="1600" height="1067" alt="{{ba.altBefore}}" loading="lazy"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <svg class="cloth" viewBox="0 0 140 120" aria-hidden="true">
+      <defs><linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE670"/><stop offset=".55" stop-color="#FDD942"/><stop offset="1" stop-color="#EBC02A"/></linearGradient><linearGradient id="c2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9A916" stop-opacity=".55"/><stop offset="1" stop-color="#D9A916" stop-opacity="0"/></linearGradient></defs>
+      <path d="M12 24C30 17 47 23 66 18S108 9 127 17C124 36 131 54 128 72S131 97 124 106C104 110 88 102 68 106S28 113 13 105C16 87 8 72 11 55S7 34 12 24Z" fill="url(#c1)"/>
+      <path d="M12 24C30 17 47 23 66 18 60 44 40 62 11 68 9 50 7 34 12 24Z" fill="url(#c2)"/>
+      <path d="M127 17C124 36 131 54 128 72 108 62 92 44 88 15 102 12 117 13 127 17Z" fill="url(#c2)" opacity=".7"/>
+      <path d="M68 106C72 84 90 70 128 72 128 85 130 98 124 106 104 110 88 102 68 106Z" fill="url(#c2)" opacity=".5"/>
+      <g fill="none" stroke="#C99A0C" stroke-opacity=".5" stroke-width="1" stroke-dasharray="3 2.4"><path d="M17 29C32 23 48 28 67 23S106 15 122 21C120 38 126 55 123 72S126 93 120 101C103 104 88 97 68 101S31 107 18 101C21 86 13 72 16 55S13 37 17 29Z"/></g>
+    </svg>
+    <p class="wipe-done" role="status"></p>
   </div>
   <p class="wrap note">{{ba.note}}</p>
 </section>
 
-<section class="sec dark how" id="jak" aria-labelledby="h-jak">
-  <div class="wrap how-grid">
-    <figure class="how-img rv"><picture><source type="image/webp" srcset="{{root}}img/detal-klucze-600.webp 600w, {{root}}img/detal-klucze-900.webp 900w, {{root}}img/detal-klucze-1280.webp 1280w" sizes="(min-width: 984px) 40vw, 100vw"><img src="{{root}}img/detal-klucze.jpg" width="1280" height="1600" alt="{{how.alt}}" loading="lazy"></picture></figure>
-    <div class="how-txt">
-      <h2 class="h2 rv" id="h-jak">{{how.h2}}</h2>
-      <ol class="flow" id="steps">{{steps}}</ol>
-      <a class="btn rv" href="#kontakt">{{cta.book}}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<section class="how" id="jak" data-dark aria-labelledby="h-jak">
+  <div class="how-pin">
+    <div class="wrap how-grid">
+      <div class="how-txt">
+        <h2 class="h2" id="h-jak">{{how.h2}}</h2>
+        <ol class="flow" id="steps">{{steps}}</ol>
+        <a class="btn sunny" href="#kontakt">{{cta.book}}</a>
+      </div>
+      <svg class="house" viewBox="4 0 92 78" aria-hidden="true">
+        <defs><radialGradient id="glow"><stop offset="0" stop-color="#FDD942" stop-opacity=".34"/><stop offset="1" stop-color="#FDD942" stop-opacity="0"/></radialGradient></defs>
+        <ellipse class="lit" cx="50" cy="52" rx="46" ry="30" fill="url(#glow)"/>
+        <g class="lit" fill="#FDD942"><path d="M31 46h11v11H31zM58 46h11v11H58z"/></g>
+        <path class="gh" d="M7 72H93M24 72V40M76 72V40M15 36 50 6 85 36M68.5 17.5V11.5H77V26M45.5 72V55H54.5V72M31 46h11v11H31zM36.5 46v11M58 46h11v11H58zM63.5 46v11"/>
+        <g class="ln"><path pathLength="1" style="--i:0" d="M7 72H93"/>
+        <path pathLength="1" style="--i:1" d="M24 72V40"/><path pathLength="1" style="--i:1" d="M76 72V40"/>
+        <path pathLength="1" style="--i:2" d="M15 36 50 6 85 36"/><path pathLength="1" style="--i:2" d="M68.5 17.5V11.5H77V26"/>
+        <path pathLength="1" style="--i:3" d="M45.5 72V55H54.5V72"/><path pathLength="1" style="--i:3" d="M31 46h11v11H31zM36.5 46v11"/><path pathLength="1" style="--i:3" d="M58 46h11v11H58zM63.5 46v11"/></g>
+      </svg>
     </div>
   </div>
 </section>
 
-<section class="sec reviews" id="opinie" aria-labelledby="h-opinie">
+<section class="reviews" id="opinie" aria-labelledby="h-opinie">
   <div class="wrap">
-    <h2 class="sr" id="h-opinie">{{reviews.h2}}</h2>
-    <figure class="big-q rv">
-      <div class="stars" role="img" aria-label="5/5">{{stars}}</div>
-      <blockquote>{{reviews.q1}}</blockquote>
-      <figcaption>{{reviews.a1}}</figcaption>
-    </figure>
-    <div class="revs">
-      <figure class="rev rv"><div class="stars" role="img" aria-label="5/5">{{stars}}</div><blockquote>{{reviews.q2}}</blockquote><figcaption>{{reviews.a2}}</figcaption></figure>
-      <figure class="rev rv"><div class="stars" role="img" aria-label="5/5">{{stars}}</div><blockquote>{{reviews.q3}}</blockquote><figcaption>{{reviews.a3}}</figcaption></figure>
-      <div class="score rv"><b>5,0</b><span>{{reviews.score}}</span><a href="https://www.google.com/search?q=Perfekcyjna+Czysto%C5%9B%C4%87+Ole%C5%9Bnica+opinie" rel="noopener">{{reviews.all}}<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    <h2 class="h2" id="h-opinie">{{reviews.h2}}</h2>
+    <div class="quotes">
+      <figure class="q1"><blockquote>{{reviews.q1}}</blockquote><figcaption>{{reviews.a1}}</figcaption></figure>
+      <figure class="q2"><blockquote>{{reviews.q2}}</blockquote><figcaption>{{reviews.a2}}</figcaption></figure>
+      <figure class="q3"><blockquote>{{reviews.q3}}</blockquote><figcaption>{{reviews.a3}}</figcaption></figure>
     </div>
-  </div>
-</section>
-
-<section class="sec pricing mist" id="cennik" aria-labelledby="h-cennik">
-  <div class="wrap price-grid">
-    <div class="price-aside">
-      <h2 class="h2 rv" id="h-cennik">{{prices.h2}}</h2>
-      <p class="lead rv">{{prices.lead}}</p>
-      <figure class="preview rv" id="preview" aria-hidden="true"></figure>
-    </div>
-    <div class="plist rv" id="plist"></div>
+    <p class="score"><svg aria-hidden="true"><use href="#star"/></svg><b>5,0</b> {{reviews.score}}. <a href="https://www.google.com/search?q=Perfekcyjna+Czysto%C5%9B%C4%87+Ole%C5%9Bnica+opinie" rel="noopener">{{reviews.all}}</a></p>
   </div>
 </section>
 
 <section class="about" id="o-nas" aria-labelledby="h-onas">
-  <figure class="about-img rv"><picture><source type="image/webp" srcset="{{root}}img/perspektywa-zespol-700.webp 700w, {{root}}img/perspektywa-zespol-1100.webp 1100w" sizes="(min-width: 984px) 45vw, 100vw"><img src="{{root}}img/perspektywa-zespol.jpg" width="1100" height="1375" alt="{{about.alt}}" loading="lazy"></picture></figure>
+  <figure class="about-img"><picture><source type="image/webp" srcset="{{root}}img/perspektywa-zespol-700.webp 700w, {{root}}img/perspektywa-zespol-1100.webp 1100w" sizes="(min-width: 787px) 48vw, 100vw"><img src="{{root}}img/perspektywa-zespol.jpg" width="1100" height="1375" alt="{{about.alt}}" loading="lazy"></picture></figure>
   <div class="about-txt">
-    <h2 class="h2 rv" id="h-onas">{{about.h2}}</h2>
-    <p class="lead rv">{{about.lead}}</p>
-    <ul class="facts">{{facts}}</ul>
+    <h2 class="h2" id="h-onas">{{about.h2}}</h2>
+    <p class="lead">{{about.lead}} {{about.more}}</p>
+    <p class="talk">{{about.langs}}</p>
+    <ul class="hello"><li lang="pl">Dzień dobry</li><li lang="uk">Добрий день</li><li lang="en">Good morning</li></ul>
   </div>
 </section>
 
-<section class="sec mist faq-sec" id="faq" aria-labelledby="h-faq">
+<section class="faq-sec" id="faq" aria-labelledby="h-faq">
   <div class="wrap faq-grid">
-    <div class="faq-head"><h2 class="h2 rv" id="h-faq">{{faq.h2}}</h2><p class="lead rv">{{faq.lead}}</p></div>
-    <div class="faq" id="faqlist"></div>
+    <div class="faq-head"><h2 class="h2" id="h-faq">{{faq.h2}}</h2><p class="lead">{{faq.lead}}</p></div>
+    <div class="faq">{{faqItems}}</div>
   </div>
 </section>
 
-<section class="sec dark" id="kontakt" aria-labelledby="h-kontakt">
-  <div class="wrap contact">
-    <div>
-      <h2 class="h2 rv" id="h-kontakt">{{contact.h2}}</h2>
-      <p class="lead rv">{{contact.lead}}</p>
-      <a class="phone rv" href="tel:+48577313847"><svg aria-hidden="true"><use href="#phone"/></svg>577 313 847</a>
-      <div class="cdata rv">
+<section class="contact" id="kontakt" data-dark aria-labelledby="h-kontakt">
+  <div class="wrap contact-grid">
+    <div class="contact-l">
+      <h2 class="h2" id="h-kontakt">{{contact.h2}}</h2>
+      <p class="lead">{{contact.lead}}</p>
+      <a class="phone" href="tel:+48577313847">577 313 847</a>
+      <div class="cdata">
         <a href="mailto:perfekcyjnaczystoscz@gmail.com">perfekcyjnaczystoscz@gmail.com</a>
+        <a href="https://www.facebook.com/profile.php?id=61564933724421" rel="noopener">Facebook, Messenger</a>
         <span>ul. Paderewskiego 4C lok. 5, 56-400 Oleśnica</span>
-        <a href="https://www.facebook.com/profile.php?id=61564933724421" rel="noopener">Facebook · Messenger</a>
       </div>
     </div>
-    <form class="form rv" id="form" novalidate>
-      <div class="row">
-        <div class="fld"><label for="f-usl">{{form.service}}</label>
-          <select id="f-usl" name="usluga" required aria-describedby="e-usl"><option value="">{{form.choose}}</option></select>
+    <form class="form" id="form" novalidate>
+      <div class="say">
+        <div class="fld wide"><label for="f-usl">{{form.service}}</label>
+          <select id="f-usl" name="usluga" required aria-describedby="e-usl"><option value="">{{form.choose}}</option>{{options}}</select>
           <span class="err" id="e-usl" aria-live="polite"></span></div>
-        <div class="fld"><label for="f-m2">{{form.area}}</label><input id="f-m2" name="metraz" type="number" inputmode="numeric" min="1" max="2000" placeholder="{{form.areaPh}}"></div>
-      </div>
-      <div class="row">
+        <div class="fld"><label for="f-m2">{{form.area}}</label><span class="unit"><input id="f-m2" name="metraz" type="number" inputmode="numeric" min="1" max="2000" placeholder="{{form.areaPh}}"> m²</span></div>
         <div class="fld"><label for="f-term">{{form.date}}</label><input id="f-term" name="termin" type="date"></div>
-        <div class="fld"><label for="f-tel">{{form.phone}}</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="{{form.phonePh}}" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
+        <div class="fld wide"><label for="f-tel">{{form.phone}}</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="{{form.phonePh}}" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
       </div>
-      <div class="fld"><label for="f-msg">{{form.notes}}</label><textarea id="f-msg" name="uwagi" placeholder="{{form.notesPh}}"></textarea></div>
+      <div class="fld note-f"><label for="f-msg">{{form.notes}}</label><textarea id="f-msg" name="uwagi" rows="1" placeholder="{{form.notesPh}}"></textarea></div>
       <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="consent"><input type="checkbox" id="f-ok" required aria-describedby="e-ok"><span>{{form.consent}}</span></label>
       <span class="err" id="e-ok" aria-live="polite"></span>
-      <button class="btn" type="submit">{{form.send}}<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button class="btn sunny" type="submit">{{form.send}}</button>
       <div class="ok" role="status">
-        <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
-        <h3>{{form.okTitle}}</h3>
+        <svg viewBox="0 0 100 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 36 50 6 85 36"/><path d="M24 40V72H76V40"/><path d="M68.5 17.5V11.5H77V26"/></g></svg>
+        <h3 id="ok-h">{{form.okTitle}}</h3>
         <p id="ok-txt">{{form.okText}}</p>
       </div>
     </form>
@@ -207,16 +201,15 @@
 </section>
 </main>
 
-<footer class="foot">
+<footer class="foot" data-dark>
   <div class="wrap">
     <a class="logo" href="#top"><svg aria-hidden="true"><use href="#znak"/></svg><span>Perfekcyjna Czystość</span></a>
     <div class="cols">
-      <div><h4>{{foot.contact}}</h4><p><a href="tel:+48577313847">577 313 847</a><br><a href="mailto:perfekcyjnaczystoscz@gmail.com">perfekcyjnaczystoscz@gmail.com</a></p></div>
-      <div><h4>{{foot.address}}</h4><p>ul. Paderewskiego 4C lok. 5<br>56-400 Oleśnica</p></div>
-      <div><h4>{{foot.services}}</h4><p>{{foot.servicesList}}</p></div>
-      <div><h4>{{foot.company}}</h4><p>PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO<br>NIP 6463015047 · REGON 529553637</p></div>
+      <div><h3>{{foot.contact}}</h3><p><a href="tel:+48577313847">577 313 847</a><br><a href="mailto:perfekcyjnaczystoscz@gmail.com">perfekcyjnaczystoscz@gmail.com</a></p></div>
+      <div><h3>{{foot.address}}</h3><p>ul. Paderewskiego 4C lok. 5<br>56-400 Oleśnica</p></div>
+      <div><h3>{{foot.company}}</h3><p>PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO<br>NIP 6463015047, REGON 529553637</p></div>
     </div>
-    <p class="legal">© <span id="y">2026</span> Perfekcyjna Czystość · <a href="{{root}}polityka-prywatnosci.html">{{foot.privacy}}</a> · {{foot.illustr}}</p>
+    <p class="legal">© <span id="y">2026</span> Perfekcyjna Czystość. <a href="{{root}}polityka-prywatnosci.html">{{foot.privacy}}</a>. {{foot.illustr}}</p>
   </div>
 </footer>
 

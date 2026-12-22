@@ -6,7 +6,7 @@ Strona-wizytówka i lead page firmy sprzątającej z Oleśnicy. Statyczny HTML/C
 - `src/template.html` + `src/i18n/{pl,en,uk}.json` · źródło stron i tłumaczeń → `python3 tools/build.py`
 - `tools/images.py <folder>` · przygotowanie zdjęć z Flow (hero-premium, przed/po-salon są wykrywane automatycznie)
 - `css/style.css` · tokeny i style (źródło: `brand/brandbook.config.json`)
-- `js/main.js` · dane usług/cennika/FAQ, animacje, formularz
+- `js/main.js` · animacje, „Przetrzyj ten salon”, formularz (usługi, ceny i FAQ są w HTML, z `src/i18n`)
 - `img/` · zdjęcia z Google Flow (WebP + JPG), ikony
 - `fonts/` · Literata, Onest (SIL OFL 1.1), podzbiory latin, latin-ext, cyrillic
 - `brand/` · brand book, moodboard, design.md, prompty Flow

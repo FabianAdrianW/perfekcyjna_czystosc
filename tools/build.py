@@ -27,13 +27,25 @@ def get(d, path):
 def build(code, label, path):
     t = json.loads((ROOT / f"src/i18n/{code}.json").read_text())
     root = "../" if path else ""
-    star = '<svg><use href="#star"/></svg>'
     langs = "".join(
         f'<a href="{root}{p}" hreflang="{c}" lang="{c}"{" aria-current=\"page\"" if c == code else ""}>{l}</a>'
         for c, l, p in LANGS)
     steps = "".join(f'<li><span class="st">{html.escape(a)}</span><span class="sd">{html.escape(b)}</span></li>' for a, b in t["steps"])
-    facts = "".join(f'<li class="rv"><svg aria-hidden="true"><use href="#check"/></svg>{html.escape(f)}</li>' for f in t["facts"])
-    data = {"js": t["js"], "list": t["list"], "faq": t["faqList"], "root": root}
+    e = html.escape
+    strips = "".join(f'''
+      <article class="strip"{" data-open" if i == 0 else ""}>
+        <div class="tab"><h3>{e(s["name"])}</h3><b>{e(s["price"])}</b></div>
+        <div class="ph"><picture><source type="image/webp" srcset="{root}img/context-{s["id"]}-600.webp 600w, {root}img/context-{s["id"]}-900.webp 900w" sizes="(min-width: 787px) 45vw, 96px"><img src="{root}img/context-{s["id"]}.jpg" width="900" height="1125" alt="" loading="lazy"></picture></div>
+        <button type="button" class="hit" aria-expanded="{"true" if i == 0 else "false"}" aria-controls="s-{s["id"]}"><span class="sr">{e(s["name"])}, {e(s["price"])}</span></button>
+        <div class="more" id="s-{s["id"]}"><div>
+          <p>{e(s["desc"])}</p>
+          <ul>{"".join(f"<li>{e(m)}</li>" for m in s["more"])}</ul>
+          <a class="btn light" href="#kontakt" data-service="{s["id"]}">{e(t["cta"]["book"])}</a>
+        </div></div>
+      </article>''' for i, s in enumerate(t["list"]))
+    options = "".join(f'<option value="{s["id"]}">{e(s["name"])}</option>' for s in t["list"])
+    faq = "".join(f'<details><summary>{e(q)}<i aria-hidden="true"></i></summary><p>{e(a)}</p></details>' for q, a in t["faqList"])
+    data = {"js": t["js"], "names": {s["id"]: s["name"] for s in t["list"]}}
     jsonld = {
         "@context": "https://schema.org", "@type": "HouseCleaningService", "name": "Perfekcyjna Czystość",
         "legalName": "PERFEKCYJNA CZYSTOŚĆ YULIIA VULKO", "url": SITE + path, "image": SITE + "img/og.jpg",
@@ -42,11 +54,10 @@ def build(code, label, path):
                     "addressLocality": "Oleśnica", "addressCountry": "PL"},
         "areaServed": "Oleśnica", "taxID": "6463015047", "knowsLanguage": ["pl", "uk", "en"],
         "sameAs": ["https://www.facebook.com/profile.php?id=61564933724421"],
-        "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "21"},
         "makesOffer": [{"@type": "Offer", "name": s["name"], "description": s["price"]} for s in t["list"]],
     }
     extra = {"root": root, "site": SITE, "path": path, "lang": t["lang"], "ogLocale": t["ogLocale"],
-             "langs": langs, "steps": steps, "facts": facts, "stars": star * 5,
+             "langs": langs, "steps": steps, "strips": strips, "options": options, "faqItems": faq,
              "baBefore": BA[0], "baAfter": BA[1],
              "data": json.dumps(data, ensure_ascii=False).replace("</", "<\\/"),
              "jsonld": json.dumps(jsonld, ensure_ascii=False)}

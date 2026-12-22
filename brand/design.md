@@ -10,53 +10,45 @@ Ludzie patrzą na zdjęcia i czytają nagłówki. Dlatego:
 - Maks. 12 słów w zdaniu pod nagłówkiem.
 
 ## 2. Schemat sekcji
-H2 → jedno zdanie → [Więcej ↓] → przycisk. Bez etykiet nad nagłówkami (małe wersaliki z ikoną).
-Jedna forma zwracania się: „Ty” w przyciskach („Umów sprzątanie”), opisy bezosobowo lub „my”.
+H2 bez etykiety nad nim i bez kropki → jedno zdanie → treść. Tytuł po lewej, zdanie po prawej (`.duo`).
+„Ty” w przyciskach („Umów sprzątanie”), opisy bezosobowo lub „my”.
+Bez: kart z cieniem, wersalików, strzałek w przyciskach, kropek środkowych, powtarzanych zdjęć, wjeżdżania każdej sekcji.
 
-## 3. Motyw: kontur domu z logo
-Linia 1,5–2 px, zaokrąglone końce, kolor Słońce (#FDD942) na Głębi/Atramencie, Głębia (#0B5A9E) na jasnym tle.
-Gdzie wraca (min. 4 miejsca):
-1. Znak w nagłówku strony i favicon (kafelek Głębia + dom Słońce).
-2. Uchwyt suwaka przed/po (dom w kółku).
-3. Hover kafla usługi: nad kaflem rysuje się dach domu (stroke-dashoffset 480 ms).
-4. Przejście między sekcjami: cienka linia dachu jako separator.
-5. Loader formularza i stan „Wysłano”: dom rysuje się, komin na końcu.
-6. Ramka suwaka przed/po: uchwyt w kształcie domu.
+## 3. Motywy
+1. Kontur domu z logo: znak, favicon, „Jak to działa” (dom rysuje się z krokami, na końcu zapalają się okna), stan „wysłano”.
+2. Żółta ściereczka: sygnatura strony w „Przetrzyj ten salon”; podkreślenie słowa „dokładnie” w opiniach.
 Nie dokładamy innych dekoracji (bąbli, iskier, fal).
 
-## 4. Ruch (dopracowany, cichy)
-| Element | Zachowanie | Czas / krzywa |
-|---|---|---|
-| Navbar | przezroczysty nad hero → po 40 px scrolla tło Len 88% + blur 12 px, wysokość 88→64 px, napis logo chowa się, zostaje znak | 260 ms, ease_out |
-| Wskaźnik w menu | podkreślenie przesuwa się między linkami (jeden element, nie wiele) | 260 ms, ease_in_out |
-| Navbar przy scrollu w dół | chowa się; w górę wraca | 260 ms |
-| Kafel usługi (hover) | uniesienie 4 px, zdjęcie scale 1.04, dach rysuje się nad kaflem, strzałka przesuwa się 4 px | 260/480 ms |
-| Wejście sekcji | opacity 0→1, y 16→0, kolejne elementy co 60 ms | 700 ms, ease_out |
-| Zdjęcie hero (moment marki) | „przecierka”: maska odsłania zdjęcie ruchem ściągaczki od lewej do prawej, raz, przy wejściu | 1100 ms, ease_in_out |
-| Przed/Po | suwak przeciągany; przy pierwszym wejściu sam przesuwa się 50→35→50% | 900 ms |
-| „Więcej” | grid-template-rows 0fr→1fr, ikona + obraca się w × | 320 ms |
-| Przyciski | tło przesuwa się (fill od dołu), focus ring 3 px Słońce na Atramencie / Głębia na jasnym | 160 ms |
-Zawsze: `prefers-reduced-motion: reduce` → bez przesunięć i przecierki, tylko fade 1 ms. Animujemy tylko transform i opacity.
+## 4. Ruch
+| Element | Zachowanie |
+|---|---|
+| Hero | pokój jaśnieje, światło z okna przesuwa się po ścianie, raz; zdjęcie się nie przesuwa |
+| Navbar | przezroczysty → Len z rozmyciem; nad ciemnymi sekcjami przechodzi w granat z żółtym przyciskiem; chowa się w dół, wraca w górę; jedno sunące podkreślenie |
+| Usługi | siedem kadrów, jeden otwarty (hover, fokus, klik); wysokość stała, strona nie skacze. Telefon: lista rozwijana |
+| Przetrzyj ten salon | kursor lub palec ściera zdjęcie „przed”; po 74% reszta sama się czyści. Przycisk robi to samo z klawiatury |
+| Jak to działa | sekcja przypięta (270svh), `--p` 0–5 steruje rysunkiem domu |
+| Opinie | żółte podkreślenie przeciąga się raz |
+| O nas | zdjęcie otwiera się od środka jak drzwi, raz |
+| Pytania | natywne `details` z płynną wysokością |
+`prefers-reduced-motion`: bez przypięcia i pokazu, dom narysowany od razu.
 
 ## 5. Kolor w interfejsie
-- Tło strony: Len #F7F6F2. Karty: biel. Sekcja wyróżniona: Mgła #EAF3FB lub Atrament #0F2338.
-- Tekst: Atrament. Tekst drugorzędny: Popiół #56636F.
-- Przycisk główny: Głębia #0B5A9E, tekst biały (7,07:1). Hover: Atrament.
-- Niebo #42A7F5 tylko powierzchnie i ilustracje, nigdy tekst na jasnym (2,4:1). Na Niebie tekst Atrament (6,13:1).
-- Słońce tylko motyw, rekwizyt, focus na ciemnym i małe akcenty. Nigdy tekst na jasnym.
-- Róż z logo: wyłącznie w oryginalnym logo/socialach.
+- Tło: Len #F7F6F2. Ciemne sekcje: Atrament #0F2338 („Jak to działa”, kontakt).
+- Tekst: Atrament, drugorzędny Popiół #56636F.
+- Przycisk główny: Głębia na jasnym, Słońce z tekstem Atrament na ciemnym.
+- Słońce nigdy jako tekst na jasnym. Niebo tylko w ilustracjach. Róż tylko w oryginalnym logo.
+- Promień: 0 na zdjęciach, 6 px na przyciskach.
 
-## 6. Układ strony (lead page)
-1. Hero: H1 „Czysty dom, spokojna głowa.” + jedno zdanie + 2 przyciski (Umów / Zadzwoń) + pasek dowodów (5,0 ★ Google · 21 opinii · PL/UA/EN).
-2. Usługi: 7 kafli ze zdjęciem 4:5, nazwa + cena „od”. Więcej = zakres.
-3. Przed/Po: suwak, 1–3 pary.
-4. Jak to działa: 5 kroków w linii (metoda).
-5. Opinie: 3 cytaty z Google, link do wszystkich.
-6. Cennik: tabela czytelna jednym spojrzeniem, dopłaty w „Więcej”.
-7. Kim jesteśmy: zdjęcie 11, 2 zdania, języki.
-8. Kontakt / formularz: 4 pola (usługa, metraż, termin, telefon), mapa Oleśnica i okolice.
-9. Stopka: dane firmy, NIP, telefon, e-mail, FB.
-Przycisk „Zadzwoń” przyklejony na mobile (dół ekranu, 56 px).
+## 6. Układ strony
+1. Hero: zdjęcie na całą szerokość, tekst na pustej ścianie po prawej.
+2. Usługi i ceny (jedna sekcja, dawny osobny cennik usunięty jako powtórzenie). „Umów” ustawia usługę w formularzu.
+3. Przetrzyj ten salon (dawny suwak przed/po).
+4. Jak to działa.
+5. Opinie: trzy cytaty, wspólne słowo „dokładnie”.
+6. Kim jesteśmy.
+7. Pytania.
+8. Kontakt: formularz jak zdanie do uzupełnienia.
+9. Stopka. Na telefonie pasek „Zadzwoń / Wycena”, chowa się przy formularzu.
 
 ## 7. Dostępność i wydajność
 Kontrast AA, focus widoczny, cele dotyku ≥ 44 px, alt opisowe, obrazy AVIF/WebP z width/height, lazy poniżej pierwszego ekranu, fonty woff2 z subsetami latin/latin-ext/cyrillic, `font-display: swap`. Strona działa przy 200% zoomu.

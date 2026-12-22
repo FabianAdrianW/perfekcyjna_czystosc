@@ -13,13 +13,12 @@
   "navLabel": "Główna",
   "langLabel": "Język",
   "menuOpen": "Otwórz menu",
-  "menuClose": "Zamknij menu",
-  "illustrative": "Scena ilustracyjna"
+  "menuClose": "Zamknij menu"
  },
  "nav": {
-  "services": "Usługi",
+  "services": "Usługi i ceny",
   "ba": "Przed i po",
-  "prices": "Cennik",
+  "how": "Jak to działa",
   "reviews": "Opinie",
   "faq": "Pytania",
   "contact": "Kontakt"
@@ -31,30 +30,28 @@
   "quote": "Wycena"
  },
  "hero": {
-  "h1": "Czysty dom, spokojna głowa.",
+  "h1": "Czysty dom,<br>spokojna głowa.",
   "lead": "Sprzątamy mieszkania, domy i biura w Oleśnicy i okolicach. Przychodzimy o umówionej godzinie, z własnymi środkami.",
-  "proofRating": "<b>5,0</b> w Google · 21 opinii",
-  "proofSupplies": "Własne środki czystości",
-  "alt": "Jasny, elegancki salon w kamienicy po sprzątaniu: parkiet w jodełkę, sofa i tulipany na stoliku"
+  "proofRating": "<b>5,0</b> w Google, 21 opinii",
+  "alt": "Jasny, elegancki salon w kamienicy po sprzątaniu: parkiet w jodełkę, sofa i tulipany na stoliku",
+  "proofLangs": "Po polsku, українською, in English"
  },
  "services": {
-  "h2": "Wybierz, co mamy posprzątać.",
-  "lead": "Siedem usług, każda z ceną wyjściową. Dokładną kwotę podajemy po krótkiej rozmowie o metrażu i zakresie."
+  "h2": "Co sprzątamy i za ile",
+  "lead": "Podajemy ceny wyjściowe. Dokładną kwotę ustalamy po krótkiej rozmowie o metrażu i zakresie."
  },
  "ba": {
-  "h2": "Przesuń i zobacz różnicę.",
-  "lead": "Ten sam salon po zwykłym tygodniu i po naszej wizycie.",
-  "before": "Przed",
-  "after": "Po",
-  "slider": "Porównaj zdjęcie przed i po sprzątaniu",
+  "h2": "Przetrzyj ten salon",
+  "lead": "Przesuń ściereczkę po zdjęciu, kursorem albo palcem.",
   "altBefore": "Salon przed sprzątaniem: koc na kanapie, kubki i zabawki",
   "altAfter": "Ten sam salon po sprzątaniu",
-  "note": "Sceny ilustracyjne. Zdjęcia z prawdziwych zleceń są na naszym Facebooku."
+  "note": "Sceny ilustracyjne. Zdjęcia z prawdziwych zleceń są na naszym Facebooku.",
+  "auto": "Posprzątaj za mnie",
+  "reset": "Nabałagań od nowa",
+  "done": "Posprzątane"
  },
  "how": {
-  "h2": "Wracasz do gotowego domu.",
-  "lead": "Od telefonu do czystego mieszkania. Ty mówisz, co i kiedy, resztą zajmujemy się my.",
-  "alt": "Pojemnik ze środkami czystości, żółte rękawice i klucze do mieszkania na dębowym stole"
+  "h2": "Od telefonu do czystego domu"
  },
  "steps": [
   [
@@ -79,68 +76,54 @@
   ]
  ],
  "reviews": {
-  "h2": "Opinie klientów",
-  "q1": "„Świetna usługa! Punktualnie, szybko i bardzo dokładnie. Mieszkanie po sprzątaniu wygląda wspaniale.”",
-  "a1": "Светлана О. · opinia w Google",
-  "q2": "„Mieszkanie zostało posprzątane niezwykle dokładnie, szybko i profesjonalnie.”",
-  "a2": "Олександр · Google",
-  "q3": "„Pani pracuje bardzo dokładnie, sprawnie i z ogromnym zaangażowaniem.”",
-  "a3": "Wiktoria P. · Google",
+  "h2": "W trzech opiniach pada to samo słowo: dokładnie",
+  "q1": "„Świetna usługa! Punktualnie, szybko i bardzo <mark>dokładnie</mark>. Mieszkanie po sprzątaniu wygląda wspaniale.”",
+  "q2": "„Mieszkanie zostało posprzątane niezwykle <mark>dokładnie</mark>, szybko i profesjonalnie.”",
+  "q3": "„Pani pracuje bardzo <mark>dokładnie</mark>, sprawnie i z ogromnym zaangażowaniem.”",
+  "a1": "Светлана О., opinia w Google",
+  "a2": "Олександр, opinia w Google",
+  "a3": "Wiktoria P., opinia w Google",
   "score": "średnia z 21 opinii w Google",
-  "all": "Wszystkie opinie"
- },
- "prices": {
-  "h2": "Ceny znasz, zanim zadzwonisz.",
-  "lead": "Ceny wyjściowe. Ostateczna kwota zależy od metrażu, stanu i zakresu prac."
+  "all": "Przeczytaj wszystkie"
  },
  "about": {
-  "h2": "Kto do Ciebie przyjdzie.",
+  "h2": "Kto do Ciebie przyjdzie",
   "lead": "Mały zespół z Oleśnicy. Każda z nas pracowała wcześniej w firmach sprzątających.",
-  "alt": "Osoba sprzątająca wchodzi do jasnego mieszkania z wiadrem (scena ilustracyjna)"
+  "alt": "Osoba sprzątająca wchodzi do jasnego mieszkania z wiadrem (scena ilustracyjna)",
+  "more": "Przed sprzątaniem omawiamy z Tobą szczegóły i życzenia. Przywozimy środki i sprzęt, dojeżdżamy w Oleśnicy i okolicach.",
+  "langs": "Umówisz się w jednym z trzech języków:"
  },
- "facts": [
-  "Przed sprzątaniem omawiamy z Tobą szczegóły i życzenia.",
-  "Przywozimy sprawdzone środki czystości i sprzęt.",
-  "Mówimy po polsku, ukraińsku i angielsku.",
-  "Dojeżdżamy w Oleśnicy i okolicach."
- ],
  "faq": {
-  "h2": "Zanim zadzwonisz.",
+  "h2": "Częste pytania",
   "lead": "Nie ma tu Twojego pytania? Zadzwoń, odpowiemy od ręki."
  },
  "contact": {
-  "h2": "Umów sprzątanie.",
+  "h2": "Umów sprzątanie",
   "lead": "Najszybciej przez telefon. Możesz też zostawić numer, oddzwonimy."
  },
  "form": {
-  "service": "Usługa",
-  "choose": "Wybierz",
-  "area": "Metraż (m²)",
-  "areaPh": "np. 55",
-  "date": "Preferowany termin",
-  "phone": "Telefon",
-  "phonePh": "np. 500 600 700",
+  "service": "Chcę zamówić:",
+  "choose": "wybierz usługę",
+  "area": "Metraż:",
+  "areaPh": "55",
+  "date": "Najlepszy termin:",
+  "phone": "Proszę oddzwonić na numer",
+  "phonePh": "500 600 700",
   "notes": "Uwagi (opcjonalnie)",
   "notesPh": "Np. dwie łazienki, okna balkonowe, pies w domu",
   "consent": "Zgadzam się na kontakt w sprawie wyceny. Szczegóły w <a href=\"{{root}}polityka-prywatnosci.html\">polityce prywatności</a>.",
   "send": "Wyślij zgłoszenie",
-  "okTitle": "Dziękujemy.",
+  "okTitle": "Dziękujemy",
   "okText": "Oddzwonimy, żeby ustalić cenę i termin."
  },
  "foot": {
   "contact": "Kontakt",
   "address": "Adres",
-  "services": "Usługi",
-  "servicesList": "Mieszkania · Domy · Biura<br>Po remoncie · Okna · Prasowanie",
   "company": "Firma",
   "privacy": "Polityka prywatności",
   "illustr": "Zdjęcia na stronie to sceny ilustracyjne."
  },
  "js": {
-  "scope": "Zakres",
-  "scopeTitle": "Między innymi",
-  "scopeNote": "Potrzebujesz czegoś innego? Powiedz przy umawianiu, dopiszemy to do zlecenia.",
-  "close": "Zamknij",
   "errService": "Wybierz usługę.",
   "errPhone": "Podaj numer telefonu, np. 500 600 700.",
   "errConsent": "Zaznacz zgodę na kontakt.",
@@ -152,7 +135,7 @@
   "lDate": "Termin",
   "lPhone": "Telefon",
   "lNotes": "Uwagi",
-  "scopeHint": "Zobacz zakres"
+  "mailTitle": "Jeszcze jeden krok"
  },
  "list": [
   {
@@ -259,5 +242,6 @@
    "Czy mogę zamówić samo mycie okien albo prasowanie?",
    "Tak. Mycie okien zaczyna się od 20 zł, prasowanie od 45 zł."
   ]
- ]
+ ],
+ "scopeTitle": "Między innymi"
 }
